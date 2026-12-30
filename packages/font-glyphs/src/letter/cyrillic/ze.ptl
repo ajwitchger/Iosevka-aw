@@ -17,6 +17,7 @@ glyph-block Letter-Cyrillic-Ze : begin
 	glyph-block-import Letter-Shared-Shapes : ArcStartSerif ArcEndSerif
 	glyph-block-import Letter-Shared-Shapes : RetroflexHook CyrDescender
 	glyph-block-import Letter-Shared-Shapes : UpwardHookShape RhoticHookShape
+	glyph-block-import Letter-Latin-S : AdviceSArchDepth SNeck
 
 	define SLAB-NONE       0
 	define SLAB-CLASSICAL  1
@@ -120,21 +121,21 @@ glyph-block Letter-Cyrillic-Ze : begin
 
 		export : define [LowerShape] : LowerShapeT dispiro
 
-		define [LowerShapeTailed] : begin
+		define [LowerShapeTailed ess] : begin
 			define [object stroke midx midy fine] : Dim
 			local middle : mix left right 0.5
+			local mockWidth : (right - left) + 2 * SB
+			local mockHeight : (midy + stroke / 2) - (bot + Descender)
+			local adb2 : AdviceSArchDepth mockHeight (+1) stroke
 			return : dispiro
-				flat ([Math.max middle : (left + 1.1 * ((bot + stroke) - [mix Descender (bot + stroke) 0.5])) + 1] + TanSlope * Stroke) Descender [widths.rhs stroke]
-				curl                    ((left + 1.1 * ((bot + stroke) - [mix Descender (bot + stroke) 0.5]))      + TanSlope * Stroke) Descender
+				flat midx   (midy - (stroke / 2 - fine)) [widths.heading 0 fine Rightward]
+				curl middle (midy - (stroke / 2 - fine)) [heading Rightward]
 				archv
-				g4.up.mid (left + [HSwToV : 0.5 * stroke]) [mix Descender (bot + stroke) 0.5] [widths.center.heading stroke Upward]
-				arcvh
-				g4   [Arch.adjust-x.bot middle] bot [widths.lhs stroke]
-				archv
-				g4   (right - xo * 2) [YSmoothMidR (midy + stroke / 2) bot ada adb]
-				arcvh
-				flat middle (midy - (stroke / 2 - fine)) [widths.heading fine 0 Leftward]
-				curl midx   (midy - (stroke / 2 - fine)) [heading Leftward]
+				g4   (right - xo * 2) ((midy + stroke / 2) - adb2) [widths.rhs stroke]
+				~~~ [SNeck [DivFrame (mockWidth / Width) 2] mockHeight stroke ess]
+				g4   (left  + xo) ((bot + Descender) + adb2) [widths.lhs stroke]
+				HookEnd (bot + Descender) (sw -- stroke) (o -- yo)
+				g4   (right - xo) ((bot + Descender) + hookBot)
 
 		export : define [Shape] : union
 			UpperShapeT dispiro
@@ -144,9 +145,13 @@ glyph-block Letter-Cyrillic-Ze : begin
 			UpperShapeT spiro-outline
 			LowerShapeT spiro-outline
 
-		export : define [KsiBaseShape] : union
+		export : define [CapitalKsiBaseShape] : union
 			UpperShapeT dispiro
-			LowerShapeTailed
+			LowerShapeTailed (stroke * EssRatioUpper)
+
+		export : define [SmallKsiBaseShape] : union
+			UpperShapeT dispiro
+			LowerShapeTailed (stroke * EssRatioLower)
 
 		export : define [AutoStartSerifL] : begin
 			define [object stroke] : Dim
@@ -282,6 +287,9 @@ glyph-block Letter-Cyrillic-Ze : begin
 				barPos -- [if bottom 0.55 0.52]
 				ada    -- ArchDepthA
 				adb    -- ArchDepthB
+			define [object midy] : ze.Dim
+			set-base-anchor 'overlay' Middle midy
+			set-base-anchor 'strike'  Middle midy
 			include : union [ze.Shape] [ze.AutoStartSerifL] [ze.AutoEndSerifL]
 
 		create-glyph "cyrl/ze.\(suffix)" : glyph-proc
@@ -291,6 +299,9 @@ glyph-block Letter-Cyrillic-Ze : begin
 				barPos -- [if bottom 0.55 0.52]
 				ada    -- SmallArchDepthA
 				adb    -- SmallArchDepthB
+			define [object midy] : ze.Dim
+			set-base-anchor 'overlay' Middle midy
+			set-base-anchor 'strike'  Middle midy
 			include : union [ze.Shape] [ze.AutoStartSerifL] [ze.AutoEndSerifL]
 
 		create-glyph "cyrl/Dhe.\(suffix)" : glyph-proc
@@ -336,6 +347,9 @@ glyph-block Letter-Cyrillic-Ze : begin
 				barPos -- [if bottom 0.55 0.52]
 				ada    -- [subDf.archDepthAOf SmallArchDepth stroke]
 				adb    -- [subDf.archDepthBOf SmallArchDepth stroke]
+			define [object midy] : ze.Dim
+			set-base-anchor 'overlay' subDf.middle midy
+			set-base-anchor 'strike'  subDf.middle midy
 			include : union [ze.Shape] [ze.AutoStartSerifL] [ze.AutoEndSerifL]
 			include : RhoticHookShape (subDf.rightSB - [HSwToV : 1.25 * markFine]) df.width [mix bottom XH 0.825] [mix bottom XH 0.2]
 
@@ -346,6 +360,9 @@ glyph-block Letter-Cyrillic-Ze : begin
 				barPos -- [if bottom 0.55 0.52]
 				ada    -- ArchDepthA
 				adb    -- ArchDepthB
+			define [object midy] : revZe.Dim
+			set-base-anchor 'overlay' Middle midy
+			set-base-anchor 'strike'  Middle midy
 			include : union [revZe.Shape] [revZe.AutoStartSerifR] [revZe.AutoEndSerifR]
 
 		create-glyph "cyrl/revze.\(suffix)" : glyph-proc
@@ -355,104 +372,129 @@ glyph-block Letter-Cyrillic-Ze : begin
 				barPos -- [if bottom 0.55 0.52]
 				ada    -- SmallArchDepthA
 				adb    -- SmallArchDepthB
+			define [object midy] : revZe.Dim
+			set-base-anchor 'overlay' Middle midy
+			set-base-anchor 'strike'  Middle midy
 			include : union [revZe.Shape] [revZe.AutoStartSerifR] [revZe.AutoEndSerifR]
 
-		if (!bottom) : begin
-			create-glyph "tresillo.\(suffix)" : glyph-proc
-				include : MarkSet.b
-				local revZe : CyrRevZe slabTop slabBot Ascender 0
+		create-glyph "cyrl/revzeBar.\(suffix)" : glyph-proc
+			include : MarkSet.(mkXH)
+			local revZe : CyrRevZe slabTop slabBot XH bottom
+				blend  -- (1 + (0.7 * (SB - 0)) / (RightSB - SB))
+				hook   -- SHook
+				barPos -- [if bottom 0.55 0.52]
+				ada    -- SmallArchDepthA
+				adb    -- SmallArchDepthB
+			define [object midy] : revZe.Dim
+			set-base-anchor 'overlay' Middle midy
+			set-base-anchor 'strike'  Middle midy
+			include : union [revZe.Shape] [revZe.AutoStartSerifR] [revZe.AutoEndSerifR] : dispiro
+				widths.center OverlayStroke
+				flat [mix 0 SB 0.3] midy
+				curl Middle         midy [heading Rightward]
+
+		if (!bottom && !slabBot) : begin
+			create-glyph "cyrl/DzjeKomi.\(suffix)" : glyph-proc
+				include : MarkSet.capital
+				local ze : CyrZe slabTop OPEN-VERTICAL CAP 0
+					hook -- Hook
+					ada  -- ArchDepthA
+					adb  -- ArchDepthB
+				define [object midy] : ze.Dim
+				set-base-anchor 'overlay' Middle midy
+				set-base-anchor 'strike'  Middle midy
+				include : union [ze.Shape] [ze.AutoStartSerifL]
+				include : CyrDescender.rSideJut (RightSB - OX * 2) 0
+
+			create-glyph "cyrl/dzjeKomi.\(suffix)" : glyph-proc
+				include : MarkSet.e
+				local ze : CyrZe slabTop OPEN-VERTICAL XH 0
+					hook -- SHook
+					ada  -- SmallArchDepthA
+					adb  -- SmallArchDepthB
+				define [object midy] : ze.Dim
+				set-base-anchor 'overlay' Middle midy
+				set-base-anchor 'strike'  Middle midy
+				include : union [ze.Shape] [ze.AutoStartSerifL]
+				include : CyrDescender.rSideJut (RightSB - OX * 2) 0
+
+			create-glyph "cyrl/ZjeKomi.\(suffix)" : glyph-proc
+				local df : include : DivFrame para.advanceScaleMM 3
+				include : df.markSet.capital
+
+				local xm : df.middle + [HSwToV : 0.5 * df.mvs]
+				local ze : CyrZe slabTop OPEN-HALF CAP 0
+					left   -- df.leftSB
+					right  -- xm
+					hook   -- Hook
+					stroke -- df.mvs
+					ada    -- ArchDepthA
+					adb    -- ArchDepthB
+				define [object stroke midy] : ze.Dim
+				set-base-anchor 'overlay' [mix df.leftSB xm 0.5] midy
+				set-base-anchor 'strike'  [mix df.leftSB xm 0.5] midy
+				include : union [ze.Shape] [ze.AutoStartSerifL]
+				include : UpwardHookShape
+					left   -- (xm - OX * 2 - [HSwToV stroke])
+					right  -- df.rightSB
+					ybegin -- [YSmoothMidR (midy + stroke / 2) 0 ArchDepthA ArchDepthB]
+					yend   -- (CAP / 2 + HalfStroke)
+					ada    -- (ArchDepthA * (2 / df.hPack) * df.adws)
+					adb    -- (ArchDepthB * (2 / df.hPack) * df.adws)
+					sw     -- stroke
+				if SLAB : begin
+					local sf2 : [SerifFrame.fromDf df (CAP / 2 + HalfStroke) 0].slice 1 2
+					include sf2.rt.full
+
+			create-glyph "cyrl/zjeKomi.\(suffix)" : glyph-proc
+				local df : include : DivFrame para.advanceScaleMM 3
+				include : df.markSet.e
+
+				local xm : df.middle + [HSwToV : 0.5 * df.mvs]
+				local ze : CyrZe slabTop OPEN-HALF XH 0
+					left   -- df.leftSB
+					right  -- xm
 					hook   -- SHook
-					barPos -- 0.55
+					stroke -- df.mvs
 					ada    -- SmallArchDepthA
 					adb    -- SmallArchDepthB
-				include : union [revZe.Shape] [revZe.AutoStartSerifR] [revZe.AutoEndSerifR]
+				define [object stroke midy] : ze.Dim
+				set-base-anchor 'overlay' [mix df.leftSB xm 0.5] midy
+				set-base-anchor 'strike'  [mix df.leftSB xm 0.5] midy
+				include : union [ze.Shape] [ze.AutoStartSerifL]
+				include : UpwardHookShape
+					left   -- (xm - OX * 2 - [HSwToV stroke])
+					right  -- df.rightSB
+					ybegin -- [YSmoothMidR (midy + stroke / 2) 0 SmallArchDepthA SmallArchDepthB]
+					yend   -- (XH / 2 + HalfStroke)
+					ada    -- (ArchDepthA * (2 / df.hPack) * df.adws)
+					adb    -- (ArchDepthB * (2 / df.hPack) * df.adws)
+					sw     -- stroke
+				if SLAB : begin
+					local sf2 : [SerifFrame.fromDf df (XH / 2 + HalfStroke) 0].slice 1 2
+					include sf2.rt.full
 
-			if (!slabBot) : begin
-				create-glyph "cyrl/DzjeKomi.\(suffix)" : glyph-proc
-					include : MarkSet.capital
-					local ze : CyrZe slabTop OPEN-VERTICAL CAP 0
-						hook -- Hook
-						ada  -- ArchDepthA
-						adb  -- ArchDepthB
-					include : union [ze.Shape] [ze.AutoStartSerifL]
-					include : CyrDescender.rSideJut (RightSB - OX * 2) 0
+			create-glyph "cyrl/Ksi/base.\(suffix)" : glyph-proc
+				include : MarkSet.capDesc
+				local ze : CyrZe slabTop SLAB-NONE CAP 0
+					hook -- Hook
+					ada  -- ArchDepthA
+					adb  -- ArchDepthB
+				define [object midy] : ze.Dim
+				set-base-anchor 'overlay' Middle midy
+				set-base-anchor 'strike'  Middle midy
+				include : union [ze.CapitalKsiBaseShape] [ze.AutoStartSerifL]
 
-				create-glyph "cyrl/dzjeKomi.\(suffix)" : glyph-proc
-					include : MarkSet.e
-					local ze : CyrZe slabTop OPEN-VERTICAL XH 0
-						hook -- SHook
-						ada  -- SmallArchDepthA
-						adb  -- SmallArchDepthB
-					include : union [ze.Shape] [ze.AutoStartSerifL]
-					include : CyrDescender.rSideJut (RightSB - OX * 2) 0
-
-				create-glyph "cyrl/ZjeKomi.\(suffix)" : glyph-proc
-					local df : include : DivFrame para.advanceScaleMM 3
-					include : df.markSet.capital
-
-					local xm : df.middle + [HSwToV : 0.5 * df.mvs]
-					local ze : CyrZe slabTop OPEN-HALF CAP 0
-						left   -- df.leftSB
-						right  -- xm
-						hook   -- Hook
-						stroke -- df.mvs
-						ada    -- ArchDepthA
-						adb    -- ArchDepthB
-					define [object stroke midy] : ze.Dim
-					include : union [ze.Shape] [ze.AutoStartSerifL]
-					include : UpwardHookShape
-						left   -- (xm - OX * 2 - [HSwToV stroke])
-						right  -- df.rightSB
-						ybegin -- [YSmoothMidR (midy + stroke / 2) 0 ArchDepthA ArchDepthB]
-						yend   -- (CAP / 2 + HalfStroke)
-						ada    -- (ArchDepthA * (2 / df.hPack) * df.adws)
-						adb    -- (ArchDepthB * (2 / df.hPack) * df.adws)
-						sw     -- stroke
-					if SLAB : begin
-						local sf2 : [SerifFrame.fromDf df (CAP / 2 + HalfStroke) 0].slice 1 2
-						include sf2.rt.full
-
-				create-glyph "cyrl/zjeKomi.\(suffix)" : glyph-proc
-					local df : include : DivFrame para.advanceScaleMM 3
-					include : df.markSet.e
-
-					local xm : df.middle + [HSwToV : 0.5 * df.mvs]
-					local ze : CyrZe slabTop OPEN-HALF XH 0
-						left   -- df.leftSB
-						right  -- xm
-						hook   -- SHook
-						stroke -- df.mvs
-						ada    -- SmallArchDepthA
-						adb    -- SmallArchDepthB
-					define [object stroke midy] : ze.Dim
-					include : union [ze.Shape] [ze.AutoStartSerifL]
-					include : UpwardHookShape
-						left   -- (xm - OX * 2 - [HSwToV stroke])
-						right  -- df.rightSB
-						ybegin -- [YSmoothMidR (midy + stroke / 2) 0 SmallArchDepthA SmallArchDepthB]
-						yend   -- (XH / 2 + HalfStroke)
-						ada    -- (ArchDepthA * (2 / df.hPack) * df.adws)
-						adb    -- (ArchDepthB * (2 / df.hPack) * df.adws)
-						sw     -- stroke
-					if SLAB : begin
-						local sf2 : [SerifFrame.fromDf df (XH / 2 + HalfStroke) 0].slice 1 2
-						include sf2.rt.full
-
-				create-glyph "cyrl/Ksi/base.\(suffix)" : glyph-proc
-					include : MarkSet.capDesc
-					local ze : CyrZe slabTop SLAB-NONE CAP 0
-						hook -- Hook
-						ada  -- ArchDepthA
-						adb  -- ArchDepthB
-					include : union [ze.KsiBaseShape] [ze.AutoStartSerifL]
-
-				create-glyph "cyrl/ksi/base.\(suffix)" : glyph-proc
-					include : MarkSet.p
-					local ze : CyrZe slabTop SLAB-NONE XH 0
-						hook -- SHook
-						ada  -- SmallArchDepthA
-						adb  -- SmallArchDepthB
-					include : union [ze.KsiBaseShape] [ze.AutoStartSerifL]
+			create-glyph "cyrl/ksi/base.\(suffix)" : glyph-proc
+				include : MarkSet.p
+				local ze : CyrZe slabTop SLAB-NONE XH 0
+					hook -- SHook
+					ada  -- SmallArchDepthA
+					adb  -- SmallArchDepthB
+				define [object midy] : ze.Dim
+				set-base-anchor 'overlay' Middle midy
+				set-base-anchor 'strike'  Middle midy
+				include : union [ze.SmallKsiBaseShape] [ze.AutoStartSerifL]
 
 	select-variant 'cyrl/Ze' 0x417
 	select-variant 'cyrl/ze' 0x437
@@ -461,14 +503,16 @@ glyph-block Letter-Cyrillic-Ze : begin
 	select-variant 'cyrl/Dhe' 0x498 (follow -- 'cyrl/Ze')
 	select-variant 'cyrl/dhe' 0x499 (follow -- 'cyrl/ze')
 
+	select-variant 'cyrl/revZe' 0x510
+	select-variant 'cyrl/revze' 0x511
+
 	select-variant 'latn/Epsilon' 0x190 (shapeFrom -- 'cyrl/revZe')
 	select-variant 'latn/epsilon' 0x25B (shapeFrom -- 'cyrl/revze')
 	alias 'grek/epsilon' 0x3B5 'cyrl/revze.serifless'
 
-	CreateTurnedLetter 'turnepsilon' 0x1D08 'latn/epsilon' HalfAdvance (XH / 2)
+	select-variant 'latn/epsilonBar' 0x1DF44 (shapeFrom -- 'cyrl/revzeBar') (follow -- 'latn/epsilon')
 
-	select-variant 'cyrl/revZe' 0x510
-	select-variant 'cyrl/revze' 0x511
+	CreateTurnedLetter 'latn/turnepsilon' 0x1D08 'latn/epsilon' HalfAdvance (XH / 2)
 
 	select-variant 'latn/revEpsilon' 0xA7AB (shapeFrom -- 'cyrl/Ze')
 	select-variant 'latn/revepsilon' 0x25C  (shapeFrom -- 'cyrl/ze')
@@ -481,9 +525,6 @@ glyph-block Letter-Cyrillic-Ze : begin
 
 	select-variant 'cyrl/Ksi/base' (follow -- 'cyrl/Ze/topSerif')
 	select-variant 'cyrl/ksi/base' (follow -- 'cyrl/ze/topSerif')
-
-	select-variant 'Tresillo' 0xA72A (follow -- 'C') (shapeFrom -- 'cyrl/revZe')
-	select-variant 'tresillo' 0xA72B (follow -- 'c')
 
 	derive-multi-part-glyphs 'cyrl/Dhe.BSH' null { 'cyrl/Ze' 'invCommaBelow' } : lambda [srcs gr] : glyph-proc
 		local { base mark } srcs
@@ -671,17 +712,28 @@ glyph-block Letter-Cyrillic-Ze : begin
 			singleStoreyFlatTopTailedSerifed    { FlatTopBody        SingleStorey.TailedSerifedBar }
 
 		foreach { suffix { body bar } } [Object.entries SingleStoreyConfig] : do
-			create-glyph "AeVolapuk.\(suffix)" : glyph-proc
+			create-glyph "AeVolapuk/base.\(suffix)" : glyph-proc
 				local df : include : DivFrame 1
 				include : df.markSet.capital
 				include : body df CAP bar Hook ArchDepthA ArchDepthB
-			create-glyph "aeVolapuk.\(suffix)" : glyph-proc
+			create-glyph "aeVolapuk/base.\(suffix)" : glyph-proc
 				local df : include : DivFrame 1
 				include : df.markSet.e
 				include : body df XH bar SHook SmallArchDepthA SmallArchDepthB
 
-		select-variant 'AeVolapuk' 0xA79A (follow -- [conditional-follow SLAB 'a/singleStorey/autoSerifed/slab' 'a/singleStorey/autoSerifed/sans'])
-		select-variant 'aeVolapuk' 0xA79B (follow -- [conditional-follow SLAB 'a/singleStorey/autoSerifed/slab' 'a/singleStorey/autoSerifed/sans'])
+		select-variant 'AeVolapuk.slab.upright' (shapeFrom -- 'AeVolapuk/base') (follow -- 'a/singleStorey.slab.upright')
+		select-variant 'AeVolapuk.slab.italic'  (shapeFrom -- 'AeVolapuk/base') (follow -- 'a/singleStorey.slab.italic')
+		orthographic-italic 'AeVolapuk.slab' null
+		select-variant 'AeVolapuk.sans' (shapeFrom -- 'AeVolapuk/base') (follow -- 'a/singleStorey.sans')
+		orthographic-slab SLAB 'AeVolapuk' 0xA79A
+
+		select-variant 'aeVolapuk.slab.upright' (shapeFrom -- 'aeVolapuk/base') (follow -- 'a/singleStorey.slab.upright')
+		select-variant 'aeVolapuk.slab.italic'  (shapeFrom -- 'aeVolapuk/base') (follow -- 'a/singleStorey.slab.italic')
+		orthographic-italic 'aeVolapuk.slab' null
+		select-variant 'aeVolapuk.sans' (shapeFrom -- 'aeVolapuk/base') (follow -- 'a/singleStorey.sans')
+		orthographic-slab SLAB 'aeVolapuk' 0xA79B
+
+		alias 'aRoundTop.italic' null [if SLAB 'aeVolapuk.slab.italic' 'aeVolapuk.sans']
 
 	do "Volapuk UE"
 		glyph-block-import Letter-Latin-U : USerifs

@@ -238,10 +238,10 @@ export : define [calculateMetrics para] : begin
 		RBalance RBalance2 FBalance OneBalance WideWidth0 WideWidth1 WideWidth2 WideWidth3 WideWidth4
 		NarrowUnicodeT WideUnicodeT EssRatioUpper EssRatioLower EssRatioQuestion EssUpper EssLower
 		EssQuestion RightSB Middle DotRadius PeriodRadius SideJut DToothlessRise ShoulderFine
-		TightBendInnerRadius StrokeWidthBlend SmoothAdjust ArchDepthAOf ArchDepthBOf ArchDepthA
-		ArchDepthB SmallArchDepthA SmallArchDepthB YSmoothMidR YSmoothMidL ArchDepthAClamped
-		ArchDepthBClamped CorrectionOMidX CorrectionOMidS SerifShiftX SerifShiftS OperatorStroke
-		GeometryStroke UnicodeWeightGrade VERY-FAR TINY]
+		TightBendInnerDiameter TightBendInnerRadius StrokeWidthBlend SmoothAdjust ArchDepthAOf
+		ArchDepthBOf ArchDepthA ArchDepthB SmallArchDepthA SmallArchDepthB YSmoothMidR YSmoothMidL
+		ArchDepthAClamped ArchDepthBClamped CorrectionOMidX CorrectionOMidS SerifShiftX SerifShiftS
+		OperatorStroke GeometryStroke UnicodeWeightGrade VERY-FAR TINY]
 
 export : define [setFontMetrics para metrics fm] : begin
 	define [object CAP Descender XH Width SymbolMid] metrics
@@ -369,9 +369,11 @@ export : define DesignParameters : object
 	upperEBarPos               0.52
 	upperGBarPos               0.52
 	# Fine adjustments
+	aBarStrokeAdj              (-0.075)
 	fbarStrokeAdj              0.25
 	superness                  2.275
 	tightHookSuperness         2.30
+	rHookSuperness             2.35
 	# Serif creation
 	serifShiftX                0.60
 	# Square dot

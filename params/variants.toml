@@ -151,18 +151,24 @@ rank = 1
 descriptionAffix = "closed contour"
 selectorAffix.four = "closed"
 selectorAffix."four/sansSerif" = "closed"
+selectorAffix."Cuatrillo/four" = "closed"
+selectorAffix."cuatrillo/four" = "closed"
 
 [prime.four.variants-buildup.stages.openness.semi-open]
 rank = 2
 descriptionAffix = "semi-open contour"
 selectorAffix.four = "semiOpen"
 selectorAffix."four/sansSerif" = "semiOpen"
+selectorAffix."Cuatrillo/four" = "closed"
+selectorAffix."cuatrillo/four" = "closed"
 
 [prime.four.variants-buildup.stages.openness.open]
 rank = 3
 descriptionAffix = "open contour"
 selectorAffix.four = "open"
 selectorAffix."four/sansSerif" = "open"
+selectorAffix."Cuatrillo/four" = "closed"
+selectorAffix."cuatrillo/four" = "closed"
 
 [prime.four.variants-buildup.stages.horizontal-bar."*"]
 next = "serifs"
@@ -172,12 +178,16 @@ rank = 1
 keyAffix = ""
 selectorAffix.four = "crossing"
 selectorAffix."four/sansSerif" = "crossing"
+selectorAffix."Cuatrillo/four" = "crossing"
+selectorAffix."cuatrillo/four" = "crossing"
 
 [prime.four.variants-buildup.stages.horizontal-bar.non-crossing]
 rank = 2
 descriptionAffix = "horizontal bar that does not overflow the vertical bar"
 selectorAffix.four = "nonCrossing"
 selectorAffix."four/sansSerif" = "nonCrossing"
+selectorAffix."Cuatrillo/four" = "nonCrossing"
+selectorAffix."cuatrillo/four" = "nonCrossing"
 
 [prime.four.variants-buildup.stages.serifs.serifless]
 rank = 1
@@ -185,12 +195,16 @@ descriptionJoiner = "without"
 descriptionAffix = "serifs"
 selectorAffix.four = "serifless"
 selectorAffix."four/sansSerif" = "serifless"
+selectorAffix."Cuatrillo/four" = "serifless"
+selectorAffix."cuatrillo/four" = "serifless"
 
 [prime.four.variants-buildup.stages.serifs.serifed]
 rank = 2
 descriptionAffix = "serifs"
 selectorAffix.four = "serifed"
 selectorAffix."four/sansSerif" = "serifless"
+selectorAffix."Cuatrillo/four" = "serifless"
+selectorAffix."cuatrillo/four" = "serifless"
 
 
 
@@ -567,6 +581,9 @@ selectorAffix.A = "straight"
 selectorAffix."A/sansSerif" = "straight"
 selectorAffix."AE/E.serifless/A" = "straight"
 selectorAffix."AE/E.topLeftSerifed/A" = "straight"
+selectorAffix.AHookLeft = "straight"
+selectorAffix."A/roundTop" = "roundTop"
+selectorAffix.ASquare = "straight"
 
 [prime.capital-a.variants-buildup.stages.body.curly]
 rank = 2
@@ -575,6 +592,9 @@ selectorAffix.A = "curly"
 selectorAffix."A/sansSerif" = "curly"
 selectorAffix."AE/E.serifless/A" = "curly"
 selectorAffix."AE/E.topLeftSerifed/A" = "curly"
+selectorAffix.AHookLeft = "curly"
+selectorAffix."A/roundTop" = "roundTop"
+selectorAffix.ASquare = "curly"
 
 [prime.capital-a.variants-buildup.stages.body.round-top]
 rank = 3
@@ -583,6 +603,9 @@ selectorAffix.A = "roundTop"
 selectorAffix."A/sansSerif" = "roundTop"
 selectorAffix."AE/E.serifless/A" = "roundTop"
 selectorAffix."AE/E.topLeftSerifed/A" = "roundTop"
+selectorAffix.AHookLeft = "straight"
+selectorAffix."A/roundTop" = "roundTop"
+selectorAffix.ASquare = "straight"
 
 [prime.capital-a.variants-buildup.stages.serifs.serifless]
 rank = 1
@@ -592,6 +615,9 @@ selectorAffix.A = "serifless"
 selectorAffix."A/sansSerif" = "serifless"
 selectorAffix."AE/E.serifless/A" = "serifless"
 selectorAffix."AE/E.topLeftSerifed/A" = { if = [{ body = "round-top" }], then = "serifless", else = "topSerifed" }
+selectorAffix.AHookLeft = "serifless"
+selectorAffix."A/roundTop" = "serifless"
+selectorAffix.ASquare = "serifless"
 
 [prime.capital-a.variants-buildup.stages.serifs.top-serifed]
 rank = 2
@@ -601,6 +627,9 @@ selectorAffix.A = "topSerifed"
 selectorAffix."A/sansSerif" = "serifless"
 selectorAffix."AE/E.serifless/A" = "topSerifed"
 selectorAffix."AE/E.topLeftSerifed/A" = "topSerifed"
+selectorAffix.AHookLeft = "serifless"
+selectorAffix."A/roundTop" = "serifless"
+selectorAffix.ASquare = "topSerifed"
 
 [prime.capital-a.variants-buildup.stages.serifs.base-serifed]
 rank = 3
@@ -609,6 +638,9 @@ selectorAffix.A = "baseSerifed"
 selectorAffix."A/sansSerif" = "serifless"
 selectorAffix."AE/E.serifless/A" = "baseSerifed"
 selectorAffix."AE/E.topLeftSerifed/A" = { if = [{ body = "round-top" }], then = "baseSerifed", else = "triSerifed" }
+selectorAffix.AHookLeft = "baseSerifed"
+selectorAffix."A/roundTop" = "baseSerifed"
+selectorAffix.ASquare = "triSerifed"
 
 [prime.capital-a.variants-buildup.stages.serifs.tri-serifed]
 rank = 4
@@ -618,6 +650,9 @@ selectorAffix.A = "triSerifed"
 selectorAffix."A/sansSerif" = "serifless"
 selectorAffix."AE/E.serifless/A" = "triSerifed"
 selectorAffix."AE/E.topLeftSerifed/A" = "triSerifed"
+selectorAffix.AHookLeft = "baseSerifed"
+selectorAffix."A/roundTop" = "baseSerifed"
+selectorAffix.ASquare = "triSerifed"
 
 
 
@@ -740,7 +775,6 @@ selector.C = "serifless"
 selector."C/sansSerif" = "serifless"
 selector."C/descBase" = "serifless"
 selector.CHookTop = "unilateralSerifed"
-selector.OOpen = "serifless"
 selector."C/topSerif" = "serifless"
 selector."C/bottomSerif" = "serifless"
 
@@ -751,7 +785,6 @@ selector.C = "unilateralSerifed"
 selector."C/sansSerif" = "serifless"
 selector."C/descBase" = "bilateralSerifed"
 selector.CHookTop = "unilateralSerifed"
-selector.OOpen = "bottomSerifed"
 selector."C/topSerif" = "unilateralSerifed"
 selector."C/bottomSerif" = "serifless"
 
@@ -762,7 +795,6 @@ selector.C = "bilateralSerifed"
 selector."C/sansSerif" = "serifless"
 selector."C/descBase" = "bilateralSerifed"
 selector.CHookTop = "bilateralSerifed"
-selector.OOpen = "bilateralSerifed"
 selector."C/topSerif" = "unilateralSerifed"
 selector."C/bottomSerif" = "bottomSerifed"
 
@@ -773,7 +805,6 @@ selector.C = "unilateralInwardSerifed"
 selector."C/sansSerif" = "serifless"
 selector."C/descBase" = "hybridSerifed1"
 selector.CHookTop = "unilateralInwardSerifed"
-selector.OOpen = "bottomInwardSerifed"
 selector."C/topSerif" = "unilateralInwardSerifed"
 selector."C/bottomSerif" = "serifless"
 
@@ -784,7 +815,6 @@ selector.C = "bilateralInwardSerifed"
 selector."C/sansSerif" = "serifless"
 selector."C/descBase" = "bilateralInwardSerifed"
 selector.CHookTop = "bilateralInwardSerifed"
-selector.OOpen = "bilateralInwardSerifed"
 selector."C/topSerif" = "unilateralInwardSerifed"
 selector."C/bottomSerif" = "bottomInwardSerifed"
 
@@ -937,6 +967,7 @@ rank = 1
 descriptionAffix = "toothed body"
 selectorAffix.G = "toothed"
 selectorAffix."G/sansSerif" = "toothed"
+selectorAffix."G/descBase" = "toothed"
 selectorAffix.GHookTop = "toothed"
 
 [prime.capital-g.variants-buildup.stages.body.flat-bottom]
@@ -945,6 +976,7 @@ nonBreakingVariantAdditionPriority = 100
 descriptionAffix = "flat bottom"
 selectorAffix.G = "flatBottom"
 selectorAffix."G/sansSerif" = "flatBottom"
+selectorAffix."G/descBase" = "flatBottom"
 selectorAffix.GHookTop = "flatBottom"
 
 [prime.capital-g.variants-buildup.stages.body.toothless-corner]
@@ -952,6 +984,7 @@ rank = 3
 descriptionAffix = "toothless (corner) body"
 selectorAffix.G = "toothlessCorner"
 selectorAffix."G/sansSerif" = "toothlessCorner"
+selectorAffix."G/descBase" = "toothlessCorner"
 selectorAffix.GHookTop = "toothlessCorner"
 
 [prime.capital-g.variants-buildup.stages.body.toothless-rounded]
@@ -959,6 +992,7 @@ rank = 4
 descriptionAffix = "toothless (rounded) body"
 selectorAffix.G = "toothlessRounded"
 selectorAffix."G/sansSerif" = "toothlessRounded"
+selectorAffix."G/descBase" = "toothed"
 selectorAffix.GHookTop = "toothlessRounded"
 
 [prime.capital-g.variants-buildup.stages.top-serif."*"]
@@ -970,6 +1004,7 @@ descriptionAffix = "top serif"
 descriptionJoiner = "without"
 selectorAffix.G = "serifless"
 selectorAffix."G/sansSerif" = "serifless"
+selectorAffix."G/descBase" = "serifless"
 selectorAffix.GHookTop = "serifed"
 
 [prime.capital-g.variants-buildup.stages.top-serif.serifed]
@@ -977,6 +1012,7 @@ rank = 2
 descriptionAffix = "top serif"
 selectorAffix.G = "serifed"
 selectorAffix."G/sansSerif" = "serifless"
+selectorAffix."G/descBase" = "serifed"
 selectorAffix.GHookTop = "serifed"
 
 [prime.capital-g.variants-buildup.stages.top-serif.inward-serifed]
@@ -984,6 +1020,7 @@ rank = 3
 descriptionAffix = "inward top serif"
 selectorAffix.G = "inwardSerifed"
 selectorAffix."G/sansSerif" = "serifless"
+selectorAffix."G/descBase" = "inwardSerifed"
 selectorAffix.GHookTop = "inwardSerifed"
 
 [prime.capital-g.variants-buildup.stages.hook.hookless]
@@ -992,6 +1029,7 @@ descriptionAffix = "hooks"
 descriptionJoiner = "without"
 selectorAffix.G = "hookless"
 selectorAffix."G/sansSerif" = "hookless"
+selectorAffix."G/descBase" = "hookless"
 selectorAffix.GHookTop = "hookless"
 
 [prime.capital-g.variants-buildup.stages.hook.hooked]
@@ -999,6 +1037,7 @@ rank = 2
 descriptionAffix = "inward hook terminal"
 selectorAffix.G = "hooked"
 selectorAffix."G/sansSerif" = "hooked"
+selectorAffix."G/descBase" = "hooked"
 selectorAffix.GHookTop = "hooked"
 
 [prime.capital-g.variants-buildup.stages.hook.capped]
@@ -1006,6 +1045,7 @@ rank = 3
 descriptionAffix = "capped terminal"
 selectorAffix.G = "capped"
 selectorAffix."G/sansSerif" = "capped"
+selectorAffix."G/descBase" = "capped"
 selectorAffix.GHookTop = "capped"
 
 
@@ -1118,6 +1158,7 @@ selectorAffix.J = ""
 selectorAffix."J/sansSerif" = ""
 selectorAffix."J/noDescend" = ""
 selectorAffix.JCurlyTail = ""
+selectorAffix."Cuatrillo/J" = ""
 
 [prime.capital-j.variants-buildup.stages.height.descending]
 rank = 2
@@ -1126,6 +1167,7 @@ selectorAffix.J = "descending"
 selectorAffix."J/sansSerif" = "descending"
 selectorAffix."J/noDescend" = ""
 selectorAffix.JCurlyTail = "descending"
+selectorAffix."Cuatrillo/J" = "descending"
 
 [prime.capital-j.variants-buildup.stages.hook."*"]
 next = "serifs"
@@ -1137,6 +1179,7 @@ selectorAffix.J = "bentHook"
 selectorAffix."J/sansSerif" = "bentHook"
 selectorAffix."J/noDescend" = "bentHook"
 selectorAffix.JCurlyTail = "bentHook"
+selectorAffix."Cuatrillo/J" = "bentHook"
 
 [prime.capital-j.variants-buildup.stages.hook.flat-hook]
 rank = 2
@@ -1145,6 +1188,7 @@ selectorAffix.J = "flatHook"
 selectorAffix."J/sansSerif" = "flatHook"
 selectorAffix."J/noDescend" = "flatHook"
 selectorAffix.JCurlyTail = "bentHook"
+selectorAffix."Cuatrillo/J" = "flatHook"
 
 [prime.capital-j.variants-buildup.stages.serifs.serifless]
 rank = 1
@@ -1154,6 +1198,7 @@ selectorAffix.J = "serifless"
 selectorAffix."J/sansSerif" = "serifless"
 selectorAffix."J/noDescend" = "serifless"
 selectorAffix.JCurlyTail = "serifless"
+selectorAffix."Cuatrillo/J" = ""
 
 [prime.capital-j.variants-buildup.stages.serifs.serifed]
 rank = 2
@@ -1162,6 +1207,7 @@ selectorAffix.J = "serifed"
 selectorAffix."J/sansSerif" = "serifless"
 selectorAffix."J/noDescend" = "serifed"
 selectorAffix.JCurlyTail = "serifed"
+selectorAffix."Cuatrillo/J" = ""
 
 [prime.capital-j.variants-buildup.stages.serifs.serifed-both-sides]
 rank = 3
@@ -1171,6 +1217,7 @@ selectorAffix.J = "serifedBothSides"
 selectorAffix."J/sansSerif" = "serifless"
 selectorAffix."J/noDescend" = "serifedBothSides"
 selectorAffix.JCurlyTail = "serifedBothSides"
+selectorAffix."Cuatrillo/J" = ""
 
 [prime.capital-j.variants-buildup.stages.serifs.serifed-symmetric]
 rank = 4
@@ -1180,6 +1227,7 @@ selectorAffix.J = "serifedSymmetric"
 selectorAffix."J/sansSerif" = "serifless"
 selectorAffix."J/noDescend" = "serifedSymmetric"
 selectorAffix.JCurlyTail = "serifedSymmetric"
+selectorAffix."Cuatrillo/J" = ""
 
 
 
@@ -1199,7 +1247,7 @@ rank = 1
 descriptionAffix = "straight shape"
 selectorAffix.K = "straight"
 selectorAffix."K/sansSerif" = "straight"
-selectorAffix.KHookTop = "straight"
+selectorAffix.KHookRight = "straight"
 selectorAffix.KDescender = "straight"
 
 [prime.capital-k.variants-buildup.stages.body.curly]
@@ -1207,7 +1255,7 @@ rank = 2
 descriptionAffix = "curly shape"
 selectorAffix.K = "curly"
 selectorAffix."K/sansSerif" = "curly"
-selectorAffix.KHookTop = "curly"
+selectorAffix.KHookRight = "curly"
 selectorAffix.KDescender = "curly"
 
 [prime.capital-k.variants-buildup.stages.body.symmetric-touching]
@@ -1215,7 +1263,7 @@ rank = 3
 descriptionAffix = "symmetric legs touching the vertical bar"
 selectorAffix.K = "symmetricTouching"
 selectorAffix."K/sansSerif" = "symmetricTouching"
-selectorAffix.KHookTop = "symmetricTouching"
+selectorAffix.KHookRight = "symmetricTouching"
 selectorAffix.KDescender = "symmetricTouching"
 
 [prime.capital-k.variants-buildup.stages.body.symmetric-connected]
@@ -1223,7 +1271,7 @@ rank = 4
 descriptionAffix = "symmetric legs connected to the vertical bar"
 selectorAffix.K = "symmetricConnected"
 selectorAffix."K/sansSerif" = "symmetricConnected"
-selectorAffix.KHookTop = "symmetricConnected"
+selectorAffix.KHookRight = "symmetricConnected"
 selectorAffix.KDescender = "symmetricConnected"
 
 [prime.capital-k.variants-buildup.stages.serifs.serifless]
@@ -1232,7 +1280,7 @@ descriptionAffix = "serifs"
 descriptionJoiner = "without"
 selectorAffix.K = "serifless"
 selectorAffix."K/sansSerif" = "serifless"
-selectorAffix.KHookTop = "serifless"
+selectorAffix.KHookRight = "serifless"
 selectorAffix.KDescender = "serifless"
 
 [prime.capital-k.variants-buildup.stages.serifs.top-left-serifed]
@@ -1240,7 +1288,7 @@ rank = 2
 descriptionAffix = "serifs at top left"
 selectorAffix.K = "topLeftSerifed"
 selectorAffix."K/sansSerif" = "serifless"
-selectorAffix.KHookTop = "topLeftSerifed"
+selectorAffix.KHookRight = "topLeftSerifed"
 selectorAffix.KDescender = "topLeftSerifed"
 
 [prime.capital-k.variants-buildup.stages.serifs.bottom-right-serifed]
@@ -1248,7 +1296,7 @@ rank = 3
 descriptionAffix = "serifs at bottom right"
 selectorAffix.K = "bottomRightSerifed"
 selectorAffix."K/sansSerif" = "serifless"
-selectorAffix.KHookTop = "bottomRightSerifed"
+selectorAffix.KHookRight = "bottomRightSerifed"
 selectorAffix.KDescender = "serifless"
 
 [prime.capital-k.variants-buildup.stages.serifs.top-left-and-bottom-right-serifed]
@@ -1256,7 +1304,7 @@ rank = 4
 descriptionAffix = "serifs at top left and bottom right"
 selectorAffix.K = "topLeftAndBottomRightSerifed"
 selectorAffix."K/sansSerif" = "serifless"
-selectorAffix.KHookTop = "topLeftAndBottomRightSerifed"
+selectorAffix.KHookRight = "topLeftAndBottomRightSerifed"
 selectorAffix.KDescender = "topLeftSerifed"
 
 [prime.capital-k.variants-buildup.stages.serifs.top-right-serifed]
@@ -1265,7 +1313,7 @@ nonBreakingVariantAdditionPriority = 100
 descriptionAffix = "serifs at top right"
 selectorAffix.K = "topRightSerifed"
 selectorAffix."K/sansSerif" = "serifless"
-selectorAffix.KHookTop = "serifless"
+selectorAffix.KHookRight = "serifless"
 selectorAffix.KDescender = "topRightSerifed"
 
 [prime.capital-k.variants-buildup.stages.serifs.tri-serifed]
@@ -1274,7 +1322,7 @@ nonBreakingVariantAdditionPriority = 100
 descriptionAffix = "serifs at top left and both legs"
 selectorAffix.K = "triSerifed"
 selectorAffix."K/sansSerif" = "serifless"
-selectorAffix.KHookTop = "topLeftAndBottomRightSerifed"
+selectorAffix.KHookRight = "topLeftAndBottomRightSerifed"
 selectorAffix.KDescender = "topLeftAndTopRightSerifed"
 
 [prime.capital-k.variants-buildup.stages.serifs.serifed]
@@ -1282,7 +1330,7 @@ rank = 7
 descriptionAffix = "serifs"
 selectorAffix.K = "serifed"
 selectorAffix."K/sansSerif" = "serifless"
-selectorAffix.KHookTop = "serifed"
+selectorAffix.KHookRight = "serifed"
 selectorAffix.KDescender = "serifed"
 
 [prime.capital-k.variants-buildup.stages.serifs.full-serifed]
@@ -1291,7 +1339,7 @@ nonBreakingVariantAdditionPriority = 100
 descriptionAffix = "full serifs at legs"
 selectorAffix.K = "fullSerifed"
 selectorAffix."K/sansSerif" = "serifless"
-selectorAffix.KHookTop = "fullSerifed"
+selectorAffix.KHookRight = "fullSerifed"
 selectorAffix.KDescender = "fullSerifed"
 
 
@@ -1570,6 +1618,7 @@ groupRank = 10
 descriptionAffix = "straight leg"
 selectorAffix.R = "straight"
 selectorAffix."R/sansSerif" = "straight"
+selectorAffix."R/descBase" = "straight"
 selectorAffix.revR = "straight"
 selectorAffix.RBar = "straight"
 selectorAffix.RRTail = "straight"
@@ -1581,6 +1630,7 @@ groupRank = 20
 descriptionAffix = "curly leg"
 selectorAffix.R = "curly"
 selectorAffix."R/sansSerif" = "curly"
+selectorAffix."R/descBase" = "curly"
 selectorAffix.revR = "curly"
 selectorAffix.RBar = "curly"
 selectorAffix.RRTail = "curly"
@@ -1592,6 +1642,7 @@ groupRank = 30
 descriptionAffix = "standing leg (like Helvetica)"
 selectorAffix.R = "standing"
 selectorAffix."R/sansSerif" = "standing"
+selectorAffix."R/descBase" = "standing"
 selectorAffix.revR = "standing"
 selectorAffix.RBar = "standing"
 selectorAffix.RRTail = "standing"
@@ -1603,6 +1654,7 @@ groupRank = 1
 keyAffix = ""
 selectorAffix.R = ""
 selectorAffix."R/sansSerif" = ""
+selectorAffix."R/descBase" = ""
 selectorAffix.revR = ""
 selectorAffix.RBar = ""
 selectorAffix.RRTail = ""
@@ -1614,6 +1666,7 @@ groupRank = 2
 descriptionAffix = "open contour"
 selectorAffix.R = "open"
 selectorAffix."R/sansSerif" = "open"
+selectorAffix."R/descBase" = "open"
 selectorAffix.revR = "open"
 selectorAffix.RBar = ""
 selectorAffix.RRTail = "open"
@@ -1625,6 +1678,7 @@ descriptionAffix = "serifs"
 descriptionJoiner = "without"
 selectorAffix.R = "serifless"
 selectorAffix."R/sansSerif" = "serifless"
+selectorAffix."R/descBase" = "serifless"
 selectorAffix.revR = "serifless"
 selectorAffix.RBar = "serifless"
 selectorAffix.RRTail = "serifless"
@@ -1635,6 +1689,7 @@ rank = 2
 descriptionAffix = "serifs at top-left"
 selectorAffix.R = "topLeftSerifed"
 selectorAffix."R/sansSerif" = "serifless"
+selectorAffix."R/descBase" = "topLeftSerifed"
 selectorAffix.revR = "topRightSerifed"
 selectorAffix.RBar = "topLeftSerifed"
 selectorAffix.RRTail = "topLeftSerifed"
@@ -1645,6 +1700,7 @@ rank = 3
 descriptionAffix = "serifs at bottom-right"
 selectorAffix.R = "bottomRightSerifed"
 selectorAffix."R/sansSerif" = "serifless"
+selectorAffix."R/descBase" = "serifless"
 selectorAffix.revR = "bottomLeftSerifed"
 selectorAffix.RBar = "bottomRightSerifed"
 selectorAffix.RRTail = "bottomRightSerifed"
@@ -1655,6 +1711,7 @@ rank = 4
 descriptionAffix = "serifs at bottom-right"
 selectorAffix.R = "topLeftAndBottomRightSerifed"
 selectorAffix."R/sansSerif" = "serifless"
+selectorAffix."R/descBase" = "topLeftSerifed"
 selectorAffix.revR = "topRightAndBottomLeftSerifed"
 selectorAffix.RBar = "topLeftAndBottomRightSerifed"
 selectorAffix.RRTail = "topLeftAndBottomRightSerifed"
@@ -1665,6 +1722,7 @@ rank = 5
 descriptionAffix = "serifs"
 selectorAffix.R = "serifed"
 selectorAffix."R/sansSerif" = "serifless"
+selectorAffix."R/descBase" = "serifed"
 selectorAffix.revR = "serifed"
 selectorAffix.RBar = "serifed"
 selectorAffix.RRTail = "topLeftAndBottomRightSerifed"
@@ -1761,6 +1819,7 @@ rank = 1
 descriptionAffix = "toothed shape"
 selectorAffix.U = "toothed"
 selectorAffix."U/sansSerif" = "toothed"
+selectorAffix.URTail = "toothed"
 selectorAffix."AU/U" = "toothed"
 
 [prime.capital-u.variants-buildup.stages.body.tailed]
@@ -1768,6 +1827,7 @@ rank = 2
 descriptionAffix = "tailed shape"
 selectorAffix.U = "tailed"
 selectorAffix."U/sansSerif" = "tailed"
+selectorAffix.URTail = "toothed"
 selectorAffix."AU/U" = "tailed"
 
 [prime.capital-u.variants-buildup.stages.body.flat-bottom]
@@ -1776,6 +1836,7 @@ nonBreakingVariantAdditionPriority = 100
 descriptionAffix = "flat bottom"
 selectorAffix.U = "flatBottom"
 selectorAffix."U/sansSerif" = "flatBottom"
+selectorAffix.URTail = "flatBottom"
 selectorAffix."AU/U" = "flatBottom"
 
 [prime.capital-u.variants-buildup.stages.body.toothless-corner]
@@ -1783,6 +1844,7 @@ rank = 4
 descriptionAffix = "toothless (corner bottom-right) shape"
 selectorAffix.U = "toothlessCorner"
 selectorAffix."U/sansSerif" = "toothlessCorner"
+selectorAffix.URTail = "toothlessCorner"
 selectorAffix."AU/U" = "toothlessCorner"
 
 [prime.capital-u.variants-buildup.stages.body.toothless-rounded]
@@ -1790,6 +1852,7 @@ rank = 5
 descriptionAffix = "toothless (rounded) shape"
 selectorAffix.U = "toothlessRounded"
 selectorAffix."U/sansSerif" = "toothlessRounded"
+selectorAffix.URTail = "toothlessRounded"
 selectorAffix."AU/U" = "toothlessRounded"
 
 [prime.capital-u.variants-buildup.stages.serifs.serifless]
@@ -1798,6 +1861,7 @@ descriptionAffix = "serifs"
 descriptionJoiner = "without"
 selectorAffix.U = "serifless"
 selectorAffix."U/sansSerif" = "serifless"
+selectorAffix.URTail = "serifless"
 selectorAffix."AU/U" = "serifless"
 
 [prime.capital-u.variants-buildup.stages.serifs.bottom-right-serifed]
@@ -1806,22 +1870,25 @@ enableIf = [{ body = "toothed" }, { body = "flat-bottom" }]
 descriptionAffix = "serif at bottom-right"
 selectorAffix.U = "bottomRightSerifed"
 selectorAffix."U/sansSerif" = "serifless"
+selectorAffix.URTail = "serifless"
 selectorAffix."AU/U" = "bottomRightSerifed"
 
 [prime.capital-u.variants-buildup.stages.serifs.motion-serifed]
 rank = 3
 enableIf = [{ body = "toothed" }, { body = "flat-bottom" }, { body = "tailed" }]
 descriptionAffix = "motion serifs at top-left and bottom-right"
-selectorAffix.U = "unilateralMotionSerifed"
+selectorAffix.U = "motionSerifed"
 selectorAffix."U/sansSerif" = "serifless"
+selectorAffix.URTail = "motionSerifed"
 selectorAffix."AU/U" = { if = [{ body = "tailed" }], then = "serifless", else = "bottomRightSerifed" }
 
 [prime.capital-u.variants-buildup.stages.serifs.unilateral-motion-serifed]
 rank = 4
 enableIf = [{ body = "toothless-corner" }, { body = "toothless-rounded" }]
 descriptionAffix = "motion serifs at left side"
-selectorAffix.U = "unilateralMotionSerifed"
+selectorAffix.U = "motionSerifed"
 selectorAffix."U/sansSerif" = "serifless"
+selectorAffix.URTail = "motionSerifed"
 selectorAffix."AU/U" = "serifless"
 
 [prime.capital-u.variants-buildup.stages.serifs.bilateral-motion-serifed]
@@ -1830,6 +1897,7 @@ enableIf = [{ body = "toothless-corner" }, { body = "toothless-rounded" }]
 descriptionAffix = "motion serifs at both sides"
 selectorAffix.U = "bilateralMotionSerifed"
 selectorAffix."U/sansSerif" = "serifless"
+selectorAffix.URTail = "bilateralMotionSerifed"
 selectorAffix."AU/U" = "bilateralMotionSerifed"
 
 [prime.capital-u.variants-buildup.stages.serifs.serifed]
@@ -1837,6 +1905,7 @@ rank = 6
 descriptionAffix = "serifs"
 selectorAffix.U = "serifed"
 selectorAffix."U/sansSerif" = "serifless"
+selectorAffix.URTail = "serifed"
 selectorAffix."AU/U" = "serifed"
 
 
@@ -2150,8 +2219,8 @@ selectorAffix.Z = "straight"
 selectorAffix."Z/sansSerif" = "straight"
 selectorAffix."Z/reduced" = "straight"
 selectorAffix."Z/reduced/sansSerif" = "straight"
-selectorAffix.ZDesc = "straight"
-selectorAffix."ZDesc/reduced" = "straight"
+selectorAffix.ZHookBottom = "straight"
+selectorAffix."ZHookBottom/reduced" = "straight"
 selectorAffix.Ezh = "straight"
 
 [prime.capital-z.variants-buildup.stages.body.curly]
@@ -2161,8 +2230,8 @@ selectorAffix.Z = "curly"
 selectorAffix."Z/sansSerif" = "curly"
 selectorAffix."Z/reduced" = "curly"
 selectorAffix."Z/reduced/sansSerif" = "curly"
-selectorAffix.ZDesc = "curly"
-selectorAffix."ZDesc/reduced" = "curly"
+selectorAffix.ZHookBottom = "curly"
+selectorAffix."ZHookBottom/reduced" = "curly"
 selectorAffix.Ezh = "straight"
 
 [prime.capital-z.variants-buildup.stages.body.cursive]
@@ -2173,8 +2242,8 @@ selectorAffix.Z = "cursive"
 selectorAffix."Z/sansSerif" = "cursive"
 selectorAffix."Z/reduced" = "cursive"
 selectorAffix."Z/reduced/sansSerif" = "cursive"
-selectorAffix.ZDesc = "cursive"
-selectorAffix."ZDesc/reduced" = "cursive"
+selectorAffix.ZHookBottom = "cursive"
+selectorAffix."ZHookBottom/reduced" = "cursive"
 selectorAffix.Ezh = "cursive"
 
 [prime.capital-z.variants-buildup.stages.serifs."*"]
@@ -2188,8 +2257,8 @@ selectorAffix.Z = "serifless"
 selectorAffix."Z/sansSerif" = "serifless"
 selectorAffix."Z/reduced" = "serifless"
 selectorAffix."Z/reduced/sansSerif" = "serifless"
-selectorAffix.ZDesc = "serifless"
-selectorAffix."ZDesc/reduced" = "serifless"
+selectorAffix.ZHookBottom = "serifless"
+selectorAffix."ZHookBottom/reduced" = "serifless"
 selectorAffix.Ezh = "serifless"
 
 [prime.capital-z.variants-buildup.stages.serifs.top-serifed]
@@ -2199,8 +2268,8 @@ selectorAffix.Z = "topSerifed"
 selectorAffix."Z/sansSerif" = "serifless"
 selectorAffix."Z/reduced" = "topSerifed"
 selectorAffix."Z/reduced/sansSerif" = "serifless"
-selectorAffix.ZDesc = "topSerifed"
-selectorAffix."ZDesc/reduced" = "topSerifed"
+selectorAffix.ZHookBottom = "topSerifed"
+selectorAffix."ZHookBottom/reduced" = "topSerifed"
 selectorAffix.Ezh = "topSerifed"
 
 [prime.capital-z.variants-buildup.stages.serifs.bottom-serifed]
@@ -2210,8 +2279,8 @@ selectorAffix.Z = "bottomSerifed"
 selectorAffix."Z/sansSerif" = "serifless"
 selectorAffix."Z/reduced" = "bottomSerifed"
 selectorAffix."Z/reduced/sansSerif" = "serifless"
-selectorAffix.ZDesc = "serifless"
-selectorAffix."ZDesc/reduced" = "serifless"
+selectorAffix.ZHookBottom = "serifless"
+selectorAffix."ZHookBottom/reduced" = "serifless"
 selectorAffix.Ezh = "serifless"
 
 [prime.capital-z.variants-buildup.stages.serifs.serifed]
@@ -2221,8 +2290,8 @@ selectorAffix.Z = "serifed"
 selectorAffix."Z/sansSerif" = "serifless"
 selectorAffix."Z/reduced" = "serifed"
 selectorAffix."Z/reduced/sansSerif" = "serifless"
-selectorAffix.ZDesc = "topSerifed"
-selectorAffix."ZDesc/reduced" = "topSerifed"
+selectorAffix.ZHookBottom = "topSerifed"
+selectorAffix."ZHookBottom/reduced" = "topSerifed"
 selectorAffix.Ezh = "topSerifed"
 
 [prime.capital-z.variants-buildup.stages.overlay.no-overlay]
@@ -2232,8 +2301,8 @@ selectorAffix.Z = ""
 selectorAffix."Z/sansSerif" = ""
 selectorAffix."Z/reduced" = ""
 selectorAffix."Z/reduced/sansSerif" = ""
-selectorAffix.ZDesc = ""
-selectorAffix."ZDesc/reduced" = ""
+selectorAffix.ZHookBottom = ""
+selectorAffix."ZHookBottom/reduced" = ""
 selectorAffix.Ezh = ""
 
 [prime.capital-z.variants-buildup.stages.overlay.with-crossbar]
@@ -2243,8 +2312,8 @@ selectorAffix.Z = "withCrossBar"
 selectorAffix."Z/sansSerif" = "withCrossBar"
 selectorAffix."Z/reduced" = ""
 selectorAffix."Z/reduced/sansSerif" = ""
-selectorAffix.ZDesc = "withCrossBar"
-selectorAffix."ZDesc/reduced" = ""
+selectorAffix.ZHookBottom = "withCrossBar"
+selectorAffix."ZHookBottom/reduced" = ""
 selectorAffix.Ezh = ""
 
 [prime.capital-z.variants-buildup.stages.overlay.with-horizontal-crossbar]
@@ -2254,8 +2323,8 @@ selectorAffix.Z = "withHorizontalCrossBar"
 selectorAffix."Z/sansSerif" = "withHorizontalCrossBar"
 selectorAffix."Z/reduced" = ""
 selectorAffix."Z/reduced/sansSerif" = ""
-selectorAffix.ZDesc = "withHorizontalCrossBar"
-selectorAffix."ZDesc/reduced" = ""
+selectorAffix.ZHookBottom = "withHorizontalCrossBar"
+selectorAffix."ZHookBottom/reduced" = ""
 selectorAffix.Ezh = ""
 
 
@@ -2274,13 +2343,17 @@ next = "double-storey-hook"
 descriptionAffix = "double-storey body"
 selectorAffix.a = "doubleStorey"
 selectorAffix."a/sansSerif" = "doubleStorey"
-selectorAffix."aRetroflexHook" = "doubleStorey"
 selectorAffix."a/doubleStorey" = "doubleStorey"
+selectorAffix."a/singleStorey.slab.upright" = "singleStorey"
+selectorAffix."a/singleStorey.slab.italic" = "singleStorey"
+selectorAffix."a/singleStorey.sans" = "singleStorey"
+selectorAffix.aRetroflexHook = "doubleStorey"
 selectorAffix."aRetroflexHook/doubleStorey" = "doubleStorey"
-selectorAffix."a/singleStorey/autoSerifed/slab" = "singleStorey"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "singleStorey"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "singleStorey"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "singleStorey"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "singleStorey"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "singleStorey"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "singleStorey"
+selectorAffix.aHalf = "doubleStorey"
+selectorAffix.aRTail = "doubleStorey"
 selectorAffix."ae/a" = "doubleStorey"
 
 [prime.a.variants-buildup.stages.storey.single-storey]
@@ -2289,13 +2362,17 @@ next = "ear"
 descriptionAffix = "single-storey body"
 selectorAffix.a = "singleStorey"
 selectorAffix."a/sansSerif" = "singleStorey"
-selectorAffix."aRetroflexHook" = "singleStorey"
 selectorAffix."a/doubleStorey" = "doubleStorey"
+selectorAffix."a/singleStorey.slab.upright" = "singleStorey"
+selectorAffix."a/singleStorey.slab.italic" = "singleStorey"
+selectorAffix."a/singleStorey.sans" = "singleStorey"
+selectorAffix.aRetroflexHook = "singleStorey"
 selectorAffix."aRetroflexHook/doubleStorey" = "doubleStorey"
-selectorAffix."a/singleStorey/autoSerifed/slab" = "singleStorey"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "singleStorey"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "singleStorey"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "singleStorey"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "singleStorey"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "singleStorey"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "singleStorey"
+selectorAffix.aHalf = "doubleStorey"
+selectorAffix.aRTail = "singleStorey"
 selectorAffix."ae/a" = "doubleStorey"
 
 [prime.a.variants-buildup.stages.double-storey-hook."*"]
@@ -2307,13 +2384,17 @@ keyAffix = ""
 descriptionAffix = "serifless hook"
 selectorAffix.a = ""
 selectorAffix."a/sansSerif" = ""
-selectorAffix."aRetroflexHook" = ""
 selectorAffix."a/doubleStorey" = ""
+selectorAffix."a/singleStorey.slab.upright" = ""
+selectorAffix."a/singleStorey.slab.italic" = ""
+selectorAffix."a/singleStorey.sans" = ""
+selectorAffix.aRetroflexHook = ""
 selectorAffix."aRetroflexHook/doubleStorey" = ""
-selectorAffix."a/singleStorey/autoSerifed/slab" = ""
-selectorAffix."a/singleStorey/autoSerifed/sans" = ""
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = ""
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = ""
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = ""
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = ""
+selectorAffix."aRetroflexHook/singleStorey.sans" = ""
+selectorAffix.aHalf = ""
+selectorAffix.aRTail = ""
 selectorAffix."ae/a" = ""
 
 [prime.a.variants-buildup.stages.double-storey-hook.hook-serifed]
@@ -2322,13 +2403,17 @@ keyAffix = "hook-inward-serifed"
 descriptionAffix = "serifed hook"
 selectorAffix.a = "hookInwardSerifed"
 selectorAffix."a/sansSerif" = ""
-selectorAffix."aRetroflexHook" = "hookInwardSerifed"
 selectorAffix."a/doubleStorey" = "hookInwardSerifed"
+selectorAffix."a/singleStorey.slab.upright" = ""
+selectorAffix."a/singleStorey.slab.italic" = ""
+selectorAffix."a/singleStorey.sans" = ""
+selectorAffix.aRetroflexHook = "hookInwardSerifed"
 selectorAffix."aRetroflexHook/doubleStorey" = "hookInwardSerifed"
-selectorAffix."a/singleStorey/autoSerifed/slab" = ""
-selectorAffix."a/singleStorey/autoSerifed/sans" = ""
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = ""
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = ""
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = ""
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = ""
+selectorAffix."aRetroflexHook/singleStorey.sans" = ""
+selectorAffix.aHalf = ""
+selectorAffix.aRTail = "hookInwardSerifed"
 selectorAffix."ae/a" = "hookInwardSerifed"
 
 [prime.a.variants-buildup.stages.ear."*"]
@@ -2339,13 +2424,17 @@ rank = 1
 keyAffix = ""
 selectorAffix.a = ""
 selectorAffix."a/sansSerif" = ""
-selectorAffix."aRetroflexHook" = ""
 selectorAffix."a/doubleStorey" = ""
+selectorAffix."a/singleStorey.slab.upright" = ""
+selectorAffix."a/singleStorey.slab.italic" = ""
+selectorAffix."a/singleStorey.sans" = ""
+selectorAffix.aRetroflexHook = ""
 selectorAffix."aRetroflexHook/doubleStorey" = ""
-selectorAffix."a/singleStorey/autoSerifed/slab" = ""
-selectorAffix."a/singleStorey/autoSerifed/sans" = ""
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = ""
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = ""
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = ""
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = ""
+selectorAffix."aRetroflexHook/singleStorey.sans" = ""
+selectorAffix.aHalf = ""
+selectorAffix.aRTail = ""
 selectorAffix."ae/a" = ""
 
 [prime.a.variants-buildup.stages.ear.top-cut]
@@ -2353,13 +2442,17 @@ rank = 2
 descriptionAffix = "a diagonal cut at top"
 selectorAffix.a = "topCut"
 selectorAffix."a/sansSerif" = "topCut"
-selectorAffix."aRetroflexHook" = "topCut"
 selectorAffix."a/doubleStorey" = ""
+selectorAffix."a/singleStorey.slab.upright" = "topCut"
+selectorAffix."a/singleStorey.slab.italic" = "topCut"
+selectorAffix."a/singleStorey.sans" = "topCut"
+selectorAffix.aRetroflexHook = "topCut"
 selectorAffix."aRetroflexHook/doubleStorey" = ""
-selectorAffix."a/singleStorey/autoSerifed/slab" = "topCut"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "topCut"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "topCut"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "topCut"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "topCut"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "topCut"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "topCut"
+selectorAffix.aHalf = ""
+selectorAffix.aRTail = "topCut"
 selectorAffix."ae/a" = ""
 
 [prime.a.variants-buildup.stages.ear.flat-top]
@@ -2368,13 +2461,17 @@ nonBreakingVariantAdditionPriority = 200
 descriptionAffix = "flat top"
 selectorAffix.a = "flatTop"
 selectorAffix."a/sansSerif" = "flatTop"
-selectorAffix."aRetroflexHook" = "flatTop"
 selectorAffix."a/doubleStorey" = ""
+selectorAffix."a/singleStorey.slab.upright" = "flatTop"
+selectorAffix."a/singleStorey.slab.italic" = "flatTop"
+selectorAffix."a/singleStorey.sans" = "flatTop"
+selectorAffix.aRetroflexHook = "flatTop"
 selectorAffix."aRetroflexHook/doubleStorey" = ""
-selectorAffix."a/singleStorey/autoSerifed/slab" = "flatTop"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "flatTop"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "flatTop"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "flatTop"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "flatTop"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "flatTop"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "flatTop"
+selectorAffix.aHalf = ""
+selectorAffix.aRTail = "flatTop"
 selectorAffix."ae/a" = ""
 
 [prime.a.variants-buildup.stages.ear.earless-corner]
@@ -2382,13 +2479,17 @@ rank = 4
 descriptionAffix = "earless (cornered top-right)"
 selectorAffix.a = "earlessCorner"
 selectorAffix."a/sansSerif" = "earlessCorner"
-selectorAffix."aRetroflexHook" = "earlessCorner"
 selectorAffix."a/doubleStorey" = ""
+selectorAffix."a/singleStorey.slab.upright" = "earlessCorner"
+selectorAffix."a/singleStorey.slab.italic" = "earlessCorner"
+selectorAffix."a/singleStorey.sans" = "earlessCorner"
+selectorAffix.aRetroflexHook = "earlessCorner"
 selectorAffix."aRetroflexHook/doubleStorey" = ""
-selectorAffix."a/singleStorey/autoSerifed/slab" = "earlessCorner"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "earlessCorner"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "earlessCorner"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "earlessCorner"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "earlessCorner"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "earlessCorner"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "earlessCorner"
+selectorAffix.aHalf = ""
+selectorAffix.aRTail = "earlessCorner"
 selectorAffix."ae/a" = ""
 
 [prime.a.variants-buildup.stages.ear.earless-rounded]
@@ -2396,13 +2497,17 @@ rank = 5
 descriptionAffix = "earless (rounded top-right)"
 selectorAffix.a = "earlessRounded"
 selectorAffix."a/sansSerif" = "earlessRounded"
-selectorAffix."aRetroflexHook" = "earlessRounded"
 selectorAffix."a/doubleStorey" = ""
+selectorAffix."a/singleStorey.slab.upright" = "earlessRounded"
+selectorAffix."a/singleStorey.slab.italic" = "earlessRounded"
+selectorAffix."a/singleStorey.sans" = "earlessRounded"
+selectorAffix.aRetroflexHook = "earlessRounded"
 selectorAffix."aRetroflexHook/doubleStorey" = ""
-selectorAffix."a/singleStorey/autoSerifed/slab" = "earlessRounded"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "earlessRounded"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "earlessRounded"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "earlessRounded"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "earlessRounded"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "earlessRounded"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "earlessRounded"
+selectorAffix.aHalf = ""
+selectorAffix.aRTail = "earlessRounded"
 selectorAffix."ae/a" = ""
 
 [prime.a.variants-buildup.stages.bar.serifless]
@@ -2411,13 +2516,17 @@ descriptionAffix = "serif at terminal"
 descriptionJoiner = "without"
 selectorAffix.a = "serifless"
 selectorAffix."a/sansSerif" = "serifless"
-selectorAffix."aRetroflexHook" = "serifless"
 selectorAffix."a/doubleStorey" = "serifless"
+selectorAffix."a/singleStorey.slab.upright" = "serifless"
+selectorAffix."a/singleStorey.slab.italic" = "serifless"
+selectorAffix."a/singleStorey.sans" = "serifless"
+selectorAffix.aRetroflexHook = "serifless"
 selectorAffix."aRetroflexHook/doubleStorey" = "serifless"
-selectorAffix."a/singleStorey/autoSerifed/slab" = "serifless"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "serifless"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "serifless"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "serifless"
+selectorAffix.aHalf = "serifless"
+selectorAffix.aRTail = "serifless"
 selectorAffix."ae/a" = "toothlessRounded"
 
 [prime.a.variants-buildup.stages.bar.serifed]
@@ -2425,13 +2534,17 @@ rank = 2
 descriptionAffix = "serif at terminal"
 selectorAffix.a = "serifed"
 selectorAffix."a/sansSerif" = "serifless"
-selectorAffix."aRetroflexHook" = "serifless"
 selectorAffix."a/doubleStorey" = "serifed"
+selectorAffix."a/singleStorey.slab.upright" = { if = [{ storey = "double-storey" }], then = "doubleSerifed", else = "serifed" }
+selectorAffix."a/singleStorey.slab.italic" = "serifed"
+selectorAffix."a/singleStorey.sans" = "serifed"
+selectorAffix.aRetroflexHook = "serifless"
 selectorAffix."aRetroflexHook/doubleStorey" = "serifless"
-selectorAffix."a/singleStorey/autoSerifed/slab" = { if = [{ storey = "double-storey" }], then = "doubleSerifed", else = "serifed" }
-selectorAffix."a/singleStorey/autoSerifed/sans" = "serifed"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = { if = [{ storey = "double-storey" }], then = "doubleSerifed", else = "serifless" }
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = { if = [{ storey = "double-storey" }], then = "doubleSerifed", else = "serifless" }
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "serifless"
+selectorAffix.aHalf = "serifed"
+selectorAffix.aRTail = "serifless"
 selectorAffix."ae/a" = "toothlessRounded"
 
 [prime.a.variants-buildup.stages.bar.double-serifed]
@@ -2440,13 +2553,17 @@ enableIf = [{ ear = "eared"}, { ear = "flat-top" }]
 descriptionAffix = "serifs at top and bottom"
 selectorAffix.a = "doubleSerifed"
 selectorAffix."a/sansSerif" = "serifless"
-selectorAffix."aRetroflexHook" = "doubleSerifed"
 selectorAffix."a/doubleStorey" = "serifed"
+selectorAffix."a/singleStorey.slab.upright" = "doubleSerifed"
+selectorAffix."a/singleStorey.slab.italic" = "doubleSerifed"
+selectorAffix."a/singleStorey.sans" = "doubleSerifed"
+selectorAffix.aRetroflexHook = "doubleSerifed"
 selectorAffix."aRetroflexHook/doubleStorey" = "serifless"
-selectorAffix."a/singleStorey/autoSerifed/slab" = "doubleSerifed"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "doubleSerifed"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "doubleSerifed"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "doubleSerifed"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "doubleSerifed"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "doubleSerifed"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "doubleSerifed"
+selectorAffix.aHalf = "serifed"
+selectorAffix.aRTail = "doubleSerifed"
 selectorAffix."ae/a" = "toothlessRounded"
 
 [prime.a.variants-buildup.stages.bar.tailed]
@@ -2454,13 +2571,17 @@ rank = 4
 descriptionAffix = "curly tail"
 selectorAffix.a = "tailed"
 selectorAffix."a/sansSerif" = "tailed"
-selectorAffix."aRetroflexHook" = "serifless"
 selectorAffix."a/doubleStorey" = "tailed"
+selectorAffix."a/singleStorey.slab.upright" = { if = [{ storey = "double-storey" }], then = "tailedSerifed", else = "tailed" }
+selectorAffix."a/singleStorey.slab.italic" = "tailed"
+selectorAffix."a/singleStorey.sans" = "tailed"
+selectorAffix.aRetroflexHook = "serifless"
 selectorAffix."aRetroflexHook/doubleStorey" = "serifless"
-selectorAffix."a/singleStorey/autoSerifed/slab" = { if = [{ storey = "double-storey" }], then = "tailedSerifed", else = "tailed" }
-selectorAffix."a/singleStorey/autoSerifed/sans" = "tailed"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = { if = [{ storey = "double-storey" }], then = "doubleSerifed", else = "serifless" }
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = { if = [{ storey = "double-storey" }], then = "doubleSerifed", else = "serifless" }
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "serifless"
+selectorAffix.aHalf = "tailed"
+selectorAffix.aRTail = "serifless"
 selectorAffix."ae/a" = "toothlessRounded"
 
 [prime.a.variants-buildup.stages.bar.tailed-serifed]
@@ -2469,13 +2590,17 @@ enableIf = [{ ear = "eared"}, { ear = "flat-top" }]
 descriptionAffix = "curly tail; with serifs at top and bottom"
 selectorAffix.a = "tailedSerifed"
 selectorAffix."a/sansSerif" = "tailed"
-selectorAffix."aRetroflexHook" = "doubleSerifed"
 selectorAffix."a/doubleStorey" = "tailed"
+selectorAffix."a/singleStorey.slab.upright" = "tailedSerifed"
+selectorAffix."a/singleStorey.slab.italic" = "tailedSerifed"
+selectorAffix."a/singleStorey.sans" = "tailedSerifed"
+selectorAffix.aRetroflexHook = "doubleSerifed"
 selectorAffix."aRetroflexHook/doubleStorey" = "serifless"
-selectorAffix."a/singleStorey/autoSerifed/slab" = "tailedSerifed"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "tailedSerifed"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "doubleSerifed"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "doubleSerifed"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "doubleSerifed"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "doubleSerifed"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "doubleSerifed"
+selectorAffix.aHalf = "tailed"
+selectorAffix.aRTail = "doubleSerifed"
 selectorAffix."ae/a" = "toothlessRounded"
 
 [prime.a.variants-buildup.stages.bar.flat-bottom-serifless]
@@ -2485,13 +2610,17 @@ enableIf = [{ storey = "double-storey" }]
 descriptionAffix = "flat bottom; without serif at terminal"
 selectorAffix.a = "flatBottomSerifless"
 selectorAffix."a/sansSerif" = "flatBottomSerifless"
-selectorAffix."aRetroflexHook" = "serifless"
 selectorAffix."a/doubleStorey" = "flatBottomSerifless"
+selectorAffix."a/singleStorey.slab.upright" = "serifless"
+selectorAffix."a/singleStorey.slab.italic" = "serifless"
+selectorAffix."a/singleStorey.sans" = "serifless"
+selectorAffix.aRetroflexHook = "serifless"
 selectorAffix."aRetroflexHook/doubleStorey" = "serifless"
-selectorAffix."a/singleStorey/autoSerifed/slab" = "serifless"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "serifless"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "serifless"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "serifless"
+selectorAffix.aHalf = "flatBottomSerifless"
+selectorAffix.aRTail = "flatBottomSerifless"
 selectorAffix."ae/a" = "toothlessRounded"
 
 [prime.a.variants-buildup.stages.bar.flat-bottom-serifed]
@@ -2501,13 +2630,17 @@ enableIf = [{ storey = "double-storey" }]
 descriptionAffix = "flat bottom; with serif at terminal"
 selectorAffix.a = "flatBottomSerifed"
 selectorAffix."a/sansSerif" = "flatBottomSerifless"
-selectorAffix."aRetroflexHook" = "serifless"
 selectorAffix."a/doubleStorey" = "flatBottomSerifed"
+selectorAffix."a/singleStorey.slab.upright" = "doubleSerifed"
+selectorAffix."a/singleStorey.slab.italic" = "serifed"
+selectorAffix."a/singleStorey.sans" = "serifed"
+selectorAffix.aRetroflexHook = "serifless"
 selectorAffix."aRetroflexHook/doubleStorey" = "serifless"
-selectorAffix."a/singleStorey/autoSerifed/slab" = "doubleSerifed"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "serifed"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "doubleSerifed"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "doubleSerifed"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "serifless"
+selectorAffix.aHalf = "flatBottomSerifed"
+selectorAffix.aRTail = "flatBottomSerifless"
 selectorAffix."ae/a" = "toothlessRounded"
 
 [prime.a.variants-buildup.stages.bar.toothless-corner]
@@ -2516,13 +2649,17 @@ enableIf = [{ storey = "double-storey" }]
 descriptionAffix = "toothless (cornered bottom-right)"
 selectorAffix.a = "toothlessCorner"
 selectorAffix."a/sansSerif" = "toothlessCorner"
-selectorAffix."aRetroflexHook" = "serifless"
 selectorAffix."a/doubleStorey" = "toothlessCorner"
+selectorAffix."a/singleStorey.slab.upright" = "doubleSerifed"
+selectorAffix."a/singleStorey.slab.italic" = "serifed"
+selectorAffix."a/singleStorey.sans" = "serifless"
+selectorAffix.aRetroflexHook = "serifless"
 selectorAffix."aRetroflexHook/doubleStorey" = "serifless"
-selectorAffix."a/singleStorey/autoSerifed/slab" = "doubleSerifed"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "serifless"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "doubleSerifed"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "doubleSerifed"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "serifless"
+selectorAffix.aHalf = "toothlessCorner"
+selectorAffix.aRTail = "toothlessCorner"
 selectorAffix."ae/a" = "toothlessRounded"
 
 [prime.a.variants-buildup.stages.bar.toothless-rounded]
@@ -2531,13 +2668,17 @@ enableIf = [{ storey = "double-storey" }]
 descriptionAffix = "toothless (rounded bottom-right)"
 selectorAffix.a = "toothlessRounded"
 selectorAffix."a/sansSerif" = "toothlessRounded"
-selectorAffix."aRetroflexHook" = "serifless"
 selectorAffix."a/doubleStorey" = "toothlessRounded"
+selectorAffix."a/singleStorey.slab.upright" = "doubleSerifed"
+selectorAffix."a/singleStorey.slab.italic" = "serifed"
+selectorAffix."a/singleStorey.sans" = "serifless"
+selectorAffix.aRetroflexHook = "serifless"
 selectorAffix."aRetroflexHook/doubleStorey" = "serifless"
-selectorAffix."a/singleStorey/autoSerifed/slab" = "doubleSerifed"
-selectorAffix."a/singleStorey/autoSerifed/sans" = "serifless"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/slab" = "doubleSerifed"
-selectorAffix."aRetroflexHook/singleStorey/autoSerifed/sans" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.slab.upright" = "doubleSerifed"
+selectorAffix."aRetroflexHook/singleStorey.slab.italic" = "serifless"
+selectorAffix."aRetroflexHook/singleStorey.sans" = "serifless"
+selectorAffix.aHalf = "toothlessRounded"
+selectorAffix.aRTail = "serifless"
 selectorAffix."ae/a" = "toothlessRounded"
 
 
@@ -2637,8 +2778,6 @@ selector."c/sansSerif" = "serifless"
 selector."c/descBase" = "serifless"
 selector.cCurlyTail = "serifless"
 selector.cHookTop = "unilateralSerifed"
-selector.oOpen = "serifless"
-selector."oOpen/descBase" = "bottomSerifed"
 selector."c/topSerif" = "serifless"
 selector."c/bottomSerif" = "serifless"
 
@@ -2650,8 +2789,6 @@ selector."c/sansSerif" = "serifless"
 selector."c/descBase" = "bilateralSerifed"
 selector.cCurlyTail = "unilateralSerifed"
 selector.cHookTop = "unilateralSerifed"
-selector.oOpen = "bottomSerifed"
-selector."oOpen/descBase" = "bottomSerifed"
 selector."c/topSerif" = "unilateralSerifed"
 selector."c/bottomSerif" = "serifless"
 
@@ -2663,8 +2800,6 @@ selector."c/sansSerif" = "serifless"
 selector."c/descBase" = "bilateralSerifed"
 selector.cCurlyTail = "unilateralSerifed"
 selector.cHookTop = "bilateralSerifed"
-selector.oOpen = "bilateralSerifed"
-selector."oOpen/descBase" = "bilateralSerifed"
 selector."c/topSerif" = "unilateralSerifed"
 selector."c/bottomSerif" = "bottomSerifed"
 
@@ -2676,8 +2811,6 @@ selector."c/sansSerif" = "serifless"
 selector."c/descBase" = "hybridSerifed1"
 selector.cCurlyTail = "unilateralInwardSerifed"
 selector.cHookTop = "unilateralInwardSerifed"
-selector.oOpen = "bottomInwardSerifed"
-selector."oOpen/descBase" = "bottomInwardSerifed"
 selector."c/topSerif" = "unilateralInwardSerifed"
 selector."c/bottomSerif" = "serifless"
 
@@ -2689,8 +2822,6 @@ selector."c/sansSerif" = "serifless"
 selector."c/descBase" = "bilateralInwardSerifed"
 selector.cCurlyTail = "unilateralInwardSerifed"
 selector.cHookTop = "bilateralInwardSerifed"
-selector.oOpen = "bilateralInwardSerifed"
-selector."oOpen/descBase" = "bilateralInwardSerifed"
 selector."c/topSerif" = "unilateralInwardSerifed"
 selector."c/bottomSerif" = "bottomInwardSerifed"
 
@@ -2717,6 +2848,7 @@ selectorAffix."d/descBase" = "toothed"
 selectorAffix."d/rTailBase" = "toothed"
 selectorAffix.dCurlyTail = "toothed"
 selectorAffix.dHookTop = "toothed"
+selectorAffix."dHookTop/descBase" = "toothed"
 selectorAffix."dHookTop/rTailBase" = "toothed"
 selectorAffix."cyrl/djeKomi" = "toothlessRounded"
 
@@ -2730,6 +2862,7 @@ selectorAffix."d/descBase" = "toothed"
 selectorAffix."d/rTailBase" = "toothed"
 selectorAffix.dCurlyTail = "toothed"
 selectorAffix.dHookTop = "tailed"
+selectorAffix."dHookTop/descBase" = "toothed"
 selectorAffix."dHookTop/rTailBase" = "toothed"
 selectorAffix."cyrl/djeKomi" = "toothlessRounded"
 
@@ -2744,6 +2877,7 @@ selectorAffix."d/descBase" = "toothed"
 selectorAffix."d/rTailBase" = "flatBottom"
 selectorAffix.dCurlyTail = "toothed"
 selectorAffix.dHookTop = "flatBottom"
+selectorAffix."dHookTop/descBase" = "toothed"
 selectorAffix."dHookTop/rTailBase" = "flatBottom"
 selectorAffix."cyrl/djeKomi" = "toothlessRounded"
 
@@ -2757,6 +2891,7 @@ selectorAffix."d/descBase" = "toothed"
 selectorAffix."d/rTailBase" = "toothlessCornerRTB"
 selectorAffix.dCurlyTail = "toothed"
 selectorAffix.dHookTop = "toothlessCorner"
+selectorAffix."dHookTop/descBase" = "toothed"
 selectorAffix."dHookTop/rTailBase" = "toothlessCornerRTB"
 selectorAffix."cyrl/djeKomi" = "toothlessRounded"
 
@@ -2770,6 +2905,7 @@ selectorAffix."d/descBase" = "toothed"
 selectorAffix."d/rTailBase" = "toothed"
 selectorAffix.dCurlyTail = "toothed"
 selectorAffix.dHookTop = "toothlessRounded"
+selectorAffix."dHookTop/descBase" = "toothed"
 selectorAffix."dHookTop/rTailBase" = "toothed"
 selectorAffix."cyrl/djeKomi" = "toothlessRounded"
 
@@ -2784,6 +2920,7 @@ selectorAffix."d/descBase" = "serifless"
 selectorAffix."d/rTailBase" = "serifless"
 selectorAffix.dCurlyTail = "serifless"
 selectorAffix.dHookTop = "serifless"
+selectorAffix."dHookTop/descBase" = "serifless"
 selectorAffix."dHookTop/rTailBase" = "serifless"
 selectorAffix."cyrl/djeKomi" = "serifless"
 
@@ -2798,6 +2935,7 @@ selectorAffix."d/descBase" = "topSerifed"
 selectorAffix."d/rTailBase" = "topSerifed"
 selectorAffix.dCurlyTail = "topSerifed"
 selectorAffix.dHookTop = "serifless"
+selectorAffix."dHookTop/descBase" = "serifless"
 selectorAffix."dHookTop/rTailBase" = "serifless"
 selectorAffix."cyrl/djeKomi" = "topSerifed"
 
@@ -2812,6 +2950,7 @@ selectorAffix."d/descBase" = "serifless"
 selectorAffix."d/rTailBase" = "serifless"
 selectorAffix.dCurlyTail = "serifless"
 selectorAffix.dHookTop = "bottomSerifed"
+selectorAffix."dHookTop/descBase" = "serifless"
 selectorAffix."dHookTop/rTailBase" = "serifless"
 selectorAffix."cyrl/djeKomi" = "serifless"
 
@@ -2827,6 +2966,7 @@ selectorAffix."d/descBase" = "topSerifed"
 selectorAffix."d/rTailBase" = "topSerifed"
 selectorAffix.dCurlyTail = "topSerifed"
 selectorAffix.dHookTop = "bottomSerifed"
+selectorAffix."dHookTop/descBase" = "serifless"
 selectorAffix."dHookTop/rTailBase" = "serifless"
 selectorAffix."cyrl/djeKomi" = "topSerifed"
 
@@ -2842,6 +2982,7 @@ selectorAffix."d/descBase" = "topSerifed"
 selectorAffix."d/rTailBase" = "topSerifed"
 selectorAffix.dCurlyTail = "topSerifed"
 selectorAffix.dHookTop = "serifless"
+selectorAffix."dHookTop/descBase" = "serifless"
 selectorAffix."dHookTop/rTailBase" = "serifless"
 selectorAffix."cyrl/djeKomi" = "topSerifed"
 
@@ -2881,12 +3022,16 @@ rank = 1
 keyAffix = ""
 selectorAffix.f = ""
 selectorAffix."f/sansSerif" = ""
-selectorAffix."f/phoneticLeft" = ""
+selectorAffix."f/phoneticLeft.slab.upright" = ""
+selectorAffix."f/phoneticLeft.slab.italic" = ""
+selectorAffix."f/phoneticLeft.sans" = ""
 selectorAffix."f/compLigLeft1" = "flatHookCLC1"
 selectorAffix."f/compLigLeft2" = "flatHookCLC2"
 selectorAffix."f/compLigLeft3" = "flatHookCLC3"
 selectorAffix."f/compLigLeft4" = "flatHookCLC4"
-selectorAffix.fLenis = ""
+selectorAffix."f/tailless.slab.upright" = ""
+selectorAffix."f/tailless.slab.italic" = ""
+selectorAffix."f/tailless.sans" = ""
 selectorAffix.fHookBottom = ""
 
 [prime.f.variants-buildup.stages.hook.narrow]
@@ -2895,12 +3040,16 @@ nonBreakingVariantAdditionPriority = 100
 descriptionAffix = "narrow top hook with narrower crossbar"
 selectorAffix.f = "narrow"
 selectorAffix."f/sansSerif" = "narrow"
-selectorAffix."f/phoneticLeft" = "narrow"
+selectorAffix."f/phoneticLeft.slab.upright" = "narrow"
+selectorAffix."f/phoneticLeft.slab.italic" = "narrow"
+selectorAffix."f/phoneticLeft.sans" = "narrow"
 selectorAffix."f/compLigLeft1" = "flatHookCLC1"
 selectorAffix."f/compLigLeft2" = "flatHookCLC2"
 selectorAffix."f/compLigLeft3" = "flatHookCLC3"
 selectorAffix."f/compLigLeft4" = "flatHookCLC4"
-selectorAffix.fLenis = "narrow"
+selectorAffix."f/tailless.slab.upright" = "narrow"
+selectorAffix."f/tailless.slab.italic" = "narrow"
+selectorAffix."f/tailless.sans" = "narrow"
 selectorAffix.fHookBottom = "narrow"
 
 [prime.f.variants-buildup.stages.hook.flat-hook]
@@ -2908,12 +3057,16 @@ rank = 3
 descriptionAffix = "flat top hook"
 selectorAffix.f = "flatHook"
 selectorAffix."f/sansSerif" = "flatHook"
-selectorAffix."f/phoneticLeft" = "flatHook"
+selectorAffix."f/phoneticLeft.slab.upright" = "flatHook"
+selectorAffix."f/phoneticLeft.slab.italic" = "flatHook"
+selectorAffix."f/phoneticLeft.sans" = "flatHook"
 selectorAffix."f/compLigLeft1" = "flatHookCLC1"
 selectorAffix."f/compLigLeft2" = "flatHookCLC2"
 selectorAffix."f/compLigLeft3" = "flatHookCLC3"
 selectorAffix."f/compLigLeft4" = "flatHookCLC4"
-selectorAffix.fLenis = "flatHook"
+selectorAffix."f/tailless.slab.upright" = "flatHook"
+selectorAffix."f/tailless.slab.italic" = "flatHook"
+selectorAffix."f/tailless.sans" = "flatHook"
 selectorAffix.fHookBottom = "flatHook"
 
 [prime.f.variants-buildup.stages.tail."*"]
@@ -2925,12 +3078,16 @@ descriptionAffix = "bottom serif, hook or extension"
 descriptionJoiner = "without"
 selectorAffix.f = "serifless"
 selectorAffix."f/sansSerif" = "serifless"
-selectorAffix."f/phoneticLeft" = "serifless"
+selectorAffix."f/phoneticLeft.slab.upright" = "serifless"
+selectorAffix."f/phoneticLeft.slab.italic" = "serifless"
+selectorAffix."f/phoneticLeft.sans" = "serifless"
 selectorAffix."f/compLigLeft1" = "serifless"
 selectorAffix."f/compLigLeft2" = "serifless"
 selectorAffix."f/compLigLeft3" = "serifless"
 selectorAffix."f/compLigLeft4" = "serifless"
-selectorAffix.fLenis = "serifless"
+selectorAffix."f/tailless.slab.upright" = "serifless"
+selectorAffix."f/tailless.slab.italic" = "serifless"
+selectorAffix."f/tailless.sans" = "serifless"
 selectorAffix.fHookBottom = "tailed"
 
 [prime.f.variants-buildup.stages.tail.serifed]
@@ -2938,12 +3095,16 @@ rank = 2
 descriptionAffix = "bottom serif"
 selectorAffix.f = "serifed"
 selectorAffix."f/sansSerif" = "serifless"
-selectorAffix."f/phoneticLeft" = "serifed"
+selectorAffix."f/phoneticLeft.slab.upright" = "serifed"
+selectorAffix."f/phoneticLeft.slab.italic" = "serifed"
+selectorAffix."f/phoneticLeft.sans" = "serifed"
 selectorAffix."f/compLigLeft1" = "serifed"
 selectorAffix."f/compLigLeft2" = "serifed"
 selectorAffix."f/compLigLeft3" = "serifed"
 selectorAffix."f/compLigLeft4" = "serifed"
-selectorAffix.fLenis = "serifed"
+selectorAffix."f/tailless.slab.upright" = "serifed"
+selectorAffix."f/tailless.slab.italic" = "serifed"
+selectorAffix."f/tailless.sans" = "serifed"
 selectorAffix.fHookBottom = "tailed"
 
 [prime.f.variants-buildup.stages.tail.extended]
@@ -2951,12 +3112,16 @@ rank = 3
 descriptionAffix = "descending extension"
 selectorAffix.f = "extended"
 selectorAffix."f/sansSerif" = "extended"
-selectorAffix."f/phoneticLeft" = "extended"
+selectorAffix."f/phoneticLeft.slab.upright" = "serifed"
+selectorAffix."f/phoneticLeft.slab.italic" = "serifless"
+selectorAffix."f/phoneticLeft.sans" = "serifless"
 selectorAffix."f/compLigLeft1" = "extended"
 selectorAffix."f/compLigLeft2" = "extended"
 selectorAffix."f/compLigLeft3" = "extended"
 selectorAffix."f/compLigLeft4" = "extended"
-selectorAffix.fLenis = "serifless"
+selectorAffix."f/tailless.slab.upright" = "serifed"
+selectorAffix."f/tailless.slab.italic" = "serifless"
+selectorAffix."f/tailless.sans" = "serifless"
 selectorAffix.fHookBottom = "tailed"
 
 [prime.f.variants-buildup.stages.tail.tailed]
@@ -2964,12 +3129,16 @@ rank = 4
 descriptionAffix = "descending bottom hook"
 selectorAffix.f = "tailed"
 selectorAffix."f/sansSerif" = "tailed"
-selectorAffix."f/phoneticLeft" = "tailed"
+selectorAffix."f/phoneticLeft.slab.upright" = "serifed"
+selectorAffix."f/phoneticLeft.slab.italic" = "serifless"
+selectorAffix."f/phoneticLeft.sans" = "serifless"
 selectorAffix."f/compLigLeft1" = "tailed"
 selectorAffix."f/compLigLeft2" = "tailed"
 selectorAffix."f/compLigLeft3" = "tailed"
 selectorAffix."f/compLigLeft4" = "tailed"
-selectorAffix.fLenis = "serifless"
+selectorAffix."f/tailless.slab.upright" = "serifed"
+selectorAffix."f/tailless.slab.italic" = "serifless"
+selectorAffix."f/tailless.sans" = "serifless"
 selectorAffix.fHookBottom = "tailed"
 
 [prime.f.variants-buildup.stages.tail.diagonal-tailed]
@@ -2977,12 +3146,16 @@ rank = 5
 descriptionAffix = "diagonal tail"
 selectorAffix.f = "diagonalTailed"
 selectorAffix."f/sansSerif" = "diagonalTailed"
-selectorAffix."f/phoneticLeft" = "diagonalTailed"
+selectorAffix."f/phoneticLeft.slab.upright" = "serifed"
+selectorAffix."f/phoneticLeft.slab.italic" = "serifless"
+selectorAffix."f/phoneticLeft.sans" = "serifless"
 selectorAffix."f/compLigLeft1" = "diagonalTailed"
 selectorAffix."f/compLigLeft2" = "diagonalTailed"
 selectorAffix."f/compLigLeft3" = "diagonalTailed"
 selectorAffix."f/compLigLeft4" = "diagonalTailed"
-selectorAffix.fLenis = "serifless"
+selectorAffix."f/tailless.slab.upright" = "serifed"
+selectorAffix."f/tailless.slab.italic" = "serifless"
+selectorAffix."f/tailless.sans" = "serifless"
 selectorAffix.fHookBottom = "tailed"
 
 [prime.f.variants-buildup.stages.crossbar.standard]
@@ -2990,12 +3163,16 @@ rank = 1
 keyAffix = ""
 selectorAffix.f = ""
 selectorAffix."f/sansSerif" = ""
-selectorAffix."f/phoneticLeft" = "crossbarAtXHeight"
+selectorAffix."f/phoneticLeft.slab.upright" = "crossbarAtXHeight"
+selectorAffix."f/phoneticLeft.slab.italic" = "crossbarAtXHeight"
+selectorAffix."f/phoneticLeft.sans" = "crossbarAtXHeight"
 selectorAffix."f/compLigLeft1" = "crossbarAtXHeight"
 selectorAffix."f/compLigLeft2" = "crossbarAtXHeight"
 selectorAffix."f/compLigLeft3" = ""
 selectorAffix."f/compLigLeft4" = ""
-selectorAffix.fLenis = ""
+selectorAffix."f/tailless.slab.upright" = ""
+selectorAffix."f/tailless.slab.italic" = ""
+selectorAffix."f/tailless.sans" = ""
 selectorAffix.fHookBottom = ""
 
 [prime.f.variants-buildup.stages.crossbar.crossbar-at-x-height]
@@ -3003,12 +3180,16 @@ rank = 2
 descriptionAffix = "crossbar at X-height"
 selectorAffix.f = "crossbarAtXHeight"
 selectorAffix."f/sansSerif" = "crossbarAtXHeight"
-selectorAffix."f/phoneticLeft" = "crossbarAtXHeight"
+selectorAffix."f/phoneticLeft.slab.upright" = "crossbarAtXHeight"
+selectorAffix."f/phoneticLeft.slab.italic" = "crossbarAtXHeight"
+selectorAffix."f/phoneticLeft.sans" = "crossbarAtXHeight"
 selectorAffix."f/compLigLeft1" = "crossbarAtXHeight"
 selectorAffix."f/compLigLeft2" = "crossbarAtXHeight"
 selectorAffix."f/compLigLeft3" = "crossbarAtXHeight"
 selectorAffix."f/compLigLeft4" = "crossbarAtXHeight"
-selectorAffix.fLenis = "crossbarAtXHeight"
+selectorAffix."f/tailless.slab.upright" = "crossbarAtXHeight"
+selectorAffix."f/tailless.slab.italic" = "crossbarAtXHeight"
+selectorAffix."f/tailless.sans" = "crossbarAtXHeight"
 selectorAffix.fHookBottom = "crossbarAtXHeight"
 
 [prime.f.variants-buildup.stages.crossbar.crossbar-at-half-ascender-height]
@@ -3017,12 +3198,16 @@ nonBreakingVariantAdditionPriority = 100
 descriptionAffix = "crossbar at half ascender-height"
 selectorAffix.f = "crossbarAtHalfAscenderHeight"
 selectorAffix."f/sansSerif" = "crossbarAtHalfAscenderHeight"
-selectorAffix."f/phoneticLeft" = "crossbarAtXHeight"
+selectorAffix."f/phoneticLeft.slab.upright" = "crossbarAtXHeight"
+selectorAffix."f/phoneticLeft.slab.italic" = "crossbarAtXHeight"
+selectorAffix."f/phoneticLeft.sans" = "crossbarAtXHeight"
 selectorAffix."f/compLigLeft1" = "crossbarAtXHeight"
 selectorAffix."f/compLigLeft2" = "crossbarAtXHeight"
 selectorAffix."f/compLigLeft3" = "crossbarAtHalfAscenderHeight"
 selectorAffix."f/compLigLeft4" = "crossbarAtHalfAscenderHeight"
-selectorAffix.fLenis = "crossbarAtHalfAscenderHeight"
+selectorAffix."f/tailless.slab.upright" = "crossbarAtHalfAscenderHeight"
+selectorAffix."f/tailless.slab.italic" = "crossbarAtHalfAscenderHeight"
+selectorAffix."f/tailless.sans" = "crossbarAtHalfAscenderHeight"
 selectorAffix.fHookBottom = "crossbarAtHalfAscenderHeight"
 
 
@@ -3043,10 +3228,12 @@ selectorAffix.g = "doubleStorey"
 selectorAffix."g/sansSerif" = "doubleStorey"
 selectorAffix."g/hookTopBase" = "singleStoreyBentHookSerifless"
 selectorAffix."g/doubleStorey" = "doubleStorey"
-selectorAffix."g/singleStorey/autoSerifed/slab" = "singleStoreyBentHookSerifed"
-selectorAffix."g/singleStorey/autoSerifed/sans" = "singleStoreyBentHookSerifless"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = "singleStoreyBentHookSerifed"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = "singleStoreyBentHookSerifless"
+selectorAffix."g/singleStorey.slab.upright" = "singleStoreyBentHookSerifed"
+selectorAffix."g/singleStorey.slab.italic" = "singleStoreyBentHookSerifless"
+selectorAffix."g/singleStorey.sans" = "singleStoreyBentHookSerifless"
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = "singleStoreyBentHookSerifed"
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = "singleStoreyBentHookSerifless"
+selectorAffix."gCrossedTail/singleStorey.sans" = "singleStoreyBentHookSerifless"
 
 [prime.g.variants-buildup.stages.openness."*"]
 next = "END"
@@ -3058,10 +3245,12 @@ selectorAffix.g = "closed"
 selectorAffix."g/sansSerif" = "closed"
 selectorAffix."g/hookTopBase" = ""
 selectorAffix."g/doubleStorey" = "closed"
-selectorAffix."g/singleStorey/autoSerifed/slab" = ""
-selectorAffix."g/singleStorey/autoSerifed/sans" = ""
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = ""
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = ""
+selectorAffix."g/singleStorey.slab.upright" = ""
+selectorAffix."g/singleStorey.slab.italic" = ""
+selectorAffix."g/singleStorey.sans" = ""
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = ""
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = ""
+selectorAffix."gCrossedTail/singleStorey.sans" = ""
 
 [prime.g.variants-buildup.stages.openness.open]
 rank = 1
@@ -3070,10 +3259,12 @@ selectorAffix.g = "open"
 selectorAffix."g/sansSerif" = "open"
 selectorAffix."g/hookTopBase" = ""
 selectorAffix."g/doubleStorey" = "open"
-selectorAffix."g/singleStorey/autoSerifed/slab" = ""
-selectorAffix."g/singleStorey/autoSerifed/sans" = ""
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = ""
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = ""
+selectorAffix."g/singleStorey.slab.upright" = ""
+selectorAffix."g/singleStorey.slab.italic" = ""
+selectorAffix."g/singleStorey.sans" = ""
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = ""
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = ""
+selectorAffix."gCrossedTail/singleStorey.sans" = ""
 
 [prime.g.variants-buildup.stages.storey.single-storey]
 next = "hook"
@@ -3083,10 +3274,12 @@ selectorAffix.g = "singleStorey"
 selectorAffix."g/sansSerif" = "singleStorey"
 selectorAffix."g/hookTopBase" = "singleStorey"
 selectorAffix."g/doubleStorey" = "doubleStoreyClosed"
-selectorAffix."g/singleStorey/autoSerifed/slab" = "singleStorey"
-selectorAffix."g/singleStorey/autoSerifed/sans" = "singleStorey"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = "singleStorey"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = "singleStorey"
+selectorAffix."g/singleStorey.slab.upright" = "singleStorey"
+selectorAffix."g/singleStorey.slab.italic" = "singleStorey"
+selectorAffix."g/singleStorey.sans" = "singleStorey"
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = "singleStorey"
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = "singleStorey"
+selectorAffix."gCrossedTail/singleStorey.sans" = "singleStorey"
 
 [prime.g.variants-buildup.stages.hook."*"]
 next = "ear"
@@ -3098,10 +3291,12 @@ selectorAffix.g = "bentHook"
 selectorAffix."g/sansSerif" = "bentHook"
 selectorAffix."g/hookTopBase" = "bentHook"
 selectorAffix."g/doubleStorey" = ""
-selectorAffix."g/singleStorey/autoSerifed/slab" = "bentHook"
-selectorAffix."g/singleStorey/autoSerifed/sans" = "bentHook"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = "bentHook"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = "bentHook"
+selectorAffix."g/singleStorey.slab.upright" = "bentHook"
+selectorAffix."g/singleStorey.slab.italic" = "bentHook"
+selectorAffix."g/singleStorey.sans" = "bentHook"
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = "bentHook"
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = "bentHook"
+selectorAffix."gCrossedTail/singleStorey.sans" = "bentHook"
 
 [prime.g.variants-buildup.stages.hook.flat-hook]
 rank = 2
@@ -3110,10 +3305,12 @@ selectorAffix.g = "flatHook"
 selectorAffix."g/sansSerif" = "flatHook"
 selectorAffix."g/hookTopBase" = "flatHook"
 selectorAffix."g/doubleStorey" = ""
-selectorAffix."g/singleStorey/autoSerifed/slab" = "flatHook"
-selectorAffix."g/singleStorey/autoSerifed/sans" = "flatHook"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = "bentHook"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = "bentHook"
+selectorAffix."g/singleStorey.slab.upright" = "flatHook"
+selectorAffix."g/singleStorey.slab.italic" = "flatHook"
+selectorAffix."g/singleStorey.sans" = "flatHook"
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = "bentHook"
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = "bentHook"
+selectorAffix."gCrossedTail/singleStorey.sans" = "bentHook"
 
 [prime.g.variants-buildup.stages.ear.serifless]
 rank = 1
@@ -3121,10 +3318,12 @@ selectorAffix.g = "serifless"
 selectorAffix."g/sansSerif" = "serifless"
 selectorAffix."g/hookTopBase" = "serifless"
 selectorAffix."g/doubleStorey" = ""
-selectorAffix."g/singleStorey/autoSerifed/slab" = "serifless"
-selectorAffix."g/singleStorey/autoSerifed/sans" = "serifless"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = "serifless"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = "serifless"
+selectorAffix."g/singleStorey.slab.upright" = "serifless"
+selectorAffix."g/singleStorey.slab.italic" = "serifless"
+selectorAffix."g/singleStorey.sans" = "serifless"
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = "serifless"
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = "serifless"
+selectorAffix."gCrossedTail/singleStorey.sans" = "serifless"
 
 [prime.g.variants-buildup.stages.ear.serifed]
 rank = 2
@@ -3133,10 +3332,12 @@ selectorAffix.g = "serifed"
 selectorAffix."g/sansSerif" = "serifless"
 selectorAffix."g/hookTopBase" = "serifless"
 selectorAffix."g/doubleStorey" = ""
-selectorAffix."g/singleStorey/autoSerifed/slab" = "serifed"
-selectorAffix."g/singleStorey/autoSerifed/sans" = "serifed"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = "serifed"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = "serifed"
+selectorAffix."g/singleStorey.slab.upright" = "serifed"
+selectorAffix."g/singleStorey.slab.italic" = "serifed"
+selectorAffix."g/singleStorey.sans" = "serifed"
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = "serifed"
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = "serifed"
+selectorAffix."gCrossedTail/singleStorey.sans" = "serifed"
 
 [prime.g.variants-buildup.stages.ear.top-cut]
 rank = 3
@@ -3145,10 +3346,12 @@ selectorAffix.g = "topCut"
 selectorAffix."g/sansSerif" = "topCut"
 selectorAffix."g/hookTopBase" = "serifless"
 selectorAffix."g/doubleStorey" = ""
-selectorAffix."g/singleStorey/autoSerifed/slab" = "topCut"
-selectorAffix."g/singleStorey/autoSerifed/sans" = "topCut"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = "topCut"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = "topCut"
+selectorAffix."g/singleStorey.slab.upright" = "topCut"
+selectorAffix."g/singleStorey.slab.italic" = "topCut"
+selectorAffix."g/singleStorey.sans" = "topCut"
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = "topCut"
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = "topCut"
+selectorAffix."gCrossedTail/singleStorey.sans" = "topCut"
 
 [prime.g.variants-buildup.stages.ear.flat-top-serifless]
 rank = 4
@@ -3158,10 +3361,12 @@ selectorAffix.g = "flatTopSerifless"
 selectorAffix."g/sansSerif" = "flatTopSerifless"
 selectorAffix."g/hookTopBase" = "flatTopSerifless"
 selectorAffix."g/doubleStorey" = ""
-selectorAffix."g/singleStorey/autoSerifed/slab" = "flatTopSerifless"
-selectorAffix."g/singleStorey/autoSerifed/sans" = "flatTopSerifless"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = "flatTopSerifless"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = "flatTopSerifless"
+selectorAffix."g/singleStorey.slab.upright" = "flatTopSerifless"
+selectorAffix."g/singleStorey.slab.italic" = "flatTopSerifless"
+selectorAffix."g/singleStorey.sans" = "flatTopSerifless"
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = "flatTopSerifless"
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = "flatTopSerifless"
+selectorAffix."gCrossedTail/singleStorey.sans" = "flatTopSerifless"
 
 [prime.g.variants-buildup.stages.ear.flat-top-serifed]
 rank = 5
@@ -3171,10 +3376,12 @@ selectorAffix.g = "flatTopSerifed"
 selectorAffix."g/sansSerif" = "flatTopSerifless"
 selectorAffix."g/hookTopBase" = "flatTopSerifless"
 selectorAffix."g/doubleStorey" = ""
-selectorAffix."g/singleStorey/autoSerifed/slab" = "flatTopSerifed"
-selectorAffix."g/singleStorey/autoSerifed/sans" = "flatTopSerifed"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = "flatTopSerifed"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = "flatTopSerifed"
+selectorAffix."g/singleStorey.slab.upright" = "flatTopSerifed"
+selectorAffix."g/singleStorey.slab.italic" = "flatTopSerifed"
+selectorAffix."g/singleStorey.sans" = "flatTopSerifed"
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = "flatTopSerifed"
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = "flatTopSerifed"
+selectorAffix."gCrossedTail/singleStorey.sans" = "flatTopSerifed"
 
 [prime.g.variants-buildup.stages.ear.earless-corner]
 rank = 6
@@ -3183,10 +3390,12 @@ selectorAffix.g = "earlessCorner"
 selectorAffix."g/sansSerif" = "earlessCorner"
 selectorAffix."g/hookTopBase" = "earlessCornerHTB"
 selectorAffix."g/doubleStorey" = ""
-selectorAffix."g/singleStorey/autoSerifed/slab" = "earlessCorner"
-selectorAffix."g/singleStorey/autoSerifed/sans" = "earlessCorner"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = "earlessCorner"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = "earlessCorner"
+selectorAffix."g/singleStorey.slab.upright" = "earlessCorner"
+selectorAffix."g/singleStorey.slab.italic" = "earlessCorner"
+selectorAffix."g/singleStorey.sans" = "earlessCorner"
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = "earlessCorner"
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = "earlessCorner"
+selectorAffix."gCrossedTail/singleStorey.sans" = "earlessCorner"
 
 [prime.g.variants-buildup.stages.ear.earless-rounded]
 rank = 7
@@ -3195,10 +3404,12 @@ selectorAffix.g = "earlessRounded"
 selectorAffix."g/sansSerif" = "earlessRounded"
 selectorAffix."g/hookTopBase" = "serifless"
 selectorAffix."g/doubleStorey" = ""
-selectorAffix."g/singleStorey/autoSerifed/slab" = "earlessRounded"
-selectorAffix."g/singleStorey/autoSerifed/sans" = "earlessRounded"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/slab" = "earlessRounded"
-selectorAffix."gCrossedTail/singleStorey/autoSerifed/sans" = "earlessRounded"
+selectorAffix."g/singleStorey.slab.upright" = "earlessRounded"
+selectorAffix."g/singleStorey.slab.italic" = "earlessRounded"
+selectorAffix."g/singleStorey.sans" = "earlessRounded"
+selectorAffix."gCrossedTail/singleStorey.slab.upright" = "earlessRounded"
+selectorAffix."gCrossedTail/singleStorey.slab.italic" = "earlessRounded"
+selectorAffix."gCrossedTail/singleStorey.sans" = "earlessRounded"
 
 
 
@@ -3294,7 +3505,17 @@ description = "`i` like a straight line"
 selector.dotlessi = "serifless"
 selector."dotlessi/sansSerif" = "serifless"
 selector."dotlessi/compLigRight" = "hooky"
+selector."dotlessi/tailless.slab.upright" = "serifless"
+selector."dotlessi/tailless.slab.italic" = "serifless"
+selector."dotlessi/tailless.sans" = "serifless"
+selector."dotlessiHookLeft/tailless.slab.upright" = "serifless"
+selector."dotlessiHookLeft/tailless.slab.italic" = "serifless"
+selector."dotlessiHookLeft/tailless.sans" = "serifless"
 selector."latn/iota" = "flatTailed"
+selector.dotlessiRTail = "seriflessRTail"
+selector."dotlessiPigtail.upright.slab" = "serifless"
+selector."dotlessiPigtail.upright.sans" = "serifless"
+selector."dotlessiPigtail.italic" = "serifless"
 selector."cyrl/ghe.SRB" = "flatTailed"
 
 [prime.i.variants.hooky]
@@ -3304,7 +3525,17 @@ description = "Hooky `i`"
 selector.dotlessi = "hooky"
 selector."dotlessi/sansSerif" = "serifless"
 selector."dotlessi/compLigRight" = "hooky"
+selector."dotlessi/tailless.slab.upright" = "hooky"
+selector."dotlessi/tailless.slab.italic" = "hooky"
+selector."dotlessi/tailless.sans" = "hooky"
+selector."dotlessiHookLeft/tailless.slab.upright" = "serifless"
+selector."dotlessiHookLeft/tailless.slab.italic" = "serifless"
+selector."dotlessiHookLeft/tailless.sans" = "serifless"
 selector."latn/iota" = "serifedFlatTailed"
+selector.dotlessiRTail = "hookyRTail"
+selector."dotlessiPigtail.upright.slab" = "hooky"
+selector."dotlessiPigtail.upright.sans" = "hooky"
+selector."dotlessiPigtail.italic" = "hooky"
 selector."cyrl/ghe.SRB" = "serifedFlatTailed"
 
 [prime.i.variants.hooky-bottom]
@@ -3314,7 +3545,17 @@ description = "`i` with a sharp-turning horizontal tail"
 selector.dotlessi = "hookyBottom"
 selector."dotlessi/sansSerif" = "serifless"
 selector."dotlessi/compLigRight" = "zshaped"
+selector."dotlessi/tailless.slab.upright" = "hookyBottom"
+selector."dotlessi/tailless.slab.italic" = "hookyBottom"
+selector."dotlessi/tailless.sans" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.slab.upright" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.slab.italic" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.sans" = "hookyBottom"
 selector."latn/iota" = "flatTailed"
+selector.dotlessiRTail = "seriflessRTail"
+selector."dotlessiPigtail.upright.slab" = "hookyBottom"
+selector."dotlessiPigtail.upright.sans" = "hookyBottom"
+selector."dotlessiPigtail.italic" = "serifless"
 selector."cyrl/ghe.SRB" = "hookyBottom"
 
 [prime.i.variants.zshaped]
@@ -3324,7 +3565,17 @@ description = "Z-shaped `i`"
 selector.dotlessi = "zshaped"
 selector."dotlessi/sansSerif" = "serifless"
 selector."dotlessi/compLigRight" = "zshaped"
+selector."dotlessi/tailless.slab.upright" = "zshaped"
+selector."dotlessi/tailless.slab.italic" = "zshaped"
+selector."dotlessi/tailless.sans" = "zshaped"
+selector."dotlessiHookLeft/tailless.slab.upright" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.slab.italic" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.sans" = "hookyBottom"
 selector."latn/iota" = "serifedFlatTailed"
+selector.dotlessiRTail = "hookyRTail"
+selector."dotlessiPigtail.upright.slab" = "zshaped"
+selector."dotlessiPigtail.upright.sans" = "zshaped"
+selector."dotlessiPigtail.italic" = "hooky"
 selector."cyrl/ghe.SRB" = "zshaped"
 
 [prime.i.variants.serifed]
@@ -3334,7 +3585,17 @@ description = "Serifed `i`"
 selector.dotlessi = "serifed"
 selector."dotlessi/sansSerif" = "serifless"
 selector."dotlessi/compLigRight" = "serifed"
+selector."dotlessi/tailless.slab.upright" = "serifed"
+selector."dotlessi/tailless.slab.italic" = "serifed"
+selector."dotlessi/tailless.sans" = "serifed"
+selector."dotlessiHookLeft/tailless.slab.upright" = "serifed"
+selector."dotlessiHookLeft/tailless.slab.italic" = "serifed"
+selector."dotlessiHookLeft/tailless.sans" = "serifed"
 selector."latn/iota" = "serifedFlatTailed"
+selector.dotlessiRTail = "hookyRTail"
+selector."dotlessiPigtail.upright.slab" = "zshaped"
+selector."dotlessiPigtail.upright.sans" = "zshaped"
+selector."dotlessiPigtail.italic" = "serifed"
 selector."cyrl/ghe.SRB" = "zshaped"
 
 [prime.i.variants.serifed-asymmetric]
@@ -3344,7 +3605,17 @@ description = "`i` with shorter top serif and full bottom serif"
 selector.dotlessi = "serifedAsymmetric"
 selector."dotlessi/sansSerif" = "serifless"
 selector."dotlessi/compLigRight" = "serifed"
+selector."dotlessi/tailless.slab.upright" = "serifedAsymmetric"
+selector."dotlessi/tailless.slab.italic" = "serifedAsymmetric"
+selector."dotlessi/tailless.sans" = "serifedAsymmetric"
+selector."dotlessiHookLeft/tailless.slab.upright" = "serifed"
+selector."dotlessiHookLeft/tailless.slab.italic" = "serifed"
+selector."dotlessiHookLeft/tailless.sans" = "serifed"
 selector."latn/iota" = "serifedFlatTailed"
+selector.dotlessiRTail = "hookyRTail"
+selector."dotlessiPigtail.upright.slab" = "zshapedAsymmetric"
+selector."dotlessiPigtail.upright.sans" = "zshapedAsymmetric"
+selector."dotlessiPigtail.italic" = "serifedAsymmetric"
 selector."cyrl/ghe.SRB" = "zshapedAsymmetric"
 
 [prime.i.variants.tailed]
@@ -3354,7 +3625,17 @@ description = "`i` with curly tail"
 selector.dotlessi = "tailed"
 selector."dotlessi/sansSerif" = "tailed"
 selector."dotlessi/compLigRight" = "tailedSerifed"
+selector."dotlessi/tailless.slab.upright" = "hookyBottom"
+selector."dotlessi/tailless.slab.italic" = "hookyBottom"
+selector."dotlessi/tailless.sans" = "serifless"
+selector."dotlessiHookLeft/tailless.slab.upright" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.slab.italic" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.sans" = "serifless"
 selector."latn/iota" = "tailed"
+selector.dotlessiRTail = "seriflessRTail"
+selector."dotlessiPigtail.upright.slab" = "hookyBottom"
+selector."dotlessiPigtail.upright.sans" = "serifless"
+selector."dotlessiPigtail.italic" = "serifless"
 selector."cyrl/ghe.SRB" = "tailed"
 
 [prime.i.variants.tailed-serifed]
@@ -3364,7 +3645,17 @@ description = "`i` with top serif and curly tail"
 selector.dotlessi = "tailedSerifed"
 selector."dotlessi/sansSerif" = "tailed"
 selector."dotlessi/compLigRight" = "tailedSerifed"
+selector."dotlessi/tailless.slab.upright" = "serifed"
+selector."dotlessi/tailless.slab.italic" = "zshaped"
+selector."dotlessi/tailless.sans" = "hooky"
+selector."dotlessiHookLeft/tailless.slab.upright" = "serifed"
+selector."dotlessiHookLeft/tailless.slab.italic" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.sans" = "serifless"
 selector."latn/iota" = "tailedSerifed"
+selector.dotlessiRTail = "hookyRTail"
+selector."dotlessiPigtail.upright.slab" = "zshaped"
+selector."dotlessiPigtail.upright.sans" = "hooky"
+selector."dotlessiPigtail.italic" = "hooky"
 selector."cyrl/ghe.SRB" = "tailedSerifed"
 
 [prime.i.variants.flat-tailed]
@@ -3374,7 +3665,17 @@ description = "`i` with curly-then-flat tail"
 selector.dotlessi = "flatTailed"
 selector."dotlessi/sansSerif" = "flatTailed"
 selector."dotlessi/compLigRight" = "serifedFlatTailed"
+selector."dotlessi/tailless.slab.upright" = "hookyBottom"
+selector."dotlessi/tailless.slab.italic" = "hookyBottom"
+selector."dotlessi/tailless.sans" = "serifless"
+selector."dotlessiHookLeft/tailless.slab.upright" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.slab.italic" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.sans" = "serifless"
 selector."latn/iota" = "flatTailed"
+selector.dotlessiRTail = "seriflessRTail"
+selector."dotlessiPigtail.upright.slab" = "hookyBottom"
+selector."dotlessiPigtail.upright.sans" = "serifless"
+selector."dotlessiPigtail.italic" = "serifless"
 selector."cyrl/ghe.SRB" = "flatTailed"
 
 [prime.i.variants.serifed-flat-tailed]
@@ -3384,7 +3685,17 @@ description = "`i` with top serif and curly-then-flat tail"
 selector.dotlessi = "serifedFlatTailed"
 selector."dotlessi/sansSerif" = "flatTailed"
 selector."dotlessi/compLigRight" = "serifedFlatTailed"
+selector."dotlessi/tailless.slab.upright" = "serifed"
+selector."dotlessi/tailless.slab.italic" = "zshaped"
+selector."dotlessi/tailless.sans" = "hooky"
+selector."dotlessiHookLeft/tailless.slab.upright" = "serifed"
+selector."dotlessiHookLeft/tailless.slab.italic" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.sans" = "serifless"
 selector."latn/iota" = "serifedFlatTailed"
+selector.dotlessiRTail = "hookyRTail"
+selector."dotlessiPigtail.upright.slab" = "zshaped"
+selector."dotlessiPigtail.upright.sans" = "hooky"
+selector."dotlessiPigtail.italic" = "hooky"
 selector."cyrl/ghe.SRB" = "serifedFlatTailed"
 
 [prime.i.variants.diagonal-tailed]
@@ -3394,7 +3705,17 @@ description = "`i` with diagonal tail"
 selector.dotlessi = "diagonalTailed"
 selector."dotlessi/sansSerif" = "diagonalTailed"
 selector."dotlessi/compLigRight" = "serifedDiagonalTailed"
+selector."dotlessi/tailless.slab.upright" = "hookyBottom"
+selector."dotlessi/tailless.slab.italic" = "hookyBottom"
+selector."dotlessi/tailless.sans" = "serifless"
+selector."dotlessiHookLeft/tailless.slab.upright" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.slab.italic" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.sans" = "serifless"
 selector."latn/iota" = "diagonalTailed"
+selector.dotlessiRTail = "seriflessRTail"
+selector."dotlessiPigtail.upright.slab" = "hookyBottom"
+selector."dotlessiPigtail.upright.sans" = "serifless"
+selector."dotlessiPigtail.italic" = "serifless"
 selector."cyrl/ghe.SRB" = "diagonalTailed"
 
 [prime.i.variants.serifed-diagonal-tailed]
@@ -3404,7 +3725,17 @@ description = "`i` with top serif and diagonal tail"
 selector.dotlessi = "serifedDiagonalTailed"
 selector."dotlessi/sansSerif" = "diagonalTailed"
 selector."dotlessi/compLigRight" = "serifedDiagonalTailed"
+selector."dotlessi/tailless.slab.upright" = "serifed"
+selector."dotlessi/tailless.slab.italic" = "zshaped"
+selector."dotlessi/tailless.sans" = "hooky"
+selector."dotlessiHookLeft/tailless.slab.upright" = "serifed"
+selector."dotlessiHookLeft/tailless.slab.italic" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.sans" = "serifless"
 selector."latn/iota" = "serifedDiagonalTailed"
+selector.dotlessiRTail = "hookyRTail"
+selector."dotlessiPigtail.upright.slab" = "zshaped"
+selector."dotlessiPigtail.upright.sans" = "hooky"
+selector."dotlessiPigtail.italic" = "hooky"
 selector."cyrl/ghe.SRB" = "serifedDiagonalTailed"
 
 [prime.i.variants.semi-tailed]
@@ -3414,7 +3745,17 @@ description = "`i` with slightly curly tail"
 selector.dotlessi = "semiTailed"
 selector."dotlessi/sansSerif" = "semiTailed"
 selector."dotlessi/compLigRight" = "serifedSemiTailed"
+selector."dotlessi/tailless.slab.upright" = "hookyBottom"
+selector."dotlessi/tailless.slab.italic" = "hookyBottom"
+selector."dotlessi/tailless.sans" = "serifless"
+selector."dotlessiHookLeft/tailless.slab.upright" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.slab.italic" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.sans" = "serifless"
 selector."latn/iota" = "semiTailed"
+selector.dotlessiRTail = "seriflessRTail"
+selector."dotlessiPigtail.upright.slab" = "hookyBottom"
+selector."dotlessiPigtail.upright.sans" = "serifless"
+selector."dotlessiPigtail.italic" = "serifless"
 selector."cyrl/ghe.SRB" = "semiTailed"
 
 [prime.i.variants.serifed-semi-tailed]
@@ -3424,7 +3765,17 @@ description = "`i` with top serif and slightly curly tail"
 selector.dotlessi = "serifedSemiTailed"
 selector."dotlessi/sansSerif" = "semiTailed"
 selector."dotlessi/compLigRight" = "serifedSemiTailed"
+selector."dotlessi/tailless.slab.upright" = "serifed"
+selector."dotlessi/tailless.slab.italic" = "zshaped"
+selector."dotlessi/tailless.sans" = "hooky"
+selector."dotlessiHookLeft/tailless.slab.upright" = "serifed"
+selector."dotlessiHookLeft/tailless.slab.italic" = "hookyBottom"
+selector."dotlessiHookLeft/tailless.sans" = "serifless"
 selector."latn/iota" = "serifedSemiTailed"
+selector.dotlessiRTail = "hookyRTail"
+selector."dotlessiPigtail.upright.slab" = "zshaped"
+selector."dotlessiPigtail.upright.sans" = "hooky"
+selector."dotlessiPigtail.italic" = "hooky"
 selector."cyrl/ghe.SRB" = "serifedSemiTailed"
 
 
@@ -3440,6 +3791,7 @@ selector.dotlessj = "bentHookSerifless"
 selector."dotlessj/sansSerif" = "bentHookSerifless"
 selector.dotlessjHookTop = "bentHookSerifless"
 selector.dotlessjCurlyTail = "bentHookSerifless"
+selector."cuatrillo/dotlessj" = "bentHook"
 
 [prime.j.variants.serifed]
 rank = 2
@@ -3448,6 +3800,7 @@ selector.dotlessj = "bentHookSerifed"
 selector."dotlessj/sansSerif" = "bentHookSerifless"
 selector.dotlessjHookTop = "bentHookShortSerifed"
 selector.dotlessjCurlyTail = "bentHookSerifed"
+selector."cuatrillo/dotlessj" = "bentHook"
 
 [prime.j.variants.straight-line]
 rank = 3
@@ -3456,6 +3809,7 @@ selector.dotlessj = "straightSerifless"
 selector."dotlessj/sansSerif" = "straightSerifless"
 selector.dotlessjHookTop = "straightSerifless"
 selector.dotlessjCurlyTail = "bentHookSerifless"
+selector."cuatrillo/dotlessj" = "straight"
 
 [prime.j.variants.hooky]
 rank = 4
@@ -3464,6 +3818,7 @@ selector.dotlessj = "straightSerifed"
 selector."dotlessj/sansSerif" = "straightSerifless"
 selector.dotlessjHookTop = "straightShortSerifed"
 selector.dotlessjCurlyTail = "bentHookSerifed"
+selector."cuatrillo/dotlessj" = "straight"
 
 [prime.j.variants.flat-hook-serifless]
 rank = 5
@@ -3472,6 +3827,7 @@ selector.dotlessj = "flatHookSerifless"
 selector."dotlessj/sansSerif" = "flatHookSerifless"
 selector.dotlessjHookTop = "flatHookSerifless"
 selector.dotlessjCurlyTail = "bentHookSerifless"
+selector."cuatrillo/dotlessj" = "flatHook"
 
 [prime.j.variants.flat-hook-serifed]
 rank = 6
@@ -3480,6 +3836,7 @@ selector.dotlessj = "flatHookSerifed"
 selector."dotlessj/sansSerif" = "flatHookSerifless"
 selector.dotlessjHookTop = "flatHookShortSerifed"
 selector.dotlessjCurlyTail = "bentHookSerifed"
+selector."cuatrillo/dotlessj" = "flatHook"
 
 [prime.j.variants.diagonal-tailed-serifless]
 rank = 7
@@ -3488,6 +3845,7 @@ selector.dotlessj = "diagonalTailedSerifless"
 selector."dotlessj/sansSerif" = "diagonalTailedSerifless"
 selector.dotlessjHookTop = "diagonalTailedSerifless"
 selector.dotlessjCurlyTail = "bentHookSerifless"
+selector."cuatrillo/dotlessj" = "diagonalTailed"
 
 [prime.j.variants.diagonal-tailed-serifed]
 rank = 8
@@ -3496,6 +3854,7 @@ selector.dotlessj = "diagonalTailedSerifed"
 selector."dotlessj/sansSerif" = "diagonalTailedSerifless"
 selector.dotlessjHookTop = "diagonalTailedShortSerifed"
 selector.dotlessjCurlyTail = "bentHookSerifed"
+selector."cuatrillo/dotlessj" = "diagonalTailed"
 
 [prime.j.variants.narrow-serifless]
 rank = 9
@@ -3504,6 +3863,7 @@ selector.dotlessj = "narrowBentHookSerifless"
 selector."dotlessj/sansSerif" = "narrowBentHookSerifless"
 selector.dotlessjHookTop = "narrowBentHookSerifless"
 selector.dotlessjCurlyTail = "bentHookSerifless"
+selector."cuatrillo/dotlessj" = "bentHook"
 
 [prime.j.variants.narrow-serifed]
 rank = 10
@@ -3512,6 +3872,7 @@ selector.dotlessj = "narrowBentHookSerifed"
 selector."dotlessj/sansSerif" = "narrowBentHookSerifless"
 selector.dotlessjHookTop = "narrowBentHookShortSerifed"
 selector.dotlessjCurlyTail = "bentHookSerifed"
+selector."cuatrillo/dotlessj" = "bentHook"
 
 
 
@@ -3676,9 +4037,10 @@ selector.l = "serifless"
 selector."l/sansSerif" = "serifless"
 selector."l/compLigRight" = "hooky"
 selector."l/reduced/decompress" = "seriflessDec"
+selector."l/phoneticLeft" = "seriflessPL"
+selector."l/bottomSerif/leftHalf" = "serifless"
 selector.lRTail = "seriflessRTail"
 selector."lRTail/reduced/decompress" = "seriflessRTailDec"
-selector."l/phoneticLeft" = "seriflessPL"
 selector.lCurlyTail = "serifless"
 selector."lyogh/l" = "serifless"
 
@@ -3690,9 +4052,10 @@ selector.l = "hooky"
 selector."l/sansSerif" = "serifless"
 selector."l/compLigRight" = "hooky"
 selector."l/reduced/decompress" = "hookyDec"
+selector."l/phoneticLeft" = "hookyPL"
+selector."l/bottomSerif/leftHalf" = "serifless"
 selector.lRTail = "hookyRTail"
 selector."lRTail/reduced/decompress" = "hookyRTailDec"
-selector."l/phoneticLeft" = "hookyPL"
 selector.lCurlyTail = "hooky"
 selector."lyogh/l" = "hooky"
 
@@ -3704,9 +4067,10 @@ selector.l = "hookyBottom"
 selector."l/sansSerif" = "serifless"
 selector."l/compLigRight" = "zshaped"
 selector."l/reduced/decompress" = "hookyBottomDec"
+selector."l/phoneticLeft" = "seriflessPL"
+selector."l/bottomSerif/leftHalf" = "serifless"
 selector.lRTail = "seriflessRTail"
 selector."lRTail/reduced/decompress" = "seriflessRTailDec"
-selector."l/phoneticLeft" = "seriflessPL"
 selector.lCurlyTail = "serifless"
 selector."lyogh/l" = "serifless"
 
@@ -3718,9 +4082,10 @@ selector.l = "zshaped"
 selector."l/sansSerif" = "serifless"
 selector."l/compLigRight" = "zshaped"
 selector."l/reduced/decompress" = "zshaped"
+selector."l/phoneticLeft" = "hookyPL"
+selector."l/bottomSerif/leftHalf" = "serifless"
 selector.lRTail = "hookyRTail"
 selector."lRTail/reduced/decompress" = "hookyRTailDec"
-selector."l/phoneticLeft" = "hookyPL"
 selector.lCurlyTail = "hooky"
 selector."lyogh/l" = "hooky"
 
@@ -3732,9 +4097,10 @@ selector.l = "serifed"
 selector."l/sansSerif" = "serifless"
 selector."l/compLigRight" = "serifed"
 selector."l/reduced/decompress" = "serifed"
+selector."l/phoneticLeft" = "hookyPL"
+selector."l/bottomSerif/leftHalf" = "serifed"
 selector.lRTail = "hookyRTail"
 selector."lRTail/reduced/decompress" = "hookyRTailDec"
-selector."l/phoneticLeft" = "hookyPL"
 selector.lCurlyTail = "hooky"
 selector."lyogh/l" = "hooky"
 
@@ -3746,9 +4112,10 @@ selector.l = "serifedAsymmetric"
 selector."l/sansSerif" = "serifless"
 selector."l/compLigRight" = "serifed"
 selector."l/reduced/decompress" = "serifedAsymmetric"
+selector."l/phoneticLeft" = "hookyPL"
+selector."l/bottomSerif/leftHalf" = "serifed"
 selector.lRTail = "hookyRTail"
 selector."lRTail/reduced/decompress" = "hookyRTailDec"
-selector."l/phoneticLeft" = "hookyPL"
 selector.lCurlyTail = "hooky"
 selector."lyogh/l" = "hooky"
 
@@ -3760,9 +4127,10 @@ selector.l = "tailed"
 selector."l/sansSerif" = "tailed"
 selector."l/compLigRight" = "tailedSerifed"
 selector."l/reduced/decompress" = "tailedDec"
+selector."l/phoneticLeft" = "seriflessPL"
+selector."l/bottomSerif/leftHalf" = "serifless"
 selector.lRTail = "seriflessRTail"
 selector."lRTail/reduced/decompress" = "seriflessRTailDec"
-selector."l/phoneticLeft" = "seriflessPL"
 selector.lCurlyTail = "serifless"
 selector."lyogh/l" = "serifless"
 
@@ -3774,9 +4142,10 @@ selector.l = "tailedSerifed"
 selector."l/sansSerif" = "tailed"
 selector."l/compLigRight" = "tailedSerifed"
 selector."l/reduced/decompress" = "tailedSerifed"
+selector."l/phoneticLeft" = "hookyPL"
+selector."l/bottomSerif/leftHalf" = "serifless"
 selector.lRTail = "hookyRTail"
 selector."lRTail/reduced/decompress" = "hookyRTailDec"
-selector."l/phoneticLeft" = "hookyPL"
 selector.lCurlyTail = "hooky"
 selector."lyogh/l" = "hooky"
 
@@ -3788,9 +4157,10 @@ selector.l = "flatTailed"
 selector."l/sansSerif" = "flatTailed"
 selector."l/compLigRight" = "serifedFlatTailed"
 selector."l/reduced/decompress" = "flatTailedDec"
+selector."l/phoneticLeft" = "seriflessPL"
+selector."l/bottomSerif/leftHalf" = "serifless"
 selector.lRTail = "seriflessRTail"
 selector."lRTail/reduced/decompress" = "seriflessRTailDec"
-selector."l/phoneticLeft" = "seriflessPL"
 selector.lCurlyTail = "serifless"
 selector."lyogh/l" = "serifless"
 
@@ -3802,9 +4172,10 @@ selector.l = "serifedFlatTailed"
 selector."l/sansSerif" = "flatTailed"
 selector."l/compLigRight" = "serifedFlatTailed"
 selector."l/reduced/decompress" = "serifedFlatTailed"
+selector."l/phoneticLeft" = "hookyPL"
+selector."l/bottomSerif/leftHalf" = "serifless"
 selector.lRTail = "hookyRTail"
 selector."lRTail/reduced/decompress" = "hookyRTailDec"
-selector."l/phoneticLeft" = "hookyPL"
 selector.lCurlyTail = "hooky"
 selector."lyogh/l" = "hooky"
 
@@ -3816,9 +4187,10 @@ selector.l = "diagonalTailed"
 selector."l/sansSerif" = "diagonalTailed"
 selector."l/compLigRight" = "serifedDiagonalTailed"
 selector."l/reduced/decompress" = "diagonalTailedDec"
+selector."l/phoneticLeft" = "seriflessPL"
+selector."l/bottomSerif/leftHalf" = "serifless"
 selector.lRTail = "seriflessRTail"
 selector."lRTail/reduced/decompress" = "seriflessRTailDec"
-selector."l/phoneticLeft" = "seriflessPL"
 selector.lCurlyTail = "serifless"
 selector."lyogh/l" = "serifless"
 
@@ -3830,9 +4202,10 @@ selector.l = "serifedDiagonalTailed"
 selector."l/sansSerif" = "diagonalTailed"
 selector."l/compLigRight" = "serifedDiagonalTailed"
 selector."l/reduced/decompress" = "serifedDiagonalTailed"
+selector."l/phoneticLeft" = "hookyPL"
+selector."l/bottomSerif/leftHalf" = "serifless"
 selector.lRTail = "hookyRTail"
 selector."lRTail/reduced/decompress" = "hookyRTailDec"
-selector."l/phoneticLeft" = "hookyPL"
 selector.lCurlyTail = "hooky"
 selector."lyogh/l" = "hooky"
 
@@ -3844,9 +4217,10 @@ selector.l = "semiTailed"
 selector."l/sansSerif" = "semiTailed"
 selector."l/compLigRight" = "serifedSemiTailed"
 selector."l/reduced/decompress" = "semiTailedDec"
+selector."l/phoneticLeft" = "seriflessPL"
+selector."l/bottomSerif/leftHalf" = "serifless"
 selector.lRTail = "seriflessRTail"
 selector."lRTail/reduced/decompress" = "seriflessRTailDec"
-selector."l/phoneticLeft" = "seriflessPL"
 selector.lCurlyTail = "serifless"
 selector."lyogh/l" = "serifless"
 
@@ -3858,9 +4232,10 @@ selector.l = "serifedSemiTailed"
 selector."l/sansSerif" = "semiTailed"
 selector."l/compLigRight" = "serifedSemiTailed"
 selector."l/reduced/decompress" = "serifedSemiTailed"
+selector."l/phoneticLeft" = "hookyPL"
+selector."l/bottomSerif/leftHalf" = "serifless"
 selector.lRTail = "hookyRTail"
 selector."lRTail/reduced/decompress" = "hookyRTailDec"
-selector."l/phoneticLeft" = "hookyPL"
 selector.lCurlyTail = "hooky"
 selector."lyogh/l" = "hooky"
 
@@ -4125,7 +4500,7 @@ selectorAffix."n/sansSerif" = "flatTop"
 selectorAffix."n/descBase" = "flatTop"
 selectorAffix.nHookLeft = "flatTop"
 selectorAffix.eng = "flatTop"
-selectorAffix."eng/phoneticRight" = "flatTop"
+selectorAffix."eng/phoneticRight" = ""
 selectorAffix.engHookLeft = "flatTop"
 selectorAffix."cyrl/pe.italic" = ""
 selectorAffix."cyrl/pe.italic/descBase" = ""
@@ -4140,7 +4515,7 @@ selectorAffix."n/sansSerif" = "earlessCorner"
 selectorAffix."n/descBase" = "earlessCorner"
 selectorAffix.nHookLeft = "earlessCorner"
 selectorAffix.eng = "earlessCorner"
-selectorAffix."eng/phoneticRight" = "earlessCornerHTB"
+selectorAffix."eng/phoneticRight" = ""
 selectorAffix.engHookLeft = "earlessCorner"
 selectorAffix."cyrl/pe.italic" = ""
 selectorAffix."cyrl/pe.italic/descBase" = ""
@@ -4155,7 +4530,7 @@ selectorAffix."n/sansSerif" = "earlessRounded"
 selectorAffix."n/descBase" = "earlessRounded"
 selectorAffix.nHookLeft = "earlessRounded"
 selectorAffix.eng = "earlessRounded"
-selectorAffix."eng/phoneticRight" = "earlessRoundedHTB"
+selectorAffix."eng/phoneticRight" = ""
 selectorAffix.engHookLeft = "earlessRounded"
 selectorAffix."cyrl/pe.italic" = ""
 selectorAffix."cyrl/pe.italic/descBase" = ""
@@ -4521,8 +4896,9 @@ selectorAffix."r/sansSerif" = ""
 selectorAffix."r/rTailBase" = ""
 selectorAffix."r/ascBase" = ""
 selectorAffix."r/hookTopBase" = ""
+selectorAffix."lFlap/r" = ""
 selectorAffix.rFlap = "earlessRounded"
-selectorAffix.rNeedle = ""
+selectorAffix.rHalf = ""
 
 [prime.r.variants-buildup.stages.body.flat-top]
 rank = 2
@@ -4534,8 +4910,9 @@ selectorAffix."r/sansSerif" = "flatTop"
 selectorAffix."r/rTailBase" = "flatTop"
 selectorAffix."r/ascBase" = ""
 selectorAffix."r/hookTopBase" = "flatTop"
+selectorAffix."lFlap/r" = "flatTop"
 selectorAffix.rFlap = "earlessRounded"
-selectorAffix.rNeedle = "flatTop"
+selectorAffix.rHalf = "flatTop"
 
 [prime.r.variants-buildup.stages.body.earless-corner]
 rank = 3
@@ -4546,8 +4923,9 @@ selectorAffix."r/sansSerif" = "earlessCorner"
 selectorAffix."r/rTailBase" = "earlessCorner"
 selectorAffix."r/ascBase" = ""
 selectorAffix."r/hookTopBase" = "earlessCornerHTB"
+selectorAffix."lFlap/r" = "earlessCornerHTB"
 selectorAffix.rFlap = "earlessRounded"
-selectorAffix.rNeedle = "earlessCorner"
+selectorAffix.rHalf = "earlessCorner"
 
 [prime.r.variants-buildup.stages.body.earless-rounded]
 rank = 4
@@ -4558,8 +4936,9 @@ selectorAffix."r/sansSerif" = "earlessRounded"
 selectorAffix."r/rTailBase" = "earlessRounded"
 selectorAffix."r/ascBase" = ""
 selectorAffix."r/hookTopBase" = ""
+selectorAffix."lFlap/r" = ""
 selectorAffix.rFlap = "earlessRounded"
-selectorAffix.rNeedle = "earlessRounded"
+selectorAffix.rHalf = "earlessRounded"
 
 [prime.r.variants-buildup.stages.body.hookless]
 rank = 5
@@ -4569,8 +4948,9 @@ selectorAffix."r/sansSerif" = "hookless"
 selectorAffix."r/rTailBase" = "hookless"
 selectorAffix."r/ascBase" = "hookless"
 selectorAffix."r/hookTopBase" = "hookless"
-selectorAffix.rFlap = "earlessRounded"
-selectorAffix.rNeedle = ""
+selectorAffix."lFlap/r" = "hookless"
+selectorAffix.rFlap = "earlessRoundedHookless"
+selectorAffix.rHalf = ""
 
 [prime.r.variants-buildup.stages.body.corner-hooked]
 rank = 6
@@ -4580,8 +4960,9 @@ selectorAffix."r/sansSerif" = "hookless"
 selectorAffix."r/rTailBase" = "cornerHooked"
 selectorAffix."r/ascBase" = "cornerHooked"
 selectorAffix."r/hookTopBase" = "cornerHooked"
-selectorAffix.rFlap = "earlessRounded"
-selectorAffix.rNeedle = ""
+selectorAffix."lFlap/r" = "cornerHooked"
+selectorAffix.rFlap = "earlessRoundedCornerHooked"
+selectorAffix.rHalf = ""
 
 [prime.r.variants-buildup.stages.body.compact]
 rank = 7
@@ -4591,8 +4972,9 @@ selectorAffix."r/sansSerif" = "compact"
 selectorAffix."r/rTailBase" = "compact"
 selectorAffix."r/ascBase" = "compact"
 selectorAffix."r/hookTopBase" = "compact"
-selectorAffix.rFlap = "earlessRounded"
-selectorAffix.rNeedle = ""
+selectorAffix."lFlap/r" = "compact"
+selectorAffix.rFlap = "earlessRoundedCompact"
+selectorAffix.rHalf = ""
 
 [prime.r.variants-buildup.stages.body.narrow-hook]
 rank = 8
@@ -4603,8 +4985,9 @@ selectorAffix."r/sansSerif" = "narrowHook"
 selectorAffix."r/rTailBase" = "narrowHook"
 selectorAffix."r/ascBase" = "narrowHook"
 selectorAffix."r/hookTopBase" = "narrowHook"
-selectorAffix.rFlap = "earlessRounded"
-selectorAffix.rNeedle = ""
+selectorAffix."lFlap/r" = "narrowHook"
+selectorAffix.rFlap = "earlessRoundedNarrowHook"
+selectorAffix.rHalf = ""
 
 [prime.r.variants-buildup.stages.serifs.serifless]
 rank = 1
@@ -4615,8 +4998,9 @@ selectorAffix."r/sansSerif" = "serifless"
 selectorAffix."r/rTailBase" = "serifless"
 selectorAffix."r/ascBase" = "serifless"
 selectorAffix."r/hookTopBase" = "serifless"
+selectorAffix."lFlap/r" = "serifless"
 selectorAffix.rFlap = "serifless"
-selectorAffix.rNeedle = "serifless"
+selectorAffix.rHalf = "serifless"
 
 [prime.r.variants-buildup.stages.serifs.top-serifed]
 rank = 2
@@ -4627,8 +5011,9 @@ selectorAffix."r/sansSerif" = "serifless"
 selectorAffix."r/rTailBase" = "topSerifed"
 selectorAffix."r/ascBase" = "serifless"
 selectorAffix."r/hookTopBase" = "serifless"
+selectorAffix."lFlap/r" = "serifless"
 selectorAffix.rFlap = "serifless"
-selectorAffix.rNeedle = "topSerifed"
+selectorAffix.rHalf = "topSerifed"
 
 [prime.r.variants-buildup.stages.serifs.base-serifed]
 rank = 3
@@ -4639,8 +5024,9 @@ selectorAffix."r/sansSerif" = "serifless"
 selectorAffix."r/rTailBase" = "serifless"
 selectorAffix."r/ascBase" = "baseSerifed"
 selectorAffix."r/hookTopBase" = "baseSerifed"
+selectorAffix."lFlap/r" = "serifless"
 selectorAffix.rFlap = "baseSerifed"
-selectorAffix.rNeedle = "baseSerifed"
+selectorAffix.rHalf = "baseSerifed"
 
 [prime.r.variants-buildup.stages.serifs.serifed]
 rank = 4
@@ -4650,8 +5036,9 @@ selectorAffix."r/sansSerif" = "serifless"
 selectorAffix."r/rTailBase" = { if =  [{ body = "earless-corner" }, { body = "earless-rounded" }], then = "serifless", else = "topSerifed" }
 selectorAffix."r/ascBase" = "baseSerifed"
 selectorAffix."r/hookTopBase" = "baseSerifed"
+selectorAffix."lFlap/r" = "serifless"
 selectorAffix.rFlap = "baseSerifed"
-selectorAffix.rNeedle = "serifed"
+selectorAffix.rHalf = "serifed"
 
 
 
@@ -4888,6 +5275,7 @@ selectorAffix."u/descBase" = "descBase"
 selectorAffix.uShortLeg = "toothed"
 selectorAffix.uLongLeg = "toothed"
 selectorAffix.uHookLeft = "toothed"
+selectorAffix.uRTail = "toothed"
 selectorAffix.uHookLeftLongLeg = "toothed"
 selectorAffix.uHookLeftLongLegRTail = "toothed"
 selectorAffix.uu = "toothed"
@@ -4915,6 +5303,7 @@ selectorAffix."u/descBase" = "descBase"
 selectorAffix.uShortLeg = "tailed"
 selectorAffix.uLongLeg = "toothed"
 selectorAffix.uHookLeft = "tailed"
+selectorAffix.uRTail = "toothed"
 selectorAffix.uHookLeftLongLeg = "toothed"
 selectorAffix.uHookLeftLongLegRTail = "toothed"
 selectorAffix.uu = "tailed"
@@ -4943,6 +5332,7 @@ selectorAffix."u/descBase" = "descBase"
 selectorAffix.uShortLeg = "flatBottom"
 selectorAffix.uLongLeg = "flatBottom"
 selectorAffix.uHookLeft = "flatBottom"
+selectorAffix.uRTail = "flatBottom"
 selectorAffix.uHookLeftLongLeg = "flatBottom"
 selectorAffix.uHookLeftLongLegRTail = "flatBottom"
 selectorAffix.uu = "flatBottom"
@@ -4970,6 +5360,7 @@ selectorAffix."u/descBase" = "descBase"
 selectorAffix.uShortLeg = "toothlessCorner"
 selectorAffix.uLongLeg = "toothlessCorner"
 selectorAffix.uHookLeft = "toothlessCorner"
+selectorAffix.uRTail = "toothlessCorner"
 selectorAffix.uHookLeftLongLeg = "toothlessCorner"
 selectorAffix.uHookLeftLongLegRTail = "toothlessCorner"
 selectorAffix.uu = "toothlessCorner"
@@ -4997,6 +5388,7 @@ selectorAffix."u/descBase" = "descBase"
 selectorAffix.uShortLeg = "toothlessRounded"
 selectorAffix.uLongLeg = "toothed"
 selectorAffix.uHookLeft = "toothlessRounded"
+selectorAffix.uRTail = "toothlessRounded"
 selectorAffix.uHookLeftLongLeg = "toothed"
 selectorAffix.uHookLeftLongLegRTail = "toothed"
 selectorAffix.uu = "toothlessRounded"
@@ -5025,6 +5417,7 @@ selectorAffix."u/descBase" = "serifless"
 selectorAffix.uShortLeg = "serifless"
 selectorAffix.uLongLeg = "serifless"
 selectorAffix.uHookLeft = "serifless"
+selectorAffix.uRTail = "serifless"
 selectorAffix.uHookLeftLongLeg = "serifless"
 selectorAffix.uHookLeftLongLegRTail = "serifless"
 selectorAffix.uu = "serifless"
@@ -5053,6 +5446,7 @@ selectorAffix."u/descBase" = "serifless"
 selectorAffix.uShortLeg = "bottomRightSerifed"
 selectorAffix.uLongLeg = "bottomRightSerifed"
 selectorAffix.uHookLeft = "bottomRightSerifed"
+selectorAffix.uRTail = "serifless"
 selectorAffix.uHookLeftLongLeg = "bottomRightSerifed"
 selectorAffix.uHookLeftLongLegRTail = "serifless"
 selectorAffix.uu = "bottomRightSerifed"
@@ -5080,6 +5474,7 @@ selectorAffix."u/descBase" = "motionSerifed"
 selectorAffix.uShortLeg = "motionSerifed"
 selectorAffix.uLongLeg = "motionSerifed"
 selectorAffix.uHookLeft = { if = [{ body = "toothed" }, { body = "flat-bottom" }], then = "bottomRightSerifed", else = "serifless" }
+selectorAffix.uRTail = "motionSerifed"
 selectorAffix.uHookLeftLongLeg = "bottomRightSerifed"
 selectorAffix.uHookLeftLongLegRTail = "serifless"
 selectorAffix.uu = "motionSerifed"
@@ -5107,6 +5502,7 @@ selectorAffix."u/descBase" = "serifed"
 selectorAffix.uShortLeg = "motionSerifed"
 selectorAffix.uLongLeg = "serifed"
 selectorAffix.uHookLeft = "serifed"
+selectorAffix.uRTail = "serifed"
 selectorAffix.uHookLeftLongLeg = "serifed"
 selectorAffix.uHookLeftLongLegRTail = "serifed"
 selectorAffix.uu = "serifed"
@@ -5551,9 +5947,9 @@ selectorAffix.z = "straight"
 selectorAffix."z/sansSerif" = "straight"
 selectorAffix."z/reduced" = "straight"
 selectorAffix."z/phoneticRight" = "straight"
-selectorAffix.zDesc = "straight"
-selectorAffix."zDesc/reduced" = "straight"
-selectorAffix."zDesc/phoneticRight" = "straight"
+selectorAffix.zHookBottom = "straight"
+selectorAffix."zHookBottom/reduced" = "straight"
+selectorAffix."zHookBottom/phoneticRight" = "straight"
 selectorAffix.ezh = "straight"
 selectorAffix."ezh/phoneticRight" = "straight"
 
@@ -5564,9 +5960,9 @@ selectorAffix.z = "curly"
 selectorAffix."z/sansSerif" = "curly"
 selectorAffix."z/reduced" = "curly"
 selectorAffix."z/phoneticRight" = "curly"
-selectorAffix.zDesc = "curly"
-selectorAffix."zDesc/reduced" = "curly"
-selectorAffix."zDesc/phoneticRight" = "curly"
+selectorAffix.zHookBottom = "curly"
+selectorAffix."zHookBottom/reduced" = "curly"
+selectorAffix."zHookBottom/phoneticRight" = "curly"
 selectorAffix.ezh = "straight"
 selectorAffix."ezh/phoneticRight" = "straight"
 
@@ -5578,9 +5974,9 @@ selectorAffix.z = "cursive"
 selectorAffix."z/sansSerif" = "cursive"
 selectorAffix."z/reduced" = "cursive"
 selectorAffix."z/phoneticRight" = "cursive"
-selectorAffix.zDesc = "cursive"
-selectorAffix."zDesc/reduced" = "cursive"
-selectorAffix."zDesc/phoneticRight" = "cursive"
+selectorAffix.zHookBottom = "cursive"
+selectorAffix."zHookBottom/reduced" = "cursive"
+selectorAffix."zHookBottom/phoneticRight" = "cursive"
 selectorAffix.ezh = "cursive"
 selectorAffix."ezh/phoneticRight" = "cursive"
 
@@ -5595,9 +5991,9 @@ selectorAffix.z = "serifless"
 selectorAffix."z/sansSerif" = "serifless"
 selectorAffix."z/reduced" = "serifless"
 selectorAffix."z/phoneticRight" = "serifless"
-selectorAffix.zDesc = "serifless"
-selectorAffix."zDesc/reduced" = "serifless"
-selectorAffix."zDesc/phoneticRight" = "serifless"
+selectorAffix.zHookBottom = "serifless"
+selectorAffix."zHookBottom/reduced" = "serifless"
+selectorAffix."zHookBottom/phoneticRight" = "serifless"
 selectorAffix.ezh = "serifless"
 selectorAffix."ezh/phoneticRight" = "serifless"
 
@@ -5608,9 +6004,9 @@ selectorAffix.z = "topSerifed"
 selectorAffix."z/sansSerif" = "serifless"
 selectorAffix."z/reduced" = "topSerifed"
 selectorAffix."z/phoneticRight" = "serifless"
-selectorAffix.zDesc = "topSerifed"
-selectorAffix."zDesc/reduced" = "topSerifed"
-selectorAffix."zDesc/phoneticRight" = "serifless"
+selectorAffix.zHookBottom = "topSerifed"
+selectorAffix."zHookBottom/reduced" = "topSerifed"
+selectorAffix."zHookBottom/phoneticRight" = "serifless"
 selectorAffix.ezh = "topSerifed"
 selectorAffix."ezh/phoneticRight" = "serifless"
 
@@ -5621,9 +6017,9 @@ selectorAffix.z = "bottomSerifed"
 selectorAffix."z/sansSerif" = "serifless"
 selectorAffix."z/reduced" = "bottomSerifed"
 selectorAffix."z/phoneticRight" = "bottomSerifed"
-selectorAffix.zDesc = "serifless"
-selectorAffix."zDesc/reduced" = "serifless"
-selectorAffix."zDesc/phoneticRight" = "serifless"
+selectorAffix.zHookBottom = "serifless"
+selectorAffix."zHookBottom/reduced" = "serifless"
+selectorAffix."zHookBottom/phoneticRight" = "serifless"
 selectorAffix.ezh = "serifless"
 selectorAffix."ezh/phoneticRight" = "serifless"
 
@@ -5634,9 +6030,9 @@ selectorAffix.z = "serifed"
 selectorAffix."z/sansSerif" = "serifless"
 selectorAffix."z/reduced" = "serifed"
 selectorAffix."z/phoneticRight" = "bottomSerifed"
-selectorAffix.zDesc = "topSerifed"
-selectorAffix."zDesc/reduced" = "topSerifed"
-selectorAffix."zDesc/phoneticRight" = "serifless"
+selectorAffix.zHookBottom = "topSerifed"
+selectorAffix."zHookBottom/reduced" = "topSerifed"
+selectorAffix."zHookBottom/phoneticRight" = "serifless"
 selectorAffix.ezh = "topSerifed"
 selectorAffix."ezh/phoneticRight" = "serifless"
 
@@ -5647,9 +6043,9 @@ selectorAffix.z = ""
 selectorAffix."z/sansSerif" = ""
 selectorAffix."z/reduced" = ""
 selectorAffix."z/phoneticRight" = ""
-selectorAffix.zDesc = ""
-selectorAffix."zDesc/reduced" = ""
-selectorAffix."zDesc/phoneticRight" = ""
+selectorAffix.zHookBottom = ""
+selectorAffix."zHookBottom/reduced" = ""
+selectorAffix."zHookBottom/phoneticRight" = ""
 selectorAffix.ezh = ""
 selectorAffix."ezh/phoneticRight" = ""
 
@@ -5660,9 +6056,9 @@ selectorAffix.z = "withCrossBar"
 selectorAffix."z/sansSerif" = "withCrossBar"
 selectorAffix."z/reduced" = ""
 selectorAffix."z/phoneticRight" = "withCrossBar"
-selectorAffix.zDesc = "withCrossBar"
-selectorAffix."zDesc/reduced" = ""
-selectorAffix."zDesc/phoneticRight" = "withCrossBar"
+selectorAffix.zHookBottom = "withCrossBar"
+selectorAffix."zHookBottom/reduced" = ""
+selectorAffix."zHookBottom/phoneticRight" = "withCrossBar"
 selectorAffix.ezh = ""
 selectorAffix."ezh/phoneticRight" = ""
 
@@ -5673,9 +6069,9 @@ selectorAffix.z = "withHorizontalCrossBar"
 selectorAffix."z/sansSerif" = "withHorizontalCrossBar"
 selectorAffix."z/reduced" = ""
 selectorAffix."z/phoneticRight" = "withHorizontalCrossBar"
-selectorAffix.zDesc = "withHorizontalCrossBar"
-selectorAffix."zDesc/reduced" = ""
-selectorAffix."zDesc/phoneticRight" = "withHorizontalCrossBar"
+selectorAffix.zHookBottom = "withHorizontalCrossBar"
+selectorAffix."zHookBottom/reduced" = ""
+selectorAffix."zHookBottom/phoneticRight" = "withHorizontalCrossBar"
 selectorAffix.ezh = ""
 selectorAffix."ezh/phoneticRight" = ""
 
@@ -5749,17 +6145,19 @@ next = "bottom"
 rank = 1
 groupRank = 10
 descriptionAffix = "bending top hook"
-selectorAffix."longs" = "bentHook"
+selectorAffix.longs = "bentHook"
 selectorAffix."longs/compLigLeft" = "flatHookExt"
-selectorAffix."longsBar" = "bentHook"
+selectorAffix.longsBar = "bentHook"
+selectorAffix.longssHookBottom = "longSSLig"
 
 [prime.long-s.variants-buildup.stages.top.flat-hook]
 rank = 2
 groupRank = 20
 descriptionAffix = "flat top hook"
-selectorAffix."longs" = "flatHook"
+selectorAffix.longs = "flatHook"
 selectorAffix."longs/compLigLeft" = "flatHookExt"
-selectorAffix."longsBar" = "flatHook"
+selectorAffix.longsBar = "flatHook"
+selectorAffix.longssHookBottom = "longSSLig"
 
 [prime.long-s.variants-buildup.stages.bottom."*"]
 next = "serifs"
@@ -5768,33 +6166,37 @@ next = "serifs"
 rank = 1
 groupRank = 1
 keyAffix = ""
-selectorAffix."longs" = ""
+selectorAffix.longs = ""
 selectorAffix."longs/compLigLeft" = ""
-selectorAffix."longsBar" = ""
+selectorAffix.longsBar = ""
+selectorAffix.longssHookBottom = "tailed"
 
 [prime.long-s.variants-buildup.stages.bottom.descending]
 rank = 2
 groupRank = 2
 descriptionAffix = "straight terminal that descends below the baseline"
-selectorAffix."longs" = "descending"
+selectorAffix.longs = "descending"
 selectorAffix."longs/compLigLeft" = "descending"
-selectorAffix."longsBar" = "descending"
+selectorAffix.longsBar = "descending"
+selectorAffix.longssHookBottom = "tailed"
 
 [prime.long-s.variants-buildup.stages.bottom.tailed]
 rank = 3
 groupRank = 3
 descriptionAffix = "terminal with tail"
-selectorAffix."longs" = "tailed"
+selectorAffix.longs = "tailed"
 selectorAffix."longs/compLigLeft" = "tailed"
-selectorAffix."longsBar" = "tailed"
+selectorAffix.longsBar = "tailed"
+selectorAffix.longssHookBottom = "tailed"
 
 [prime.long-s.variants-buildup.stages.bottom.diagonal-tailed]
 rank = 4
 groupRank = 4
 descriptionAffix = "terminal with diagonal tail"
-selectorAffix."longs" = "diagonalTailed"
+selectorAffix.longs = "diagonalTailed"
 selectorAffix."longs/compLigLeft" = "diagonalTailed"
-selectorAffix."longsBar" = "diagonalTailed"
+selectorAffix.longsBar = "diagonalTailed"
+selectorAffix.longssHookBottom = "tailed"
 
 [prime.long-s.variants-buildup.stages.serifs.serifless__non-descending]
 rank = 1
@@ -5802,9 +6204,10 @@ enableIf = [{ bottom = "non-descending" }]
 keyAffix = "serifless"
 descriptionJoiner = "without"
 descriptionAffix = "serifs"
-selectorAffix."longs" = "serifless"
+selectorAffix.longs = "serifless"
 selectorAffix."longs/compLigLeft" = "serifless"
-selectorAffix."longsBar" = "serifless"
+selectorAffix.longsBar = "serifless"
+selectorAffix.longssHookBottom = "serifless"
 
 [prime.long-s.variants-buildup.stages.serifs.serifless__descending]
 rank = 1
@@ -5812,64 +6215,72 @@ enableIf = [{ bottom = "NOT non-descending" }]
 keyAffix = ""
 descriptionJoiner = "without"
 descriptionAffix = "serifs"
-selectorAffix."longs" = "serifless"
+selectorAffix.longs = "serifless"
 selectorAffix."longs/compLigLeft" = "serifless"
-selectorAffix."longsBar" = "serifless"
+selectorAffix.longsBar = "serifless"
+selectorAffix.longssHookBottom = "serifless"
 
 [prime.long-s.variants-buildup.stages.serifs.middle-serifed]
 rank = 2
 descriptionAffix = "middle serif"
-selectorAffix."longs" = "middleSerifed"
+selectorAffix.longs = "middleSerifed"
 selectorAffix."longs/compLigLeft" = "middleSerifed"
-selectorAffix."longsBar" = "serifless"
+selectorAffix.longsBar = "serifless"
+selectorAffix.longssHookBottom = "middleSerifed"
 
 [prime.long-s.variants-buildup.stages.serifs.middle-serifed-xh]
 rank = 3
 descriptionAffix = "middle serif at x-height"
-selectorAffix."longs" = "middleSerifedXH"
+selectorAffix.longs = "middleSerifedXH"
 selectorAffix."longs/compLigLeft" = "middleSerifedXH"
-selectorAffix."longsBar" = "serifless"
+selectorAffix.longsBar = "serifless"
+selectorAffix.longssHookBottom = "middleSerifedXH"
 
 [prime.long-s.variants-buildup.stages.serifs.middle-serifed-half-ascender]
 rank = 4
 nonBreakingVariantAdditionPriority = 100
 descriptionAffix = "middle serif at half ascender-height"
-selectorAffix."longs" = "middleSerifedHalfAscender"
+selectorAffix.longs = "middleSerifedHalfAscender"
 selectorAffix."longs/compLigLeft" = "middleSerifedHalfAscender"
-selectorAffix."longsBar" = "serifless"
+selectorAffix.longsBar = "serifless"
+selectorAffix.longssHookBottom = "middleSerifedHalfAscender"
 
 [prime.long-s.variants-buildup.stages.serifs.bottom-serifed]
 rank = 5
 enableIf = [{ bottom = "non-descending" }]
 descriptionAffix = "bottom serif"
-selectorAffix."longs" = "bottomSerifed"
+selectorAffix.longs = "bottomSerifed"
 selectorAffix."longs/compLigLeft" = "bottomSerifed"
-selectorAffix."longsBar" = "bottomSerifed"
+selectorAffix.longsBar = "bottomSerifed"
+selectorAffix.longssHookBottom = "serifless"
 
 [prime.long-s.variants-buildup.stages.serifs.double-serifed]
 rank = 6
 enableIf = [{ bottom = "non-descending" }]
 descriptionAffix = "bottom and middle serifs"
-selectorAffix."longs" = "doubleSerifed"
+selectorAffix.longs = "doubleSerifed"
 selectorAffix."longs/compLigLeft" = "doubleSerifed"
-selectorAffix."longsBar" = "bottomSerifed"
+selectorAffix.longsBar = "bottomSerifed"
+selectorAffix.longssHookBottom = "middleSerifed"
 
 [prime.long-s.variants-buildup.stages.serifs.double-serifed-xh]
 rank = 7
 enableIf = [{ bottom = "non-descending" }]
 descriptionAffix = "bottom and middle serifs at x-height"
-selectorAffix."longs" = "doubleSerifedXH"
+selectorAffix.longs = "doubleSerifedXH"
 selectorAffix."longs/compLigLeft" = "doubleSerifedXH"
-selectorAffix."longsBar" = "bottomSerifed"
+selectorAffix.longsBar = "bottomSerifed"
+selectorAffix.longssHookBottom = "middleSerifedXH"
 
 [prime.long-s.variants-buildup.stages.serifs.double-serifed-half-ascender]
 rank = 8
 nonBreakingVariantAdditionPriority = 100
 enableIf = [{ bottom = "non-descending" }]
 descriptionAffix = "bottom and middle serifs at half ascender-height"
-selectorAffix."longs" = "doubleSerifedHalfAscender"
+selectorAffix.longs = "doubleSerifedHalfAscender"
 selectorAffix."longs/compLigLeft" = "doubleSerifedHalfAscender"
-selectorAffix."longsBar" = "bottomSerifed"
+selectorAffix.longsBar = "bottomSerifed"
+selectorAffix.longssHookBottom = "middleSerifedHalfAscender"
 
 
 
@@ -6342,6 +6753,39 @@ selector."grek/delta" = "rounded"
 rank = 2
 description = "Greek lower Delta (`δ`) with flat top"
 selector."grek/delta" = "flatTop"
+
+
+
+[prime.lower-zeta]
+sampler = "ζ"
+samplerExplain = "Greek lower Zeta"
+nonBreakingTagForNewVariantSelector = "VXAC" # REMOVE IN NEXT MAJOR VERSION CHANGE
+tagKind = "letter"
+
+[prime.lower-zeta.variants.curly-tail]
+rank = 1
+description = "Greek lower Zeta (`ζ`) with a curly tail"
+selector."grek/zeta" = "curlyTail"
+
+[prime.lower-zeta.variants.straight-tail]
+rank = 2
+description = "Greek lower Zeta (`ζ`) with a straight tail"
+selector."grek/zeta" = "straightTail"
+
+[prime.lower-zeta.variants.diagonal-tail]
+rank = 3
+description = "Greek lower Zeta (`ζ`) with a diagonal tail"
+selector."grek/zeta" = "diagonalTail"
+
+[prime.lower-zeta.variants.straight-tail-sharp-corner]
+rank = 4
+description = "Greek lower Zeta (`ζ`) with a straight tail and a sharp corner"
+selector."grek/zeta" = "straightTailSharpCorner"
+
+[prime.lower-zeta.variants.diagonal-tail-sharp-corner]
+rank = 5
+description = "Greek lower Zeta (`ζ`) with a diagonal tail and a sharp corner"
+selector."grek/zeta" = "diagonalTailSharpCorner"
 
 
 
@@ -6833,6 +7277,46 @@ rank = 2
 description = "Greek lower Xi (`ξ`) with flat top"
 selector."grek/xi" = "flatTop"
 
+[prime.lower-xi.variants.rounded-straight-tail]
+rank = 3
+description = "Greek lower Xi (`ξ`) with rounded top and a straight tail"
+selector."grek/xi" = "roundedStraightTail"
+
+[prime.lower-xi.variants.flat-top-straight-tail]
+rank = 4
+description = "Greek lower Xi (`ξ`) with flat top and a straight tail"
+selector."grek/xi" = "flatTopStraightTail"
+
+[prime.lower-xi.variants.rounded-diagonal-tail]
+rank = 5
+description = "Greek lower Xi (`ξ`) with rounded top and a diagonal tail"
+selector."grek/xi" = "roundedDiagonalTail"
+
+[prime.lower-xi.variants.flat-top-diagonal-tail]
+rank = 6
+description = "Greek lower Xi (`ξ`) with flat top and a diagonal tail"
+selector."grek/xi" = "flatTopDiagonalTail"
+
+[prime.lower-xi.variants.rounded-straight-tail-sharp-corner]
+rank = 7
+description = "Greek lower Xi (`ξ`) with rounded top, a straight tail, and a sharp corner"
+selector."grek/xi" = "roundedStraightTailSharpCorner"
+
+[prime.lower-xi.variants.flat-top-straight-tail-sharp-corner]
+rank = 8
+description = "Greek lower Xi (`ξ`) with flat top, a straight tail, and a sharp corner"
+selector."grek/xi" = "flatTopStraightTailSharpCorner"
+
+[prime.lower-xi.variants.rounded-diagonal-tail-sharp-corner]
+rank = 9
+description = "Greek lower Xi (`ξ`) with rounded top, a diagonal tail, and a sharp corner"
+selector."grek/xi" = "roundedDiagonalTailSharpCorner"
+
+[prime.lower-xi.variants.flat-top-diagonal-tail-sharp-corner]
+rank = 10
+description = "Greek lower Xi (`ξ`) with flat top, a diagonal tail, and a sharp corner"
+selector."grek/xi" = "flatTopDiagonalTailSharpCorner"
+
 
 
 [prime.lower-pi]
@@ -6851,28 +7335,66 @@ next = "tail"
 rank = 1
 keyAffix = ""
 selectorAffix."grek/pi" = ""
+selectorAffix."grek/pi/reduced" = ""
 
 [prime.lower-pi.variants-buildup.stages.body.small-capital]
 next = "END"
 rank = 2
 descriptionAffix = "small-capital shape"
-selectorAffix."grek/pi" = "smallCapitalTailless"
+selectorAffix."grek/pi" = "smallCapital"
+selectorAffix."grek/pi/reduced" = "tailless"
 
 [prime.lower-pi.variants-buildup.stages.tail.tailless]
 rank = 1
 descriptionAffix = "tailless shape"
 selectorAffix."grek/pi" = "tailless"
+selectorAffix."grek/pi/reduced" = "tailless"
 
 [prime.lower-pi.variants-buildup.stages.tail.tailed]
 rank = 2
 descriptionAffix = "tailed shape"
 selectorAffix."grek/pi" = "tailed"
+selectorAffix."grek/pi/reduced" = "tailed"
 
 [prime.lower-pi.variants-buildup.stages.tail.diagonal-tailed]
 rank = 3
 nonBreakingVariantAdditionPriority = 10
 descriptionAffix = "diagonal tail"
 selectorAffix."grek/pi" = "diagonalTailed"
+selectorAffix."grek/pi/reduced" = "diagonalTailed"
+
+
+
+[prime.lower-final-sigma]
+sampler = "ς"
+samplerExplain = "Greek lower Final Sigma"
+nonBreakingTagForNewVariantSelector = "VXAD" # REMOVE IN NEXT MAJOR VERSION CHANGE
+tagKind = "letter"
+
+[prime.lower-final-sigma.variants.curly-tail]
+rank = 1
+description = "Greek lower Final Sigma (`ς`) with a curly tail"
+selector."grek/sigmaFinal" = "curlyTail"
+
+[prime.lower-final-sigma.variants.straight-tail]
+rank = 2
+description = "Greek lower Final Sigma (`ς`) with a straight tail"
+selector."grek/sigmaFinal" = "straightTail"
+
+[prime.lower-final-sigma.variants.diagonal-tail]
+rank = 3
+description = "Greek lower Final Sigma (`ς`) with a diagonal tail"
+selector."grek/sigmaFinal" = "diagonalTail"
+
+[prime.lower-final-sigma.variants.straight-tail-sharp-corner]
+rank = 4
+description = "Greek lower Final Sigma (`ς`) with a straight tail and a sharp corner"
+selector."grek/sigmaFinal" = "straightTailSharpCorner"
+
+[prime.lower-final-sigma.variants.diagonal-tail-sharp-corner]
+rank = 5
+description = "Greek lower Final Sigma (`ς`) with a diagonal tail and a sharp corner"
+selector."grek/sigmaFinal" = "diagonalTailSharpCorner"
 
 
 
@@ -6976,7 +7498,7 @@ groupRank = 1
 descriptionAffix = "straight shape"
 selectorAffix."grek/phi" = "straight"
 selectorAffix."grek/phiSymbol" = "straight"
-selectorAffix.taillessphi = "cursive"
+selectorAffix."grek/phiScript" = "cursive"
 
 [prime.lower-phi.variants-buildup.stages.body.neo-hellenic]
 next = "END"
@@ -6986,7 +7508,7 @@ nonBreakingVariantAdditionPriority = 10
 descriptionAffix = "neo-hellenic shape"
 selectorAffix."grek/phi" = "neohellenic"
 selectorAffix."grek/phiSymbol" = "straight"
-selectorAffix.taillessphi = "neohellenic"
+selectorAffix."grek/phiScript" = "neohellenic"
 
 [prime.lower-phi.variants-buildup.stages.body.cursive]
 next = "END"
@@ -6995,14 +7517,14 @@ groupRank = 2
 descriptionAffix = "cursive shape"
 selectorAffix."grek/phi" = "cursive"
 selectorAffix."grek/phiSymbol" = "straight"
-selectorAffix.taillessphi = "cursive"
+selectorAffix."grek/phiScript" = "cursive"
 
 [prime.lower-phi.variants-buildup.stages.height.full]
 rank = 1
 keyAffix = ""
 selectorAffix."grek/phi" = ""
 selectorAffix."grek/phiSymbol" = ""
-selectorAffix.taillessphi = ""
+selectorAffix."grek/phiScript" = ""
 
 [prime.lower-phi.variants-buildup.stages.height.short-neck]
 rank = 2
@@ -7010,7 +7532,7 @@ nonBreakingVariantAdditionPriority = 20
 descriptionAffix = "a shorter neck"
 selectorAffix."grek/phi" = "shortNeck"
 selectorAffix."grek/phiSymbol" = "shortNeck"
-selectorAffix.taillessphi = ""
+selectorAffix."grek/phiScript" = ""
 
 [prime.lower-phi.variants-buildup.stages.height.short-neck2]
 rank = 3
@@ -7018,7 +7540,7 @@ nonBreakingVariantAdditionPriority = 20
 descriptionAffix = "a more shorter neck"
 selectorAffix."grek/phi" = "shortNeck2"
 selectorAffix."grek/phiSymbol" = "shortNeck2"
-selectorAffix.taillessphi = ""
+selectorAffix."grek/phiScript" = ""
 
 
 
@@ -7040,6 +7562,7 @@ groupRank = 1
 descriptionAffix = "straight shape"
 selectorAffix."grek/chi" = "straight"
 selectorAffix."grek/chi/sansSerif" = "straight"
+selectorAffix."grek/chi/reduced" = "straight"
 
 [prime.lower-chi.variants-buildup.stages.body.curly]
 rank = 2
@@ -7047,6 +7570,7 @@ groupRank = 2
 descriptionAffix = "curly shape"
 selectorAffix."grek/chi" = "curly"
 selectorAffix."grek/chi/sansSerif" = "curly"
+selectorAffix."grek/chi/reduced" = "curly"
 
 [prime.lower-chi.variants-buildup.stages.body.semi-chancery-straight]
 rank = 3
@@ -7054,6 +7578,7 @@ groupRank = 3
 descriptionAffix = "Semi-chancery shape with straight counter-leg"
 selectorAffix."grek/chi" = "semiChanceryStraight"
 selectorAffix."grek/chi/sansSerif" = "semiChanceryStraight"
+selectorAffix."grek/chi/reduced" = "semiChanceryStraight"
 
 [prime.lower-chi.variants-buildup.stages.body.semi-chancery-curly]
 rank = 4
@@ -7061,6 +7586,7 @@ groupRank = 3
 descriptionAffix = "Semi-chancery shape with curly counter-leg"
 selectorAffix."grek/chi" = "semiChanceryCurly"
 selectorAffix."grek/chi/sansSerif" = "semiChanceryCurly"
+selectorAffix."grek/chi/reduced" = "semiChanceryCurly"
 
 [prime.lower-chi.variants-buildup.stages.body.chancery]
 rank = 5
@@ -7068,6 +7594,7 @@ groupRank = 4
 descriptionAffix = "Chancery shape"
 selectorAffix."grek/chi" = "chancery"
 selectorAffix."grek/chi/sansSerif" = "chancery"
+selectorAffix."grek/chi/reduced" = "chancery"
 
 [prime.lower-chi.variants-buildup.stages.bottom.descending__normal]
 rank = 1
@@ -7076,6 +7603,7 @@ disableIf = [{ body = "chancery" }]
 keyAffix = ""
 selectorAffix."grek/chi" = "descending"
 selectorAffix."grek/chi/sansSerif" = "descending"
+selectorAffix."grek/chi/reduced" = "descending"
 
 [prime.lower-chi.variants-buildup.stages.bottom.descending__chancery]
 rank = 1
@@ -7084,6 +7612,7 @@ disableIf = [{ body = "NOT chancery" }]
 keyAffix = ""
 selectorAffix."grek/chi" = "descending"
 selectorAffix."grek/chi/sansSerif" = "descending"
+selectorAffix."grek/chi/reduced" = "descending"
 
 [prime.lower-chi.variants-buildup.stages.bottom.above-baseline__normal]
 rank = 2
@@ -7094,6 +7623,7 @@ keyAffix = "above-baseline"
 descriptionAffix = "short body that sits entirely above the baseline"
 selectorAffix."grek/chi" = ""
 selectorAffix."grek/chi/sansSerif" = ""
+selectorAffix."grek/chi/reduced" = "descending"
 
 [prime.lower-chi.variants-buildup.stages.bottom.above-baseline__chancery]
 rank = 2
@@ -7104,6 +7634,7 @@ keyAffix = "above-baseline"
 descriptionAffix = "short body that sits entirely above the baseline"
 selectorAffix."grek/chi" = ""
 selectorAffix."grek/chi/sansSerif" = ""
+selectorAffix."grek/chi/reduced" = "descending"
 
 [prime.lower-chi.variants-buildup.stages.serifs.serifless]
 rank = 1
@@ -7111,6 +7642,7 @@ descriptionAffix = "serifs"
 descriptionJoiner = "without"
 selectorAffix."grek/chi" = "serifless"
 selectorAffix."grek/chi/sansSerif" = "serifless"
+selectorAffix."grek/chi/reduced" = "serifless"
 
 [prime.lower-chi.variants-buildup.stages.serifs.unilateral-motion-serifed]
 rank = 2
@@ -7118,6 +7650,7 @@ disableIf = [{ body = "semi-chancery-straight" }, { body = "semi-chancery-curly"
 descriptionAffix = "motion serifs at top-left"
 selectorAffix."grek/chi" = "unilateralMotionSerifed"
 selectorAffix."grek/chi/sansSerif" = "serifless"
+selectorAffix."grek/chi/reduced" = "unilateralMotionSerifed"
 
 [prime.lower-chi.variants-buildup.stages.serifs.bilateral-motion-serifed]
 rank = 3
@@ -7125,22 +7658,34 @@ disableIf = [{ body = "semi-chancery-straight" }, { body = "semi-chancery-curly"
 descriptionAffix = "motion serifs at top-left and bottom-right"
 selectorAffix."grek/chi" = "bilateralMotionSerifed"
 selectorAffix."grek/chi/sansSerif" = "serifless"
+selectorAffix."grek/chi/reduced" = "bilateralMotionSerifed"
 
 [prime.lower-chi.variants-buildup.stages.serifs.serifed__normal]
 rank = 4
-disableIf = [{ body = "semi-chancery-straight" }, { body = "semi-chancery-curly" }]
+disableIf = [{ body = "semi-chancery-straight" }, { body = "semi-chancery-curly" }, { bottom = "above-baseline__normal" }]
 keyAffix = "serifed"
 descriptionAffix = "serifs"
-selectorAffix."grek/chi" = "grekLowerChiSerifed"
+selectorAffix."grek/chi" = "lowerChiSerifed"
 selectorAffix."grek/chi/sansSerif" = "serifless"
+selectorAffix."grek/chi/reduced" = "lowerChiSerifed"
 
 [prime.lower-chi.variants-buildup.stages.serifs.serifed__semi-chancery]
 rank = 4
-disableIf = [{ body = "straight" }, { body = "curly" }]
+disableIf = [{ body = "straight" }, { body = "curly" }, { bottom = "above-baseline__normal" }]
 keyAffix = "serifed"
 descriptionAffix = "serifs"
 selectorAffix."grek/chi" = "serifed"
 selectorAffix."grek/chi/sansSerif" = "serifless"
+selectorAffix."grek/chi/reduced" = "serifed"
+
+[prime.lower-chi.variants-buildup.stages.serifs.serifed__above-baseline]
+rank = 4
+disableIf = [{ bottom = "descending__normal" }]
+keyAffix = "serifed"
+descriptionAffix = "serifs"
+selectorAffix."grek/chi" = "serifed"
+selectorAffix."grek/chi/sansSerif" = "serifless"
+selectorAffix."grek/chi/reduced" = { if = [{ body = "semi-chancery-straight" }, { body = "semi-chancery-curly" }], then = "serifed", else = "lowerChiSerifed" }
 
 
 
@@ -8033,6 +8578,10 @@ sampler = "м"
 samplerExplain = "Cyrillic Lower Em"
 tagKind = "letter"
 
+[prime.cyrl-em.variants-buildup]
+entry = "sides"
+descriptionLeader = "Cyrillic Lower Em (`м`)"
+
 [prime.cyrl-em.variants-buildup.stages.sides."*"]
 next = "middle"
 
@@ -8046,12 +8595,8 @@ rank = 2
 descriptionAffix = "slanted sides"
 selectorAffix."cyrl/em" = "slantedSides"
 
-[prime.cyrl-em.variants-buildup]
-entry = "sides"
-descriptionLeader = "Cyrillic Lower Em (`м`)"
-
 [prime.cyrl-em.variants-buildup.stages.middle."*"]
-next = "serifs"
+next = "tail"
 
 [prime.cyrl-em.variants-buildup.stages.middle.hanging]
 rank = 1
@@ -8062,6 +8607,20 @@ selectorAffix."cyrl/em" = "hanging"
 rank = 2
 descriptionAffix = "middle aligned to baseline"
 selectorAffix."cyrl/em" = "flatBottom"
+
+[prime.cyrl-em.variants-buildup.stages.tail."*"]
+next = "serifs"
+
+[prime.cyrl-em.variants-buildup.stages.tail.none]
+rank = 1
+keyAffix = ""
+selectorAffix."cyrl/em" = ""
+
+[prime.cyrl-em.variants-buildup.stages.tail.leftward-tailed]
+rank = 2
+nonBreakingVariantAdditionPriority = 100
+descriptionAffix = "leftward tail"
+selectorAffix."cyrl/em" = "leftwardTail"
 
 [prime.cyrl-em.variants-buildup.stages.serifs.serifless]
 rank = 1
@@ -8743,6 +9302,7 @@ selector."cyrl/E" = "serifless"
 selector."cyrl/E/topSerif" = "serifless"
 selector."cyrl/YeUkrainian" = "serifless"
 selector."cyrl/YeUkrainian/topSerif" = "serifless"
+selector.OOpen = "serifless"
 selector."currency/euroSign" = "serifless"
 
 [prime.cyrl-capital-e.variants.unilateral-serifed]
@@ -8753,6 +9313,7 @@ selector."cyrl/E" = "unilateralSerifed"
 selector."cyrl/E/topSerif" = "unilateralSerifed"
 selector."cyrl/YeUkrainian" = "unilateralSerifed"
 selector."cyrl/YeUkrainian/topSerif" = "unilateralSerifed"
+selector.OOpen = "unilateralSerifed"
 selector."currency/euroSign" = "unilateralSerifed"
 
 [prime.cyrl-capital-e.variants.unilateral-bottom-serifed]
@@ -8763,6 +9324,7 @@ selector."cyrl/E" = "bottomSerifed"
 selector."cyrl/E/topSerif" = "serifless"
 selector."cyrl/YeUkrainian" = "unilateralSerifed"
 selector."cyrl/YeUkrainian/topSerif" = "unilateralSerifed"
+selector.OOpen = "bottomSerifed"
 selector."currency/euroSign" = "unilateralSerifed"
 
 [prime.cyrl-capital-e.variants.bilateral-serifed]
@@ -8773,6 +9335,7 @@ selector."cyrl/E" = "bilateralSerifed"
 selector."cyrl/E/topSerif" = "unilateralSerifed"
 selector."cyrl/YeUkrainian" = "bilateralSerifed"
 selector."cyrl/YeUkrainian/topSerif" = "unilateralSerifed"
+selector.OOpen = "bilateralSerifed"
 selector."currency/euroSign" = "bilateralSerifed"
 
 [prime.cyrl-capital-e.variants.unilateral-inward-serifed]
@@ -8783,6 +9346,7 @@ selector."cyrl/E" = "unilateralInwardSerifed"
 selector."cyrl/E/topSerif" = "unilateralInwardSerifed"
 selector."cyrl/YeUkrainian" = "unilateralInwardSerifed"
 selector."cyrl/YeUkrainian/topSerif" = "unilateralInwardSerifed"
+selector.OOpen = "unilateralInwardSerifed"
 selector."currency/euroSign" = "unilateralInwardSerifed"
 
 [prime.cyrl-capital-e.variants.unilateral-bottom-inward-serifed]
@@ -8793,6 +9357,7 @@ selector."cyrl/E" = "bottomInwardSerifed"
 selector."cyrl/E/topSerif" = "serifless"
 selector."cyrl/YeUkrainian" = "unilateralInwardSerifed"
 selector."cyrl/YeUkrainian/topSerif" = "unilateralInwardSerifed"
+selector.OOpen = "bottomInwardSerifed"
 selector."currency/euroSign" = "unilateralInwardSerifed"
 
 [prime.cyrl-capital-e.variants.bilateral-inward-serifed]
@@ -8803,6 +9368,7 @@ selector."cyrl/E" = "bilateralInwardSerifed"
 selector."cyrl/E/topSerif" = "unilateralInwardSerifed"
 selector."cyrl/YeUkrainian" = "bilateralInwardSerifed"
 selector."cyrl/YeUkrainian/topSerif" = "unilateralInwardSerifed"
+selector.OOpen = "bilateralInwardSerifed"
 selector."currency/euroSign" = "bilateralInwardSerifed"
 
 [prime.cyrl-capital-e.variants.unilateral-mid-serifed]
@@ -8813,6 +9379,7 @@ selector."cyrl/E" = "unilateralSerifedCapped"
 selector."cyrl/E/topSerif" = "unilateralSerifed"
 selector."cyrl/YeUkrainian" = "unilateralSerifedCapped"
 selector."cyrl/YeUkrainian/topSerif" = "unilateralSerifed"
+selector.OOpen = "unilateralSerifed"
 selector."currency/euroSign" = "unilateralSerifed"
 
 [prime.cyrl-capital-e.variants.unilateral-bottom-mid-serifed]
@@ -8823,6 +9390,7 @@ selector."cyrl/E" = "bottomSerifedCapped"
 selector."cyrl/E/topSerif" = "serifless"
 selector."cyrl/YeUkrainian" = "unilateralSerifedCapped"
 selector."cyrl/YeUkrainian/topSerif" = "unilateralSerifed"
+selector.OOpen = "bottomSerifed"
 selector."currency/euroSign" = "unilateralSerifed"
 
 [prime.cyrl-capital-e.variants.bilateral-mid-serifed]
@@ -8833,6 +9401,7 @@ selector."cyrl/E" = "bilateralSerifedCapped"
 selector."cyrl/E/topSerif" = "unilateralSerifed"
 selector."cyrl/YeUkrainian" = "bilateralSerifedCapped"
 selector."cyrl/YeUkrainian/topSerif" = "unilateralSerifed"
+selector.OOpen = "bilateralSerifed"
 selector."currency/euroSign" = "bilateralSerifed"
 
 [prime.cyrl-capital-e.variants.unilateral-inward-mid-serifed]
@@ -8843,6 +9412,7 @@ selector."cyrl/E" = "unilateralInwardSerifedCapped"
 selector."cyrl/E/topSerif" = "unilateralInwardSerifed"
 selector."cyrl/YeUkrainian" = "unilateralInwardSerifedCapped"
 selector."cyrl/YeUkrainian/topSerif" = "unilateralInwardSerifed"
+selector.OOpen = "unilateralInwardSerifed"
 selector."currency/euroSign" = "unilateralInwardSerifed"
 
 [prime.cyrl-capital-e.variants.unilateral-bottom-inward-mid-serifed]
@@ -8853,6 +9423,7 @@ selector."cyrl/E" = "bottomInwardSerifedCapped"
 selector."cyrl/E/topSerif" = "serifless"
 selector."cyrl/YeUkrainian" = "unilateralInwardSerifedCapped"
 selector."cyrl/YeUkrainian/topSerif" = "unilateralInwardSerifed"
+selector.OOpen = "bottomInwardSerifed"
 selector."currency/euroSign" = "unilateralInwardSerifed"
 
 [prime.cyrl-capital-e.variants.bilateral-inward-mid-serifed]
@@ -8863,6 +9434,7 @@ selector."cyrl/E" = "bilateralInwardSerifedCapped"
 selector."cyrl/E/topSerif" = "unilateralInwardSerifed"
 selector."cyrl/YeUkrainian" = "bilateralInwardSerifedCapped"
 selector."cyrl/YeUkrainian/topSerif" = "unilateralInwardSerifed"
+selector.OOpen = "bilateralInwardSerifed"
 selector."currency/euroSign" = "bilateralInwardSerifed"
 
 
@@ -8880,6 +9452,8 @@ selector."cyrl/e" = "serifless"
 selector."cyrl/e/topSerif" = "serifless"
 selector."cyrl/yeUkrainian" = "serifless"
 selector."cyrl/yeUkrainian/topSerif" = "serifless"
+selector.oOpen = "serifless"
+selector."oOpen/descBase" = "bottomSerifed"
 
 [prime.cyrl-e.variants.unilateral-serifed]
 rank = 2
@@ -8889,6 +9463,8 @@ selector."cyrl/e" = "unilateralSerifed"
 selector."cyrl/e/topSerif" = "unilateralSerifed"
 selector."cyrl/yeUkrainian" = "unilateralSerifed"
 selector."cyrl/yeUkrainian/topSerif" = "unilateralSerifed"
+selector.oOpen = "unilateralSerifed"
+selector."oOpen/descBase" = "bilateralSerifed"
 
 [prime.cyrl-e.variants.unilateral-bottom-serifed]
 rank = 3
@@ -8898,6 +9474,8 @@ selector."cyrl/e" = "bottomSerifed"
 selector."cyrl/e/topSerif" = "serifless"
 selector."cyrl/yeUkrainian" = "unilateralSerifed"
 selector."cyrl/yeUkrainian/topSerif" = "unilateralSerifed"
+selector.oOpen = "bottomSerifed"
+selector."oOpen/descBase" = "bottomSerifed"
 
 [prime.cyrl-e.variants.bilateral-serifed]
 rank = 4
@@ -8907,6 +9485,8 @@ selector."cyrl/e" = "bilateralSerifed"
 selector."cyrl/e/topSerif" = "unilateralSerifed"
 selector."cyrl/yeUkrainian" = "bilateralSerifed"
 selector."cyrl/yeUkrainian/topSerif" = "unilateralSerifed"
+selector.oOpen = "bilateralSerifed"
+selector."oOpen/descBase" = "bilateralSerifed"
 
 [prime.cyrl-e.variants.unilateral-inward-serifed]
 rank = 5
@@ -8916,6 +9496,8 @@ selector."cyrl/e" = "unilateralInwardSerifed"
 selector."cyrl/e/topSerif" = "unilateralInwardSerifed"
 selector."cyrl/yeUkrainian" = "unilateralInwardSerifed"
 selector."cyrl/yeUkrainian/topSerif" = "unilateralInwardSerifed"
+selector.oOpen = "unilateralInwardSerifed"
+selector."oOpen/descBase" = "hybridSerifed1"
 
 [prime.cyrl-e.variants.unilateral-bottom-inward-serifed]
 rank = 6
@@ -8925,6 +9507,8 @@ selector."cyrl/e" = "bottomInwardSerifed"
 selector."cyrl/e/topSerif" = "serifless"
 selector."cyrl/yeUkrainian" = "unilateralInwardSerifed"
 selector."cyrl/yeUkrainian/topSerif" = "unilateralInwardSerifed"
+selector.oOpen = "bottomInwardSerifed"
+selector."oOpen/descBase" = "bottomInwardSerifed"
 
 [prime.cyrl-e.variants.bilateral-inward-serifed]
 rank = 7
@@ -8934,6 +9518,8 @@ selector."cyrl/e" = "bilateralInwardSerifed"
 selector."cyrl/e/topSerif" = "unilateralInwardSerifed"
 selector."cyrl/yeUkrainian" = "bilateralInwardSerifed"
 selector."cyrl/yeUkrainian/topSerif" = "unilateralInwardSerifed"
+selector.oOpen = "bilateralInwardSerifed"
+selector."oOpen/descBase" = "bilateralInwardSerifed"
 
 [prime.cyrl-e.variants.unilateral-mid-serifed]
 rank = 8
@@ -8943,6 +9529,8 @@ selector."cyrl/e" = "unilateralSerifedCapped"
 selector."cyrl/e/topSerif" = "unilateralSerifed"
 selector."cyrl/yeUkrainian" = "unilateralSerifedCapped"
 selector."cyrl/yeUkrainian/topSerif" = "unilateralSerifed"
+selector.oOpen = "unilateralSerifed"
+selector."oOpen/descBase" = "bilateralSerifed"
 
 [prime.cyrl-e.variants.unilateral-bottom-mid-serifed]
 rank = 9
@@ -8952,6 +9540,8 @@ selector."cyrl/e" = "bottomSerifedCapped"
 selector."cyrl/e/topSerif" = "serifless"
 selector."cyrl/yeUkrainian" = "unilateralSerifedCapped"
 selector."cyrl/yeUkrainian/topSerif" = "unilateralSerifed"
+selector.oOpen = "bottomSerifed"
+selector."oOpen/descBase" = "bottomSerifed"
 
 [prime.cyrl-e.variants.bilateral-mid-serifed]
 rank = 10
@@ -8961,6 +9551,8 @@ selector."cyrl/e" = "bilateralSerifedCapped"
 selector."cyrl/e/topSerif" = "unilateralSerifed"
 selector."cyrl/yeUkrainian" = "bilateralSerifedCapped"
 selector."cyrl/yeUkrainian/topSerif" = "unilateralSerifed"
+selector.oOpen = "bilateralSerifed"
+selector."oOpen/descBase" = "bilateralSerifed"
 
 [prime.cyrl-e.variants.unilateral-inward-mid-serifed]
 rank = 11
@@ -8970,6 +9562,8 @@ selector."cyrl/e" = "unilateralInwardSerifedCapped"
 selector."cyrl/e/topSerif" = "unilateralInwardSerifed"
 selector."cyrl/yeUkrainian" = "unilateralInwardSerifedCapped"
 selector."cyrl/yeUkrainian/topSerif" = "unilateralInwardSerifed"
+selector.oOpen = "unilateralInwardSerifed"
+selector."oOpen/descBase" = "hybridSerifed1"
 
 [prime.cyrl-e.variants.unilateral-bottom-inward-mid-serifed]
 rank = 12
@@ -8979,6 +9573,8 @@ selector."cyrl/e" = "bottomInwardSerifedCapped"
 selector."cyrl/e/topSerif" = "serifless"
 selector."cyrl/yeUkrainian" = "unilateralInwardSerifedCapped"
 selector."cyrl/yeUkrainian/topSerif" = "unilateralInwardSerifed"
+selector.oOpen = "bottomInwardSerifed"
+selector."oOpen/descBase" = "bottomInwardSerifed"
 
 [prime.cyrl-e.variants.bilateral-inward-mid-serifed]
 rank = 13
@@ -8988,6 +9584,8 @@ selector."cyrl/e" = "bilateralInwardSerifedCapped"
 selector."cyrl/e/topSerif" = "unilateralInwardSerifed"
 selector."cyrl/yeUkrainian" = "bilateralInwardSerifedCapped"
 selector."cyrl/yeUkrainian/topSerif" = "unilateralInwardSerifed"
+selector.oOpen = "bilateralInwardSerifed"
+selector."oOpen/descBase" = "bilateralInwardSerifed"
 
 
 
@@ -10245,6 +10843,7 @@ capital-gamma = "serifless"
 lower-gamma = "casual"
 capital-delta = "straight"
 lower-delta = "rounded"
+lower-zeta = "curly-tail"
 lower-eta = "serifless"
 lower-theta = "oval"
 lower-iota = "serifed-flat-tailed"
@@ -10255,6 +10854,7 @@ lower-mu = "tailed-serifless"
 lower-nu = "casual"
 lower-xi = "flat-top"
 lower-pi = "tailed"
+lower-final-sigma = "curly-tail"
 lower-tau = "flat-tailed"
 lower-upsilon = "casual-serifless"
 lower-phi = "cursive"
@@ -10857,6 +11457,7 @@ cyrl-a = "single-storey-top-cut-serifless"
 cyrl-ve = "cursive-tall"
 cyrl-zhe = "symmetric-connected"
 cyrl-ka = "symmetric-connected-serifless"
+cyrl-em = "slanted-sides-hanging-leftward-tailed-serifless"
 cyrl-yeri = "round"
 cyrl-yery = "round"
 
@@ -10922,6 +11523,7 @@ lower-kappa = "symmetric-touching-top-left-and-bottom-right-serifed"
 cyrl-a = "single-storey-top-cut-serifed"
 cyrl-ve = "cursive-tall"
 cyrl-ka = "symmetric-connected-tri-serifed"
+cyrl-em = "slanted-sides-hanging-leftward-tailed-serifed"
 cyrl-u = "straight-turn-motion-serifed"
 cyrl-ef = "serifless"
 cyrl-ya = "straight-bilateral-motion-serifed"
@@ -11105,7 +11707,7 @@ x = "straight-serifless"
 y = "straight-turn-serifless"
 z = "straight-serifless"
 capital-eszet = "rounded-serifless"
-long-s = "bent-hook-serifless"
+long-s = "bent-hook-middle-serifed"
 eszet = "longs-s-lig-serifless"
 lower-iota = "serifed-semi-tailed"
 lower-kappa = "symmetric-touching-serifless"
@@ -11181,8 +11783,8 @@ x = "straight-serifed"
 y = "straight-turn-serifed"
 z = "straight-serifed"
 capital-eszet = "rounded-serifed"
-long-s = "bent-hook-bottom-serifed"
-eszet = "longs-s-lig-bottom-serifed"
+long-s = "bent-hook-double-serifed"
+eszet = "longs-s-lig-dual-serifed"
 lower-thorn = "serifed"
 lower-kappa = "symmetric-touching-tri-serifed"
 lower-mu = "toothed-serifed"
@@ -12124,7 +12726,7 @@ lower-kappa = "symmetric-touching-tri-serifed"
 lower-mu = "toothless-corner-serifed"
 lower-nu = "straight-serifed"
 lower-upsilon = "straight-serifed"
-lower-chi = "straight-above-baseline-bilateral-motion-serifed"
+lower-chi = "straight-above-baseline-serifed"
 lower-psi = "flat-top-serifed"
 cyrl-a = "double-storey-flat-bottom-serifed"
 cyrl-ve = "standard-bilateral-serifed"
@@ -12519,13 +13121,16 @@ long-s = "flat-hook-double-serifed-xh"
 eszet = "traditional-flat-hook-serifless"
 lower-gamma = "straight-serifed"
 lower-delta = "flat-top"
+lower-zeta = "diagonal-tail"
 lower-eta = "motion-serifed"
 lower-theta = "oval"
 lower-iota = "serifed-flat-tailed"
 lower-kappa = "straight-top-right-serifed"
 lower-lambda = "tailed-turn"
 lower-nu = "straight-serifed"
+lower-xi = "flat-top-diagonal-tail"
 lower-pi = "tailed"
+lower-final-sigma = "diagonal-tail"
 lower-tau = "flat-tailed"
 lower-upsilon = "straight-serifless"
 lower-chi = "semi-chancery-straight-serifless"
@@ -12961,6 +13566,7 @@ h = "straight-serifed"
 k = "straight-serifed"
 m = "serifed"
 n = "straight-serifed"
+r = "corner-hooked-serifed"
 s = "unilateral-inward-serifed"
 u = "toothed-serifed"
 v = "straight-serifed"
@@ -12998,6 +13604,7 @@ h = "tailed-motion-serifed"
 k = "cursive-top-left-and-bottom-right-serifed"
 m = "tailed-top-left-serifed"
 n = "tailed-motion-serifed"
+r = "corner-hooked-top-serifed"
 s = "bilateral-inward-serifed"
 u = "tailed-motion-serifed"
 v = "cursive-serifed"

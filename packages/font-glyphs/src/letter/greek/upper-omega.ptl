@@ -1,14 +1,14 @@
 $$include '../../meta/macros.ptl'
 
 import [mix linreg clamp fallback] from "@iosevka/util"
-import [DesignParameters] from "../../meta/aesthetics.mjs"
 
 glyph-module
 
 glyph-block Letter-Greek-Upper-Omega : begin
 	glyph-block-import CommonShapes
 	glyph-block-import Common-Derivatives
-	glyph-block-import Letter-Shared : SetGrekUpperTonos CreateTurnedLetter
+	glyph-block-import Letter-Shared : CreateAccentedComposition CreateTurnedLetter
+	glyph-block-import Letter-Shared : SetGrekUpperTonos
 
 	define [UpperOmegaShape top extend ada adb] : glyph-proc
 		local fine : Stroke * CThin
@@ -43,3 +43,4 @@ glyph-block Letter-Greek-Upper-Omega : begin
 		include : FlipAround Middle (CAP / 2)
 
 	CreateTurnedLetter 'latn/upsilon' 0x28A 'grek/smcpOmega' HalfAdvance (XH / 2)
+	CreateAccentedComposition 'latn/upsilonBar' 0x1D7F 'latn/upsilon' 'hStrike'

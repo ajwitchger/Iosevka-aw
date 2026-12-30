@@ -2955,6 +2955,23 @@
 <td colspan="10"> </td>
 </tr>
 <tr>
+<td rowspan="2"><code>VXAC</code></td>
+<td><img src="../images/cv-lower-zeta-curly-tail.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-zeta-curly-tail.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-zeta-straight-tail.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-zeta-straight-tail.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-zeta-diagonal-tail.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-zeta-diagonal-tail.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-zeta-straight-tail-sharp-corner.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-zeta-straight-tail-sharp-corner.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-zeta-diagonal-tail-sharp-corner.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-zeta-diagonal-tail-sharp-corner.dark.svg#gh-dark-mode-only" width=32/></td>
+<td colspan="7"> </td>
+</tr>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td colspan="7"> </td>
+</tr>
+<tr>
 <td rowspan="2"><code>VXAA</code></td>
 <td><img src="../images/cv-lower-eta-serifless.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-eta-serifless.dark.svg#gh-dark-mode-only" width=32/></td>
 <td><img src="../images/cv-lower-eta-motion-serifed.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-eta-motion-serifed.dark.svg#gh-dark-mode-only" width=32/></td>
@@ -3214,12 +3231,28 @@
 <td rowspan="2"><code>cv79</code></td>
 <td><img src="../images/cv-lower-xi-rounded.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-xi-rounded.dark.svg#gh-dark-mode-only" width=32/></td>
 <td><img src="../images/cv-lower-xi-flat-top.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-xi-flat-top.dark.svg#gh-dark-mode-only" width=32/></td>
-<td colspan="10"> </td>
+<td><img src="../images/cv-lower-xi-rounded-straight-tail.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-xi-rounded-straight-tail.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-xi-flat-top-straight-tail.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-xi-flat-top-straight-tail.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-xi-rounded-diagonal-tail.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-xi-rounded-diagonal-tail.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-xi-flat-top-diagonal-tail.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-xi-flat-top-diagonal-tail.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-xi-rounded-straight-tail-sharp-corner.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-xi-rounded-straight-tail-sharp-corner.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-xi-flat-top-straight-tail-sharp-corner.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-xi-flat-top-straight-tail-sharp-corner.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-xi-rounded-diagonal-tail-sharp-corner.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-xi-rounded-diagonal-tail-sharp-corner.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-xi-flat-top-diagonal-tail-sharp-corner.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-xi-flat-top-diagonal-tail-sharp-corner.dark.svg#gh-dark-mode-only" width=32/></td>
+<td colspan="2"> </td>
 </tr>
 <tr>
 <td>1</td>
 <td>2</td>
-<td colspan="10"> </td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>8</td>
+<td>9</td>
+<td>10</td>
+<td colspan="2"> </td>
 </tr>
 <tr>
 <td rowspan="2"><code>cv80</code></td>
@@ -3235,6 +3268,23 @@
 <td>3</td>
 <td>4</td>
 <td colspan="8"> </td>
+</tr>
+<tr>
+<td rowspan="2"><code>VXAD</code></td>
+<td><img src="../images/cv-lower-final-sigma-curly-tail.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-final-sigma-curly-tail.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-final-sigma-straight-tail.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-final-sigma-straight-tail.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-final-sigma-diagonal-tail.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-final-sigma-diagonal-tail.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-final-sigma-straight-tail-sharp-corner.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-final-sigma-straight-tail-sharp-corner.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-lower-final-sigma-diagonal-tail-sharp-corner.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-lower-final-sigma-diagonal-tail-sharp-corner.dark.svg#gh-dark-mode-only" width=32/></td>
+<td colspan="7"> </td>
+</tr>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td colspan="7"> </td>
 </tr>
 <tr>
 <td rowspan="2"><code>cv81</code></td>
@@ -3758,7 +3808,7 @@
 <td colspan="10"> </td>
 </tr>
 <tr>
-<td rowspan="2"><code>cv96</code></td>
+<td rowspan="4"><code>cv96</code></td>
 <td><img src="../images/cv-cyrl-em-hanging-serifless.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-hanging-serifless.dark.svg#gh-dark-mode-only" width=32/></td>
 <td><img src="../images/cv-cyrl-em-hanging-motion-serifed.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-hanging-motion-serifed.dark.svg#gh-dark-mode-only" width=32/></td>
 <td><img src="../images/cv-cyrl-em-hanging-serifed.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-hanging-serifed.dark.svg#gh-dark-mode-only" width=32/></td>
@@ -3785,6 +3835,34 @@
 <td>10</td>
 <td>11</td>
 <td>12</td>
+</tr>
+<tr>
+<td><img src="../images/cv-cyrl-em-hanging-leftward-tailed-serifless.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-hanging-leftward-tailed-serifless.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-cyrl-em-hanging-leftward-tailed-motion-serifed.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-hanging-leftward-tailed-motion-serifed.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-cyrl-em-hanging-leftward-tailed-serifed.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-hanging-leftward-tailed-serifed.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-cyrl-em-flat-bottom-leftward-tailed-serifless.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-flat-bottom-leftward-tailed-serifless.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-cyrl-em-flat-bottom-leftward-tailed-motion-serifed.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-flat-bottom-leftward-tailed-motion-serifed.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-cyrl-em-flat-bottom-leftward-tailed-serifed.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-flat-bottom-leftward-tailed-serifed.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-cyrl-em-slanted-sides-hanging-leftward-tailed-serifless.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-slanted-sides-hanging-leftward-tailed-serifless.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-cyrl-em-slanted-sides-hanging-leftward-tailed-motion-serifed.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-slanted-sides-hanging-leftward-tailed-motion-serifed.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-cyrl-em-slanted-sides-hanging-leftward-tailed-serifed.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-slanted-sides-hanging-leftward-tailed-serifed.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-cyrl-em-slanted-sides-flat-bottom-leftward-tailed-serifless.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-slanted-sides-flat-bottom-leftward-tailed-serifless.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-cyrl-em-slanted-sides-flat-bottom-leftward-tailed-motion-serifed.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-slanted-sides-flat-bottom-leftward-tailed-motion-serifed.dark.svg#gh-dark-mode-only" width=32/></td>
+<td><img src="../images/cv-cyrl-em-slanted-sides-flat-bottom-leftward-tailed-serifed.light.svg#gh-light-mode-only" width=32/><img src="../images/cv-cyrl-em-slanted-sides-flat-bottom-leftward-tailed-serifed.dark.svg#gh-dark-mode-only" width=32/></td>
+</tr>
+<tr>
+<td>13</td>
+<td>14</td>
+<td>15</td>
+<td>16</td>
+<td>17</td>
+<td>18</td>
+<td>19</td>
+<td>20</td>
+<td>21</td>
+<td>22</td>
+<td>23</td>
+<td>24</td>
 </tr>
 <tr>
 <td rowspan="2"><code>cv97</code></td>

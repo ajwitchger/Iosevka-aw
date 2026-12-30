@@ -10,7 +10,8 @@ glyph-block Letter-Latin-Lower-G : begin
 	glyph-block-import Common-Derivatives
 	glyph-block-import Mark-Adjustment : ExtendAboveBaseAnchors LeaningAnchor
 	glyph-block-import Letter-Shared : CreateAccentedComposition CreateTurnedLetter
-	glyph-block-import Letter-Shared-Shapes : LetterBarOverlay OBarRight FlatHookDepth
+	glyph-block-import Letter-Shared-Metrics : FlatHookDepth
+	glyph-block-import Letter-Shared-Shapes : LetterBarOverlay OBarRight
 	glyph-block-import Letter-Shared-Shapes : CurlyTail PalatalHook TopHook
 
 	define [OverlayW bw] : glyph-proc
@@ -24,7 +25,7 @@ glyph-block Letter-Latin-Lower-G : begin
 	# overlay bar width for double-storey g
 	define obwDoubleStorey : Math.min ((XH - Descender) * (1 / 6) - Stroke * (2 / 3)) : AdviceStroke 5
 
-	create-glyph 'g.doubleStoreyClosed' : glyph-proc
+	create-glyph "g.doubleStoreyClosed" : glyph-proc
 		include : MarkSet.p
 		local obot : [mix 0 XH DesignParameters.gBarPos] - Stroke * 0.4
 		include : OShape XH (obot - O) SB [mix Width RightSB 1.3]
@@ -57,7 +58,7 @@ glyph-block Letter-Latin-Lower-G : begin
 
 	derive-composites "gStroke.doubleStoreyClosed" null "g.doubleStoreyClosed" [OverlayW obwDoubleStorey]
 
-	create-glyph 'g.doubleStoreyOpen' : glyph-proc
+	create-glyph "g.doubleStoreyOpen" : glyph-proc
 		include : MarkSet.p
 		local obot : [mix 0 XH DesignParameters.gBarPos] - Stroke * 0.4
 		include : OShape XH (obot - O) SB [mix Width RightSB 1.3]
@@ -89,7 +90,7 @@ glyph-block Letter-Latin-Lower-G : begin
 	derive-composites "gStroke.doubleStoreyOpen" null "g.doubleStoreyOpen" [OverlayW obwDoubleStorey]
 
 	define SingleStorey : namespace
-		export : define [BentHookT sink df yTop offset sw _ada _adb] : begin
+		export : define [BentHookT sink offset] : function [df yTop sw _ada _adb] : begin
 			local ada : fallback _ada df.smallArchDepthA
 			local adb : fallback _adb df.smallArchDepthB
 			return : sink
@@ -100,7 +101,7 @@ glyph-block Letter-Latin-Lower-G : begin
 				g4   (df.leftSB  + offset) (Descender + SHook)
 				if (sink == spiro-outline) { [corner df.leftSB XH] } {}
 
-		export : define [BentHook df y0 _ada _adb] : BentHookT dispiro df y0 0 df.mvs _ada _adb
+		export : define [BentHook df y0 _ada _adb] : [BentHookT dispiro 0] df y0 df.mvs _ada _adb
 		export : define [FlatHook df y0 _ada _adb] : begin
 			local hd : FlatHookDepth df (9 / 8)
 			local xTerminal : Math.min (df.rightSB - hd.x - TINY) : mix df.leftSB df.rightSB (1 / 5)
@@ -240,14 +241,20 @@ glyph-block Letter-Latin-Lower-G : begin
 				xLink   -- subDf.rightSB
 				refSw   -- subDf.mvs
 				maskOut -- [intersection [MaskBelow 0] [MaskLeft subDf.rightSB]]
+			create-forked-glyph "gBarPalatalHook.\(suffix)" : HOverlayBar
+				mix 0           subDf.leftSB  0.3
+				mix subDf.width subDf.rightSB 0.3
+				begin (XH / 2)
+				Math.min OverlayStroke : subDf.adviceStroke2 2 3 XH
 
-		create-glyph "gCrossedTail.\(suffix)" : glyph-proc
-			local df : include : DivFrame 1
-			include : df.markSet.p
-			set-base-anchor 'overlay' df.middle [mix O (Descender + [Math.max hookEnd df.mvs]) 0.5]
-			set-base-anchor 'strike'  df.middle (XH / 2)
-			include : bodyShape                df  XH
-			include : SingleStorey.CrossedHook df (XH - hookStart)
+		if (hookShape === SingleStorey.BentHook) : begin
+			create-glyph "gCrossedTail.\(suffix)" : glyph-proc
+				local df : include : DivFrame 1
+				include : df.markSet.p
+				set-base-anchor 'overlay' df.middle [mix O (Descender + [Math.max hookEnd df.mvs]) 0.5]
+				set-base-anchor 'strike'  df.middle (XH / 2)
+				include : bodyShape                df  XH
+				include : SingleStorey.CrossedHook df (XH - hookStart)
 
 	select-variant 'g' 'g'
 	link-reduced-variant 'g/sansSerif' 'g' MathSansSerif
@@ -256,16 +263,41 @@ glyph-block Letter-Latin-Lower-G : begin
 
 	CreateTurnedLetter 'turng' 0x1D77 'g' HalfAdvance [mix Descender XH 0.5]
 
-	select-variant 'GScript'            0xA7AC (follow -- [conditional-follow SLAB 'g/singleStorey/autoSerifed/slab' 'g/singleStorey/autoSerifed/sans']) (shapeFrom -- 'gCap')
-	select-variant 'gScript'            0x261  (follow -- [conditional-follow SLAB 'g/singleStorey/autoSerifed/slab' 'g/singleStorey/autoSerifed/sans']) (shapeFrom -- 'g')
-	select-variant 'gScriptPalatalHook' 0x1D83 (follow -- [conditional-follow SLAB 'g/singleStorey/autoSerifed/slab' 'g/singleStorey/autoSerifed/sans']) (shapeFrom -- 'gPalatalHook')
-	select-variant 'gScriptCrossedTail' 0xAB36 (follow -- [conditional-follow SLAB 'gCrossedTail/singleStorey/autoSerifed/slab' 'gCrossedTail/singleStorey/autoSerifed/sans']) (shapeFrom -- 'gCrossedTail')
+	select-variant 'GScript.slab.upright' (shapeFrom -- 'gCap') (follow -- 'g/singleStorey.slab.upright')
+	select-variant 'GScript.slab.italic'  (shapeFrom -- 'gCap') (follow -- 'g/singleStorey.slab.italic')
+	orthographic-italic 'GScript.slab' null
+	select-variant 'GScript.sans' (shapeFrom -- 'gCap') (follow -- 'g/singleStorey.sans')
+	orthographic-slab SLAB 'GScript' 0xA7AC
+
+	select-variant 'gScript.slab.upright' (shapeFrom -- 'g') (follow -- 'g/singleStorey.slab.upright')
+	select-variant 'gScript.slab.italic'  (shapeFrom -- 'g') (follow -- 'g/singleStorey.slab.italic')
+	orthographic-italic 'gScript.slab' null
+	select-variant 'gScript.sans' (shapeFrom -- 'g') (follow -- 'g/singleStorey.sans')
+	orthographic-slab SLAB 'gScript' 0x261
+
+	select-variant 'gScriptPalatalHook.slab.upright' (shapeFrom -- 'gPalatalHook') (follow -- 'g/singleStorey.slab.upright')
+	select-variant 'gScriptPalatalHook.slab.italic'  (shapeFrom -- 'gPalatalHook') (follow -- 'g/singleStorey.slab.italic')
+	orthographic-italic 'gScriptPalatalHook.slab' null
+	select-variant 'gScriptPalatalHook.sans' (shapeFrom -- 'gPalatalHook') (follow -- 'g/singleStorey.sans')
+	orthographic-slab SLAB 'gScriptPalatalHook' 0x1D83
+
+	select-variant 'gScriptCrossedTail.slab.upright' (shapeFrom -- 'gCrossedTail') (follow -- 'gCrossedTail/singleStorey.slab.upright')
+	select-variant 'gScriptCrossedTail.slab.italic'  (shapeFrom -- 'gCrossedTail') (follow -- 'gCrossedTail/singleStorey.slab.italic')
+	orthographic-italic 'gScriptCrossedTail.slab' null
+	select-variant 'gScriptCrossedTail.sans' (shapeFrom -- 'gCrossedTail') (follow -- 'gCrossedTail/singleStorey.sans')
+	orthographic-slab SLAB 'gScriptCrossedTail' 0xAB36
 
 	CreateAccentedComposition 'gScriptBar' null 'gScript' 'hStrike'
 
+	select-variant 'gScriptBarPalatalHook.slab.upright' (shapeFrom -- 'gBarPalatalHook') (follow -- 'g/singleStorey.slab.upright')
+	select-variant 'gScriptBarPalatalHook.slab.italic'  (shapeFrom -- 'gBarPalatalHook') (follow -- 'g/singleStorey.slab.italic')
+	orthographic-italic 'gScriptBarPalatalHook.slab' null
+	select-variant 'gScriptBarPalatalHook.sans' (shapeFrom -- 'gBarPalatalHook') (follow -- 'g/singleStorey.sans')
+	orthographic-slab SLAB 'gScriptBarPalatalHook' 0x1DF45
+
 	alias 'cyrl/de.BGR'           null 'gScript'
-	alias 'cyrl/de.SRB'           null 'gScript'
-	alias 'cyrl/deLongLeg.italic' null 'gScript'
+	alias 'cyrl/de.SRB'           null [if SLAB 'gScript.slab.italic' 'gScript.sans']
+	alias 'cyrl/deLongLeg.italic' null [if SLAB 'gScript.slab.italic' 'gScript.sans']
 
 	select-variant 'g/hookTopBase' (shapeFrom -- 'g')
 	derive-glyphs 'gHookTop' 0x260 "g/hookTopBase" : function [src gr] : glyph-proc
@@ -283,11 +315,11 @@ glyph-block Letter-Latin-Lower-G : begin
 			left  -- SB
 			right -- (RightSB - BBD)
 			sw    -- BBS
-		include : SingleStorey.BentHookT dispiro [DivFrame 1] XH 0 BBS
+		include : [SingleStorey.BentHookT dispiro 0] [DivFrame 1] XH BBS
 		include : HBar.t (RightSB - BBD) RightSB XH BBS
 		include : intersection
 			VBar.r (RightSB - BBD) Descender XH BBS
-			SingleStorey.BentHookT spiro-outline [DivFrame 1] XH 1 BBS
+			[SingleStorey.BentHookT spiro-outline 1] [DivFrame 1] XH BBS
 
 	CreateAccentedComposition 'gCircumflex' 0x11D  'g' 'circumflexAbove'
 	CreateAccentedComposition 'gBreve'      0x11F  'g' 'breveAbove'
